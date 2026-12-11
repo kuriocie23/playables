@@ -1,0 +1,879 @@
+{
+  "version": "0.4",
+  "pack": "L_Oeuf_petites_betes",
+  "format": "PNG RGBA",
+  "cellule": {
+    "largeur": 64,
+    "hauteur": 64,
+    "colonnes": 3,
+    "lignes": 1,
+    "origine": "haut-gauche",
+    "espacement": 0
+  },
+  "entites": [
+    {
+      "id": "papillon_orange",
+      "famille": "papillon",
+      "fichier": "papillon_orange.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 54,
+      "orientation": "face",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 115,
+          "bbox_alpha": [
+            3,
+            10,
+            61,
+            54
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 95,
+          "bbox_alpha": [
+            9,
+            11,
+            55,
+            54
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 115,
+          "bbox_alpha": [
+            17,
+            12,
+            48,
+            54
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 420
+    },
+    {
+      "id": "papillon_bleu",
+      "famille": "papillon",
+      "fichier": "papillon_bleu.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 56,
+      "orientation": "face",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 120,
+          "bbox_alpha": [
+            2,
+            9,
+            62,
+            55
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 100,
+          "bbox_alpha": [
+            9,
+            10,
+            56,
+            55
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 120,
+          "bbox_alpha": [
+            17,
+            10,
+            49,
+            55
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 440
+    },
+    {
+      "id": "papillon_citron",
+      "famille": "papillon",
+      "fichier": "papillon_citron.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 50,
+      "orientation": "face",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 110,
+          "bbox_alpha": [
+            5,
+            9,
+            59,
+            55
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 90,
+          "bbox_alpha": [
+            11,
+            9,
+            53,
+            55
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 110,
+          "bbox_alpha": [
+            18,
+            9,
+            47,
+            55
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 400
+    },
+    {
+      "id": "abeille_doree",
+      "famille": "abeille",
+      "fichier": "abeille_doree.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 45,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 65,
+          "bbox_alpha": [
+            8,
+            13,
+            55,
+            50
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 55,
+          "bbox_alpha": [
+            8,
+            18,
+            55,
+            50
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 65,
+          "bbox_alpha": [
+            9,
+            7,
+            55,
+            50
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 240
+    },
+    {
+      "id": "abeille_bourdon",
+      "famille": "abeille",
+      "fichier": "abeille_bourdon.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 48,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 75,
+          "bbox_alpha": [
+            6,
+            9,
+            58,
+            55
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 65,
+          "bbox_alpha": [
+            7,
+            15,
+            58,
+            55
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 75,
+          "bbox_alpha": [
+            10,
+            3,
+            58,
+            55
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 280
+    },
+    {
+      "id": "abeille_rousse",
+      "famille": "abeille",
+      "fichier": "abeille_rousse.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 42,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 60,
+          "bbox_alpha": [
+            9,
+            14,
+            55,
+            50
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 50,
+          "bbox_alpha": [
+            10,
+            18,
+            55,
+            50
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 60,
+          "bbox_alpha": [
+            11,
+            9,
+            55,
+            50
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 220
+    },
+    {
+      "id": "luciole_verte",
+      "famille": "luciole",
+      "fichier": "luciole_verte.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 38,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement_lueur",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 150,
+          "bbox_alpha": [
+            11,
+            17,
+            51,
+            46
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 130,
+          "bbox_alpha": [
+            11,
+            17,
+            51,
+            46
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 150,
+          "bbox_alpha": [
+            11,
+            17,
+            51,
+            46
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 560
+    },
+    {
+      "id": "luciole_ambre",
+      "famille": "luciole",
+      "fichier": "luciole_ambre.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 40,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "battement_lueur",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 165,
+          "bbox_alpha": [
+            10,
+            18,
+            52,
+            45
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 145,
+          "bbox_alpha": [
+            10,
+            18,
+            52,
+            45
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 165,
+          "bbox_alpha": [
+            10,
+            18,
+            52,
+            45
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 620
+    },
+    {
+      "id": "poisson_orange",
+      "famille": "poisson",
+      "fichier": "poisson_orange.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 50,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "nage",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 150,
+          "bbox_alpha": [
+            5,
+            15,
+            59,
+            48
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 130,
+          "bbox_alpha": [
+            4,
+            15,
+            59,
+            53
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 150,
+          "bbox_alpha": [
+            3,
+            14,
+            59,
+            48
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 560
+    },
+    {
+      "id": "poisson_bleu",
+      "famille": "poisson",
+      "fichier": "poisson_bleu.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 50,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        32
+      ],
+      "animation": "nage",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 145,
+          "bbox_alpha": [
+            5,
+            17,
+            59,
+            48
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 125,
+          "bbox_alpha": [
+            4,
+            17,
+            59,
+            50
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 145,
+          "bbox_alpha": [
+            3,
+            16,
+            59,
+            48
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 540
+    },
+    {
+      "id": "oiseau_rougegorge",
+      "famille": "oiseau",
+      "fichier": "oiseau_rougegorge.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 52,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        59
+      ],
+      "animation": "saut",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 170,
+          "bbox_alpha": [
+            4,
+            8,
+            58,
+            56
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 110,
+          "bbox_alpha": [
+            3,
+            5,
+            59,
+            49
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 150,
+          "bbox_alpha": [
+            6,
+            5,
+            57,
+            51
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 540
+    },
+    {
+      "id": "oiseau_mesange",
+      "famille": "oiseau",
+      "fichier": "oiseau_mesange.png",
+      "dimensions_png": [
+        192,
+        64
+      ],
+      "dimensions_cellule": [
+        64,
+        64
+      ],
+      "taille_nominale_px": 52,
+      "orientation": "droite",
+      "ancrage_px": [
+        32,
+        59
+      ],
+      "animation": "saut",
+      "images": [
+        {
+          "image": 0,
+          "x": 0,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 170,
+          "bbox_alpha": [
+            4,
+            9,
+            58,
+            54
+          ]
+        },
+        {
+          "image": 1,
+          "x": 64,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 110,
+          "bbox_alpha": [
+            4,
+            7,
+            59,
+            48
+          ]
+        },
+        {
+          "image": 2,
+          "x": 128,
+          "y": 0,
+          "largeur": 64,
+          "hauteur": 64,
+          "duree_ms": 150,
+          "bbox_alpha": [
+            7,
+            7,
+            57,
+            50
+          ]
+        }
+      ],
+      "boucle": true,
+      "ordre_boucle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "duree_boucle_ms": 540
+    }
+  ]
+}

@@ -1,0 +1,3012 @@
+{
+  "version": "0.4",
+  "layer": "couche_premier_plan",
+  "mode": "jour",
+  "status": "candidate",
+  "world_size": [
+    15360,
+    3240
+  ],
+  "tile_size": [
+    1920,
+    1080
+  ],
+  "grid": [
+    8,
+    3
+  ],
+  "floor_global_y": [
+    780,
+    1860,
+    2940
+  ],
+  "floor_local_y": 780,
+  "creature_height": 135,
+  "coordinate_system": "origine haut gauche; xyxy demi-ouvert",
+  "z_order": "devant_creatures",
+  "collision": false,
+  "sources": {
+    "sols.json": {
+      "drive_id": "1hHsUUu0CPkOp0N8jct2WX78r9lWYK9-W",
+      "sha256": "80a9b312ab974361c0980f21263539d7f0e98a368caf9c8f31e7b7d31b5873df"
+    },
+    "zones.json": {
+      "drive_id": "1QYibqumfMDSVxcgrD-7V0LngK9qydkdl",
+      "sha256": "feb53b45306580d6df6eee2a097a3d4dcb93674e045423a653bbb6f868e3d79f"
+    }
+  },
+  "limites": [
+    "Coordonnees exactes des objets interactifs absentes de zones.json; superposition finale a verifier.",
+    "Fond et sols v0.4 non disponibles pour la recette de composition.",
+    "Les tuiles de ciel sans support restent volontairement transparentes.",
+    "Les encadrements superieurs supposent x centre; ouverture conservee meme si x represente le bord gauche."
+  ],
+  "objets": [
+    {
+      "id": "fg_001",
+      "type": "branche_chene",
+      "zone": "yggdrasil",
+      "rect_global_xyxy": [
+        425,
+        220,
+        795,
+        430
+      ],
+      "position_global": [
+        425,
+        220
+      ],
+      "size": [
+        370,
+        210
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_002",
+      "type": "branche_lierre",
+      "zone": "yggdrasil",
+      "rect_global_xyxy": [
+        1870,
+        230,
+        2210,
+        415
+      ],
+      "position_global": [
+        1870,
+        230
+      ],
+      "size": [
+        340,
+        185
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_003",
+      "type": "lanterne_laiton",
+      "zone": "yggdrasil",
+      "rect_global_xyxy": [
+        930,
+        414,
+        969,
+        490
+      ],
+      "position_global": [
+        930,
+        414
+      ],
+      "size": [
+        39,
+        76
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_004",
+      "type": "lanterne_laiton",
+      "zone": "yggdrasil",
+      "rect_global_xyxy": [
+        2310,
+        440,
+        2346,
+        511
+      ],
+      "position_global": [
+        2310,
+        440
+      ],
+      "size": [
+        36,
+        71
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_005",
+      "type": "mousse",
+      "zone": "yggdrasil",
+      "rect_global_xyxy": [
+        720,
+        786,
+        890,
+        813
+      ],
+      "position_global": [
+        720,
+        786
+      ],
+      "size": [
+        170,
+        28
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_006",
+      "type": "mousse",
+      "zone": "yggdrasil",
+      "rect_global_xyxy": [
+        1860,
+        786,
+        2010,
+        812
+      ],
+      "position_global": [
+        1860,
+        786
+      ],
+      "size": [
+        150,
+        26
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_007",
+      "type": "branche_lierre",
+      "zone": "telepherique",
+      "rect_global_xyxy": [
+        2700,
+        235,
+        3030,
+        405
+      ],
+      "position_global": [
+        2700,
+        235
+      ],
+      "size": [
+        330,
+        170
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_008",
+      "type": "lanterne_fer",
+      "zone": "telepherique",
+      "rect_global_xyxy": [
+        3130,
+        430,
+        3166,
+        502
+      ],
+      "position_global": [
+        3130,
+        430
+      ],
+      "size": [
+        36,
+        72
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_009",
+      "type": "lanterne_fer",
+      "zone": "telepherique",
+      "rect_global_xyxy": [
+        3955,
+        430,
+        3988,
+        496
+      ],
+      "position_global": [
+        3955,
+        430
+      ],
+      "size": [
+        33,
+        66
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_010",
+      "type": "lanterne_fer",
+      "zone": "phare",
+      "rect_global_xyxy": [
+        13242,
+        416,
+        13280,
+        493
+      ],
+      "position_global": [
+        13242,
+        416
+      ],
+      "size": [
+        38,
+        77
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_011",
+      "type": "lanterne_laiton",
+      "zone": "phare",
+      "rect_global_xyxy": [
+        14670,
+        420,
+        14709,
+        497
+      ],
+      "position_global": [
+        14670,
+        420
+      ],
+      "size": [
+        39,
+        77
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_012",
+      "type": "herbes_feuilles",
+      "zone": null,
+      "rect_global_xyxy": [
+        421,
+        1865,
+        615,
+        1911
+      ],
+      "position_global": [
+        420,
+        1865
+      ],
+      "size": [
+        195,
+        46
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_013",
+      "type": "mousse",
+      "zone": null,
+      "rect_global_xyxy": [
+        1020,
+        1865,
+        1170,
+        1890
+      ],
+      "position_global": [
+        1020,
+        1865
+      ],
+      "size": [
+        150,
+        25
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_014",
+      "type": "herbes_fleuries",
+      "zone": "jardin",
+      "rect_global_xyxy": [
+        1846,
+        1865,
+        2045,
+        1910
+      ],
+      "position_global": [
+        1845,
+        1865
+      ],
+      "size": [
+        200,
+        45
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_015",
+      "type": "mousse",
+      "zone": "jardin",
+      "rect_global_xyxy": [
+        2200,
+        1865,
+        2325,
+        1889
+      ],
+      "position_global": [
+        2200,
+        1865
+      ],
+      "size": [
+        125,
+        24
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_016",
+      "type": "herbes_fleuries",
+      "zone": "jardin",
+      "rect_global_xyxy": [
+        2700,
+        1865,
+        2919,
+        1915
+      ],
+      "position_global": [
+        2700,
+        1865
+      ],
+      "size": [
+        220,
+        50
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_017",
+      "type": "herbes_feuilles",
+      "zone": "jardin",
+      "rect_global_xyxy": [
+        3461,
+        1865,
+        3625,
+        1901
+      ],
+      "position_global": [
+        3460,
+        1865
+      ],
+      "size": [
+        165,
+        36
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_018",
+      "type": "herbes_feuilles",
+      "zone": "jardin",
+      "rect_global_xyxy": [
+        3780,
+        1865,
+        3969,
+        1908
+      ],
+      "position_global": [
+        3780,
+        1865
+      ],
+      "size": [
+        190,
+        43
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_019",
+      "type": "herbes_fleuries",
+      "zone": "ruches",
+      "rect_global_xyxy": [
+        4530,
+        1865,
+        4695,
+        1908
+      ],
+      "position_global": [
+        4530,
+        1865
+      ],
+      "size": [
+        165,
+        43
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_020",
+      "type": "mousse",
+      "zone": "ruches",
+      "rect_global_xyxy": [
+        5300,
+        1865,
+        5445,
+        1892
+      ],
+      "position_global": [
+        5300,
+        1865
+      ],
+      "size": [
+        145,
+        27
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_021",
+      "type": "mousse",
+      "zone": "basket",
+      "rect_global_xyxy": [
+        7320,
+        1865,
+        7395,
+        1883
+      ],
+      "position_global": [
+        7320,
+        1865
+      ],
+      "size": [
+        75,
+        18
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_022",
+      "type": "roseaux",
+      "zone": "rivage",
+      "rect_global_xyxy": [
+        9800,
+        1865,
+        9980,
+        1916
+      ],
+      "position_global": [
+        9800,
+        1865
+      ],
+      "size": [
+        180,
+        51
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_023",
+      "type": "mousse",
+      "zone": "rivage",
+      "rect_global_xyxy": [
+        10025,
+        1865,
+        10125,
+        1886
+      ],
+      "position_global": [
+        10025,
+        1865
+      ],
+      "size": [
+        100,
+        21
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_024",
+      "type": "mousse",
+      "zone": "refuges",
+      "rect_global_xyxy": [
+        11795,
+        1865,
+        11945,
+        1891
+      ],
+      "position_global": [
+        11795,
+        1865
+      ],
+      "size": [
+        150,
+        26
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_025",
+      "type": "herbes_fleuries",
+      "zone": "refuges",
+      "rect_global_xyxy": [
+        12640,
+        1865,
+        12819,
+        1908
+      ],
+      "position_global": [
+        12640,
+        1865
+      ],
+      "size": [
+        180,
+        43
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_026",
+      "type": "herbes_feuilles",
+      "zone": "phare",
+      "rect_global_xyxy": [
+        13361,
+        1865,
+        13550,
+        1905
+      ],
+      "position_global": [
+        13360,
+        1865
+      ],
+      "size": [
+        190,
+        40
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_027",
+      "type": "mousse",
+      "zone": "phare",
+      "rect_global_xyxy": [
+        14510,
+        1865,
+        14655,
+        1890
+      ],
+      "position_global": [
+        14510,
+        1865
+      ],
+      "size": [
+        145,
+        25
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_028",
+      "type": "branche_chene",
+      "zone": null,
+      "rect_global_xyxy": [
+        471,
+        1285,
+        780,
+        1460
+      ],
+      "position_global": [
+        470,
+        1285
+      ],
+      "size": [
+        310,
+        175
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_029",
+      "type": "branche_lierre",
+      "zone": "jardin",
+      "rect_global_xyxy": [
+        2280,
+        1300,
+        2580,
+        1455
+      ],
+      "position_global": [
+        2280,
+        1300
+      ],
+      "size": [
+        300,
+        155
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_030",
+      "type": "lanterne_fer",
+      "zone": "aquarium",
+      "rect_global_xyxy": [
+        8720,
+        1450,
+        8755,
+        1520
+      ],
+      "position_global": [
+        8720,
+        1450
+      ],
+      "size": [
+        35,
+        70
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_031",
+      "type": "branche_automne",
+      "zone": "refuges",
+      "rect_global_xyxy": [
+        12120,
+        1325,
+        12440,
+        1503
+      ],
+      "position_global": [
+        12120,
+        1325
+      ],
+      "size": [
+        320,
+        178
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_032",
+      "type": "lanterne_laiton",
+      "zone": "refuges",
+      "rect_global_xyxy": [
+        12800,
+        1510,
+        12836,
+        1580
+      ],
+      "position_global": [
+        12800,
+        1510
+      ],
+      "size": [
+        36,
+        70
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_033",
+      "type": "lanterne_fer",
+      "zone": "phare",
+      "rect_global_xyxy": [
+        14590,
+        1460,
+        14629,
+        1535
+      ],
+      "position_global": [
+        14590,
+        1460
+      ],
+      "size": [
+        39,
+        75
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_034",
+      "type": "linteau_bois",
+      "zone": "laboratoire",
+      "rect_global_xyxy": [
+        10107,
+        1535,
+        10293,
+        1587
+      ],
+      "position_global": [
+        10106,
+        1535
+      ],
+      "size": [
+        188,
+        52
+      ],
+      "miroir": false,
+      "role": "encadrement_haut",
+      "collision": false,
+      "interactive": false,
+      "ancrage_porte": "porte_labo_o",
+      "convention_x": "centre (hypothese); ouverture laissee intacte"
+    },
+    {
+      "id": "fg_035",
+      "type": "linteau_bois",
+      "zone": "laboratoire",
+      "rect_global_xyxy": [
+        11507,
+        1535,
+        11693,
+        1587
+      ],
+      "position_global": [
+        11506,
+        1535
+      ],
+      "size": [
+        188,
+        52
+      ],
+      "miroir": false,
+      "role": "encadrement_haut",
+      "collision": false,
+      "interactive": false,
+      "ancrage_porte": "porte_labo_e",
+      "convention_x": "centre (hypothese); ouverture laissee intacte"
+    },
+    {
+      "id": "fg_036",
+      "type": "linteau_pierre",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        11101,
+        2615,
+        11298,
+        2667
+      ],
+      "position_global": [
+        11101,
+        2615
+      ],
+      "size": [
+        198,
+        52
+      ],
+      "miroir": false,
+      "role": "encadrement_haut",
+      "collision": false,
+      "interactive": false,
+      "ancrage_porte": "passage_secret_ruines",
+      "convention_x": "centre (hypothese); ouverture laissee intacte"
+    },
+    {
+      "id": "fg_037",
+      "type": "racines",
+      "zone": "mine",
+      "rect_global_xyxy": [
+        480,
+        2441,
+        730,
+        2590
+      ],
+      "position_global": [
+        480,
+        2440
+      ],
+      "size": [
+        250,
+        150
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_038",
+      "type": "lanterne_fer",
+      "zone": "mine",
+      "rect_global_xyxy": [
+        900,
+        2605,
+        937,
+        2680
+      ],
+      "position_global": [
+        900,
+        2605
+      ],
+      "size": [
+        37,
+        75
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_039",
+      "type": "racines",
+      "zone": "mine",
+      "rect_global_xyxy": [
+        1980,
+        2431,
+        2260,
+        2585
+      ],
+      "position_global": [
+        1980,
+        2430
+      ],
+      "size": [
+        280,
+        155
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_040",
+      "type": "lanterne_fer",
+      "zone": "mine",
+      "rect_global_xyxy": [
+        2700,
+        2600,
+        2736,
+        2673
+      ],
+      "position_global": [
+        2700,
+        2600
+      ],
+      "size": [
+        36,
+        73
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_041",
+      "type": "racines",
+      "zone": "mine",
+      "rect_global_xyxy": [
+        3735,
+        2416,
+        4065,
+        2590
+      ],
+      "position_global": [
+        3735,
+        2415
+      ],
+      "size": [
+        330,
+        175
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_042",
+      "type": "lanterne_fer",
+      "zone": "mine",
+      "rect_global_xyxy": [
+        4180,
+        2600,
+        4215,
+        2670
+      ],
+      "position_global": [
+        4180,
+        2600
+      ],
+      "size": [
+        35,
+        70
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_043",
+      "type": "racines",
+      "zone": "grotte",
+      "rect_global_xyxy": [
+        4820,
+        2446,
+        5150,
+        2620
+      ],
+      "position_global": [
+        4820,
+        2445
+      ],
+      "size": [
+        330,
+        175
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_044",
+      "type": "racines",
+      "zone": "grotte",
+      "rect_global_xyxy": [
+        5890,
+        2501,
+        6150,
+        2644
+      ],
+      "position_global": [
+        5890,
+        2500
+      ],
+      "size": [
+        260,
+        144
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_045",
+      "type": "lanterne_fer",
+      "zone": "grotte",
+      "rect_global_xyxy": [
+        6810,
+        2580,
+        6842,
+        2645
+      ],
+      "position_global": [
+        6810,
+        2580
+      ],
+      "size": [
+        32,
+        65
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_046",
+      "type": "racines",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        10450,
+        2461,
+        10730,
+        2610
+      ],
+      "position_global": [
+        10450,
+        2460
+      ],
+      "size": [
+        280,
+        150
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_047",
+      "type": "lanterne_fer",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        11850,
+        2500,
+        11888,
+        2576
+      ],
+      "position_global": [
+        11850,
+        2500
+      ],
+      "size": [
+        38,
+        76
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_048",
+      "type": "racines",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        12680,
+        2411,
+        12960,
+        2575
+      ],
+      "position_global": [
+        12680,
+        2410
+      ],
+      "size": [
+        280,
+        165
+      ],
+      "miroir": true,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_049",
+      "type": "lanterne_fer",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        13520,
+        2600,
+        13555,
+        2670
+      ],
+      "position_global": [
+        13520,
+        2600
+      ],
+      "size": [
+        35,
+        70
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_050",
+      "type": "racines",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        14420,
+        2441,
+        14680,
+        2590
+      ],
+      "position_global": [
+        14420,
+        2440
+      ],
+      "size": [
+        260,
+        150
+      ],
+      "miroir": false,
+      "role": "suspension_decorative",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_051",
+      "type": "mousse",
+      "zone": "grotte",
+      "rect_global_xyxy": [
+        4930,
+        2945,
+        5090,
+        2973
+      ],
+      "position_global": [
+        4930,
+        2945
+      ],
+      "size": [
+        160,
+        29
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_052",
+      "type": "mousse",
+      "zone": "grotte",
+      "rect_global_xyxy": [
+        6060,
+        2945,
+        6190,
+        2970
+      ],
+      "position_global": [
+        6060,
+        2945
+      ],
+      "size": [
+        130,
+        25
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_053",
+      "type": "roseaux",
+      "zone": "aquarium",
+      "rect_global_xyxy": [
+        7450,
+        2945,
+        7605,
+        2991
+      ],
+      "position_global": [
+        7450,
+        2945
+      ],
+      "size": [
+        155,
+        46
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_054",
+      "type": "roseaux",
+      "zone": "aquarium",
+      "rect_global_xyxy": [
+        7590,
+        2945,
+        7775,
+        2994
+      ],
+      "position_global": [
+        7590,
+        2945
+      ],
+      "size": [
+        185,
+        49
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_055",
+      "type": "roseaux",
+      "zone": "aquarium",
+      "rect_global_xyxy": [
+        8950,
+        2945,
+        9135,
+        2992
+      ],
+      "position_global": [
+        8950,
+        2945
+      ],
+      "size": [
+        185,
+        47
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_056",
+      "type": "mousse",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        9780,
+        2945,
+        9880,
+        2965
+      ],
+      "position_global": [
+        9780,
+        2945
+      ],
+      "size": [
+        100,
+        20
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_057",
+      "type": "mousse",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        12330,
+        2945,
+        12460,
+        2972
+      ],
+      "position_global": [
+        12330,
+        2945
+      ],
+      "size": [
+        130,
+        27
+      ],
+      "miroir": false,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    },
+    {
+      "id": "fg_058",
+      "type": "mousse",
+      "zone": "ruines_machines",
+      "rect_global_xyxy": [
+        14430,
+        2945,
+        14600,
+        2974
+      ],
+      "position_global": [
+        14430,
+        2945
+      ],
+      "size": [
+        170,
+        30
+      ],
+      "miroir": true,
+      "role": "vegetation_basse",
+      "collision": false,
+      "interactive": false
+    }
+  ],
+  "tiles": [
+    {
+      "file": "monde_x0_y0.png",
+      "x": 0,
+      "y": 0,
+      "origin_global": [
+        0,
+        0
+      ],
+      "objets": [
+        {
+          "id": "fg_001",
+          "type": "branche_chene",
+          "rect_local_xyxy": [
+            425,
+            220,
+            795,
+            430
+          ],
+          "rect_global_xyxy": [
+            425,
+            220,
+            795,
+            430
+          ]
+        },
+        {
+          "id": "fg_002",
+          "type": "branche_lierre",
+          "rect_local_xyxy": [
+            1870,
+            230,
+            1920,
+            415
+          ],
+          "rect_global_xyxy": [
+            1870,
+            230,
+            1920,
+            415
+          ]
+        },
+        {
+          "id": "fg_003",
+          "type": "lanterne_laiton",
+          "rect_local_xyxy": [
+            930,
+            414,
+            969,
+            490
+          ],
+          "rect_global_xyxy": [
+            930,
+            414,
+            969,
+            490
+          ]
+        },
+        {
+          "id": "fg_005",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            720,
+            786,
+            890,
+            813
+          ],
+          "rect_global_xyxy": [
+            720,
+            786,
+            890,
+            813
+          ]
+        },
+        {
+          "id": "fg_006",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            1860,
+            786,
+            1920,
+            812
+          ],
+          "rect_global_xyxy": [
+            1860,
+            786,
+            1920,
+            812
+          ]
+        }
+      ],
+      "pixels_non_transparents": 50763,
+      "transparent_pct": 97.5519,
+      "sha256": "bccd2abce9851b6a2871b0e2eebeb4c01e222a0bbb4d06678a727cdebb1b6d57"
+    },
+    {
+      "file": "monde_x1_y0.png",
+      "x": 1,
+      "y": 0,
+      "origin_global": [
+        1920,
+        0
+      ],
+      "objets": [
+        {
+          "id": "fg_002",
+          "type": "branche_lierre",
+          "rect_local_xyxy": [
+            0,
+            230,
+            290,
+            415
+          ],
+          "rect_global_xyxy": [
+            1920,
+            230,
+            2210,
+            415
+          ]
+        },
+        {
+          "id": "fg_004",
+          "type": "lanterne_laiton",
+          "rect_local_xyxy": [
+            390,
+            440,
+            426,
+            511
+          ],
+          "rect_global_xyxy": [
+            2310,
+            440,
+            2346,
+            511
+          ]
+        },
+        {
+          "id": "fg_006",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            0,
+            786,
+            90,
+            812
+          ],
+          "rect_global_xyxy": [
+            1920,
+            786,
+            2010,
+            812
+          ]
+        },
+        {
+          "id": "fg_007",
+          "type": "branche_lierre",
+          "rect_local_xyxy": [
+            780,
+            235,
+            1110,
+            405
+          ],
+          "rect_global_xyxy": [
+            2700,
+            235,
+            3030,
+            405
+          ]
+        },
+        {
+          "id": "fg_008",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            1210,
+            430,
+            1246,
+            502
+          ],
+          "rect_global_xyxy": [
+            3130,
+            430,
+            3166,
+            502
+          ]
+        }
+      ],
+      "pixels_non_transparents": 42916,
+      "transparent_pct": 97.9304,
+      "sha256": "f214b5fdc208187012387ebf1a950baddc288b9e10caeed45b51c6065cbf8992"
+    },
+    {
+      "file": "monde_x2_y0.png",
+      "x": 2,
+      "y": 0,
+      "origin_global": [
+        3840,
+        0
+      ],
+      "objets": [
+        {
+          "id": "fg_009",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            115,
+            430,
+            148,
+            496
+          ],
+          "rect_global_xyxy": [
+            3955,
+            430,
+            3988,
+            496
+          ]
+        }
+      ],
+      "pixels_non_transparents": 1056,
+      "transparent_pct": 99.9491,
+      "sha256": "f6fbd33c589d6d80668aa820fc8bc8b31fcc4317075e68cc91d59665f6dc0500"
+    },
+    {
+      "file": "monde_x3_y0.png",
+      "x": 3,
+      "y": 0,
+      "origin_global": [
+        5760,
+        0
+      ],
+      "objets": [],
+      "pixels_non_transparents": 0,
+      "transparent_pct": 100.0,
+      "sha256": "2ddd2a231ccc44c9ecbef59b1c310a1f293d200347f766c8f21f19e8921bef31"
+    },
+    {
+      "file": "monde_x4_y0.png",
+      "x": 4,
+      "y": 0,
+      "origin_global": [
+        7680,
+        0
+      ],
+      "objets": [],
+      "pixels_non_transparents": 0,
+      "transparent_pct": 100.0,
+      "sha256": "2ddd2a231ccc44c9ecbef59b1c310a1f293d200347f766c8f21f19e8921bef31"
+    },
+    {
+      "file": "monde_x5_y0.png",
+      "x": 5,
+      "y": 0,
+      "origin_global": [
+        9600,
+        0
+      ],
+      "objets": [],
+      "pixels_non_transparents": 0,
+      "transparent_pct": 100.0,
+      "sha256": "2ddd2a231ccc44c9ecbef59b1c310a1f293d200347f766c8f21f19e8921bef31"
+    },
+    {
+      "file": "monde_x6_y0.png",
+      "x": 6,
+      "y": 0,
+      "origin_global": [
+        11520,
+        0
+      ],
+      "objets": [
+        {
+          "id": "fg_010",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            1722,
+            416,
+            1760,
+            493
+          ],
+          "rect_global_xyxy": [
+            13242,
+            416,
+            13280,
+            493
+          ]
+        }
+      ],
+      "pixels_non_transparents": 1396,
+      "transparent_pct": 99.9327,
+      "sha256": "e882732aba4fd60f142eff94c0cc6a4fd93b568ee34e4afde7f11158b3cb8e22"
+    },
+    {
+      "file": "monde_x7_y0.png",
+      "x": 7,
+      "y": 0,
+      "origin_global": [
+        13440,
+        0
+      ],
+      "objets": [
+        {
+          "id": "fg_011",
+          "type": "lanterne_laiton",
+          "rect_local_xyxy": [
+            1230,
+            420,
+            1269,
+            497
+          ],
+          "rect_global_xyxy": [
+            14670,
+            420,
+            14709,
+            497
+          ]
+        }
+      ],
+      "pixels_non_transparents": 1518,
+      "transparent_pct": 99.9268,
+      "sha256": "6ab5d5c85db003d8e24af00d29df9e236e92860e2a0fe0252ca0a8d28ccad9a9"
+    },
+    {
+      "file": "monde_x0_y1.png",
+      "x": 0,
+      "y": 1,
+      "origin_global": [
+        0,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_012",
+          "type": "herbes_feuilles",
+          "rect_local_xyxy": [
+            421,
+            785,
+            615,
+            831
+          ],
+          "rect_global_xyxy": [
+            421,
+            1865,
+            615,
+            1911
+          ]
+        },
+        {
+          "id": "fg_013",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            1020,
+            785,
+            1170,
+            810
+          ],
+          "rect_global_xyxy": [
+            1020,
+            1865,
+            1170,
+            1890
+          ]
+        },
+        {
+          "id": "fg_014",
+          "type": "herbes_fleuries",
+          "rect_local_xyxy": [
+            1846,
+            785,
+            1920,
+            830
+          ],
+          "rect_global_xyxy": [
+            1846,
+            1865,
+            1920,
+            1910
+          ]
+        },
+        {
+          "id": "fg_028",
+          "type": "branche_chene",
+          "rect_local_xyxy": [
+            471,
+            205,
+            780,
+            380
+          ],
+          "rect_global_xyxy": [
+            471,
+            1285,
+            780,
+            1460
+          ]
+        }
+      ],
+      "pixels_non_transparents": 38403,
+      "transparent_pct": 98.148,
+      "sha256": "b43472e9e0aeb7ea025e8e870c12c043b878e7c10d9c5dc27d5b876deeb43f78"
+    },
+    {
+      "file": "monde_x1_y1.png",
+      "x": 1,
+      "y": 1,
+      "origin_global": [
+        1920,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_014",
+          "type": "herbes_fleuries",
+          "rect_local_xyxy": [
+            0,
+            785,
+            125,
+            830
+          ],
+          "rect_global_xyxy": [
+            1920,
+            1865,
+            2045,
+            1910
+          ]
+        },
+        {
+          "id": "fg_015",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            280,
+            785,
+            405,
+            809
+          ],
+          "rect_global_xyxy": [
+            2200,
+            1865,
+            2325,
+            1889
+          ]
+        },
+        {
+          "id": "fg_016",
+          "type": "herbes_fleuries",
+          "rect_local_xyxy": [
+            780,
+            785,
+            999,
+            835
+          ],
+          "rect_global_xyxy": [
+            2700,
+            1865,
+            2919,
+            1915
+          ]
+        },
+        {
+          "id": "fg_017",
+          "type": "herbes_feuilles",
+          "rect_local_xyxy": [
+            1541,
+            785,
+            1705,
+            821
+          ],
+          "rect_global_xyxy": [
+            3461,
+            1865,
+            3625,
+            1901
+          ]
+        },
+        {
+          "id": "fg_018",
+          "type": "herbes_feuilles",
+          "rect_local_xyxy": [
+            1860,
+            785,
+            1920,
+            828
+          ],
+          "rect_global_xyxy": [
+            3780,
+            1865,
+            3840,
+            1908
+          ]
+        },
+        {
+          "id": "fg_029",
+          "type": "branche_lierre",
+          "rect_local_xyxy": [
+            360,
+            220,
+            660,
+            375
+          ],
+          "rect_global_xyxy": [
+            2280,
+            1300,
+            2580,
+            1455
+          ]
+        }
+      ],
+      "pixels_non_transparents": 30574,
+      "transparent_pct": 98.5256,
+      "sha256": "b8a67ff1ecebe9cbb71e8af33951c2f1e9e074b6aa002d9321ed1191cfd9cb17"
+    },
+    {
+      "file": "monde_x2_y1.png",
+      "x": 2,
+      "y": 1,
+      "origin_global": [
+        3840,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_018",
+          "type": "herbes_feuilles",
+          "rect_local_xyxy": [
+            0,
+            785,
+            129,
+            828
+          ],
+          "rect_global_xyxy": [
+            3840,
+            1865,
+            3969,
+            1908
+          ]
+        },
+        {
+          "id": "fg_019",
+          "type": "herbes_fleuries",
+          "rect_local_xyxy": [
+            690,
+            785,
+            855,
+            828
+          ],
+          "rect_global_xyxy": [
+            4530,
+            1865,
+            4695,
+            1908
+          ]
+        },
+        {
+          "id": "fg_020",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            1460,
+            785,
+            1605,
+            812
+          ],
+          "rect_global_xyxy": [
+            5300,
+            1865,
+            5445,
+            1892
+          ]
+        }
+      ],
+      "pixels_non_transparents": 8448,
+      "transparent_pct": 99.5926,
+      "sha256": "9e7229be8dc98348ffb96c507ad8c6b04b15605826b6407b5c03f144aae9f37e"
+    },
+    {
+      "file": "monde_x3_y1.png",
+      "x": 3,
+      "y": 1,
+      "origin_global": [
+        5760,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_021",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            1560,
+            785,
+            1635,
+            803
+          ],
+          "rect_global_xyxy": [
+            7320,
+            1865,
+            7395,
+            1883
+          ]
+        }
+      ],
+      "pixels_non_transparents": 638,
+      "transparent_pct": 99.9692,
+      "sha256": "dd8c45011e7bde0c3c8355c20bc8b11df7c037800bd59d9e02f0c965344cdff9"
+    },
+    {
+      "file": "monde_x4_y1.png",
+      "x": 4,
+      "y": 1,
+      "origin_global": [
+        7680,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_030",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            1040,
+            370,
+            1075,
+            440
+          ],
+          "rect_global_xyxy": [
+            8720,
+            1450,
+            8755,
+            1520
+          ]
+        }
+      ],
+      "pixels_non_transparents": 1169,
+      "transparent_pct": 99.9436,
+      "sha256": "84d87a440e3094b7faeed7836993f42a1b097251d33f2d709fd5237825fb2d26"
+    },
+    {
+      "file": "monde_x5_y1.png",
+      "x": 5,
+      "y": 1,
+      "origin_global": [
+        9600,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_022",
+          "type": "roseaux",
+          "rect_local_xyxy": [
+            200,
+            785,
+            380,
+            836
+          ],
+          "rect_global_xyxy": [
+            9800,
+            1865,
+            9980,
+            1916
+          ]
+        },
+        {
+          "id": "fg_023",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            425,
+            785,
+            525,
+            806
+          ],
+          "rect_global_xyxy": [
+            10025,
+            1865,
+            10125,
+            1886
+          ]
+        },
+        {
+          "id": "fg_034",
+          "type": "linteau_bois",
+          "rect_local_xyxy": [
+            507,
+            455,
+            693,
+            507
+          ],
+          "rect_global_xyxy": [
+            10107,
+            1535,
+            10293,
+            1587
+          ]
+        },
+        {
+          "id": "fg_035",
+          "type": "linteau_bois",
+          "rect_local_xyxy": [
+            1907,
+            455,
+            1920,
+            507
+          ],
+          "rect_global_xyxy": [
+            11507,
+            1535,
+            11520,
+            1587
+          ]
+        }
+      ],
+      "pixels_non_transparents": 11322,
+      "transparent_pct": 99.454,
+      "sha256": "83d6dc0af419d7d2c3ca9f09c1326e8944fb34a408618a01e13b56c5a8b2b6a6"
+    },
+    {
+      "file": "monde_x6_y1.png",
+      "x": 6,
+      "y": 1,
+      "origin_global": [
+        11520,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_024",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            275,
+            785,
+            425,
+            811
+          ],
+          "rect_global_xyxy": [
+            11795,
+            1865,
+            11945,
+            1891
+          ]
+        },
+        {
+          "id": "fg_025",
+          "type": "herbes_fleuries",
+          "rect_local_xyxy": [
+            1120,
+            785,
+            1299,
+            828
+          ],
+          "rect_global_xyxy": [
+            12640,
+            1865,
+            12819,
+            1908
+          ]
+        },
+        {
+          "id": "fg_026",
+          "type": "herbes_feuilles",
+          "rect_local_xyxy": [
+            1841,
+            785,
+            1920,
+            825
+          ],
+          "rect_global_xyxy": [
+            13361,
+            1865,
+            13440,
+            1905
+          ]
+        },
+        {
+          "id": "fg_031",
+          "type": "branche_automne",
+          "rect_local_xyxy": [
+            600,
+            245,
+            920,
+            423
+          ],
+          "rect_global_xyxy": [
+            12120,
+            1325,
+            12440,
+            1503
+          ]
+        },
+        {
+          "id": "fg_032",
+          "type": "lanterne_laiton",
+          "rect_local_xyxy": [
+            1280,
+            430,
+            1316,
+            500
+          ],
+          "rect_global_xyxy": [
+            12800,
+            1510,
+            12836,
+            1580
+          ]
+        },
+        {
+          "id": "fg_035",
+          "type": "linteau_bois",
+          "rect_local_xyxy": [
+            0,
+            455,
+            173,
+            507
+          ],
+          "rect_global_xyxy": [
+            11520,
+            1535,
+            11693,
+            1587
+          ]
+        }
+      ],
+      "pixels_non_transparents": 38929,
+      "transparent_pct": 98.1226,
+      "sha256": "48a1a8a34885a2347d05083d9a5c9a9c28578b7fee68897f83f3269b477b7736"
+    },
+    {
+      "file": "monde_x7_y1.png",
+      "x": 7,
+      "y": 1,
+      "origin_global": [
+        13440,
+        1080
+      ],
+      "objets": [
+        {
+          "id": "fg_026",
+          "type": "herbes_feuilles",
+          "rect_local_xyxy": [
+            0,
+            785,
+            110,
+            825
+          ],
+          "rect_global_xyxy": [
+            13440,
+            1865,
+            13550,
+            1905
+          ]
+        },
+        {
+          "id": "fg_027",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            1070,
+            785,
+            1215,
+            810
+          ],
+          "rect_global_xyxy": [
+            14510,
+            1865,
+            14655,
+            1890
+          ]
+        },
+        {
+          "id": "fg_033",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            1150,
+            380,
+            1189,
+            455
+          ],
+          "rect_global_xyxy": [
+            14590,
+            1460,
+            14629,
+            1535
+          ]
+        }
+      ],
+      "pixels_non_transparents": 4817,
+      "transparent_pct": 99.7677,
+      "sha256": "07f4d7e7846804d51320f65a75123ffd4e6f69c263ee3ca98b82786a0b26055a"
+    },
+    {
+      "file": "monde_x0_y2.png",
+      "x": 0,
+      "y": 2,
+      "origin_global": [
+        0,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_037",
+          "type": "racines",
+          "rect_local_xyxy": [
+            480,
+            281,
+            730,
+            430
+          ],
+          "rect_global_xyxy": [
+            480,
+            2441,
+            730,
+            2590
+          ]
+        },
+        {
+          "id": "fg_038",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            900,
+            445,
+            937,
+            520
+          ],
+          "rect_global_xyxy": [
+            900,
+            2605,
+            937,
+            2680
+          ]
+        }
+      ],
+      "pixels_non_transparents": 11011,
+      "transparent_pct": 99.469,
+      "sha256": "a01fcc97ad03cd80ba9735e46db3cb5a8ef3ba2602953cab433bacb3d7310f92"
+    },
+    {
+      "file": "monde_x1_y2.png",
+      "x": 1,
+      "y": 2,
+      "origin_global": [
+        1920,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_039",
+          "type": "racines",
+          "rect_local_xyxy": [
+            60,
+            271,
+            340,
+            425
+          ],
+          "rect_global_xyxy": [
+            1980,
+            2431,
+            2260,
+            2585
+          ]
+        },
+        {
+          "id": "fg_040",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            780,
+            440,
+            816,
+            513
+          ],
+          "rect_global_xyxy": [
+            2700,
+            2600,
+            2736,
+            2673
+          ]
+        },
+        {
+          "id": "fg_041",
+          "type": "racines",
+          "rect_local_xyxy": [
+            1815,
+            256,
+            1920,
+            430
+          ],
+          "rect_global_xyxy": [
+            3735,
+            2416,
+            3840,
+            2590
+          ]
+        }
+      ],
+      "pixels_non_transparents": 19877,
+      "transparent_pct": 99.0414,
+      "sha256": "55d233062f1963a82d0f9a05558a7673a02ca7793d3fbf37c912acf6bcf86f76"
+    },
+    {
+      "file": "monde_x2_y2.png",
+      "x": 2,
+      "y": 2,
+      "origin_global": [
+        3840,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_041",
+          "type": "racines",
+          "rect_local_xyxy": [
+            0,
+            256,
+            225,
+            430
+          ],
+          "rect_global_xyxy": [
+            3840,
+            2416,
+            4065,
+            2590
+          ]
+        },
+        {
+          "id": "fg_042",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            340,
+            440,
+            375,
+            510
+          ],
+          "rect_global_xyxy": [
+            4180,
+            2600,
+            4215,
+            2670
+          ]
+        },
+        {
+          "id": "fg_043",
+          "type": "racines",
+          "rect_local_xyxy": [
+            980,
+            286,
+            1310,
+            460
+          ],
+          "rect_global_xyxy": [
+            4820,
+            2446,
+            5150,
+            2620
+          ]
+        },
+        {
+          "id": "fg_051",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            1090,
+            785,
+            1250,
+            813
+          ],
+          "rect_global_xyxy": [
+            4930,
+            2945,
+            5090,
+            2973
+          ]
+        }
+      ],
+      "pixels_non_transparents": 25867,
+      "transparent_pct": 98.7526,
+      "sha256": "5eb5349879d59355a45e54f3ea3c3d0d601b2efb30f4e2cdaf50e0b1b957aecd"
+    },
+    {
+      "file": "monde_x3_y2.png",
+      "x": 3,
+      "y": 2,
+      "origin_global": [
+        5760,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_044",
+          "type": "racines",
+          "rect_local_xyxy": [
+            130,
+            341,
+            390,
+            484
+          ],
+          "rect_global_xyxy": [
+            5890,
+            2501,
+            6150,
+            2644
+          ]
+        },
+        {
+          "id": "fg_045",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            1050,
+            420,
+            1082,
+            485
+          ],
+          "rect_global_xyxy": [
+            6810,
+            2580,
+            6842,
+            2645
+          ]
+        },
+        {
+          "id": "fg_052",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            300,
+            785,
+            430,
+            810
+          ],
+          "rect_global_xyxy": [
+            6060,
+            2945,
+            6190,
+            2970
+          ]
+        },
+        {
+          "id": "fg_053",
+          "type": "roseaux",
+          "rect_local_xyxy": [
+            1690,
+            785,
+            1845,
+            831
+          ],
+          "rect_global_xyxy": [
+            7450,
+            2945,
+            7605,
+            2991
+          ]
+        },
+        {
+          "id": "fg_054",
+          "type": "roseaux",
+          "rect_local_xyxy": [
+            1830,
+            785,
+            1920,
+            834
+          ],
+          "rect_global_xyxy": [
+            7590,
+            2945,
+            7680,
+            2994
+          ]
+        }
+      ],
+      "pixels_non_transparents": 16360,
+      "transparent_pct": 99.211,
+      "sha256": "4fd14e106436eecd88701862124ba796c708103949c764a4fdca945170e5ec03"
+    },
+    {
+      "file": "monde_x4_y2.png",
+      "x": 4,
+      "y": 2,
+      "origin_global": [
+        7680,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_054",
+          "type": "roseaux",
+          "rect_local_xyxy": [
+            0,
+            785,
+            95,
+            834
+          ],
+          "rect_global_xyxy": [
+            7680,
+            2945,
+            7775,
+            2994
+          ]
+        },
+        {
+          "id": "fg_055",
+          "type": "roseaux",
+          "rect_local_xyxy": [
+            1270,
+            785,
+            1455,
+            832
+          ],
+          "rect_global_xyxy": [
+            8950,
+            2945,
+            9135,
+            2992
+          ]
+        }
+      ],
+      "pixels_non_transparents": 5750,
+      "transparent_pct": 99.7227,
+      "sha256": "cb110a6d9f3be898c7e2ef4ee206a676b3519a37810ca7ecbcbc94cfc438bdd7"
+    },
+    {
+      "file": "monde_x5_y2.png",
+      "x": 5,
+      "y": 2,
+      "origin_global": [
+        9600,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_036",
+          "type": "linteau_pierre",
+          "rect_local_xyxy": [
+            1501,
+            455,
+            1698,
+            507
+          ],
+          "rect_global_xyxy": [
+            11101,
+            2615,
+            11298,
+            2667
+          ]
+        },
+        {
+          "id": "fg_046",
+          "type": "racines",
+          "rect_local_xyxy": [
+            850,
+            301,
+            1130,
+            450
+          ],
+          "rect_global_xyxy": [
+            10450,
+            2461,
+            10730,
+            2610
+          ]
+        },
+        {
+          "id": "fg_056",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            180,
+            785,
+            280,
+            805
+          ],
+          "rect_global_xyxy": [
+            9780,
+            2945,
+            9880,
+            2965
+          ]
+        }
+      ],
+      "pixels_non_transparents": 18440,
+      "transparent_pct": 99.1107,
+      "sha256": "628688dd71a2e16ed5c54e9a1e5292d2637a70e901cac709755070f2a5ebb8f4"
+    },
+    {
+      "file": "monde_x6_y2.png",
+      "x": 6,
+      "y": 2,
+      "origin_global": [
+        11520,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_047",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            330,
+            340,
+            368,
+            416
+          ],
+          "rect_global_xyxy": [
+            11850,
+            2500,
+            11888,
+            2576
+          ]
+        },
+        {
+          "id": "fg_048",
+          "type": "racines",
+          "rect_local_xyxy": [
+            1160,
+            251,
+            1440,
+            415
+          ],
+          "rect_global_xyxy": [
+            12680,
+            2411,
+            12960,
+            2575
+          ]
+        },
+        {
+          "id": "fg_057",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            810,
+            785,
+            940,
+            812
+          ],
+          "rect_global_xyxy": [
+            12330,
+            2945,
+            12460,
+            2972
+          ]
+        }
+      ],
+      "pixels_non_transparents": 14877,
+      "transparent_pct": 99.2826,
+      "sha256": "64b5aab4d9563e2d6ad91f45e8fec710344b5f0ca994823267dc15d1d68b76cf"
+    },
+    {
+      "file": "monde_x7_y2.png",
+      "x": 7,
+      "y": 2,
+      "origin_global": [
+        13440,
+        2160
+      ],
+      "objets": [
+        {
+          "id": "fg_049",
+          "type": "lanterne_fer",
+          "rect_local_xyxy": [
+            80,
+            440,
+            115,
+            510
+          ],
+          "rect_global_xyxy": [
+            13520,
+            2600,
+            13555,
+            2670
+          ]
+        },
+        {
+          "id": "fg_050",
+          "type": "racines",
+          "rect_local_xyxy": [
+            980,
+            281,
+            1240,
+            430
+          ],
+          "rect_global_xyxy": [
+            14420,
+            2441,
+            14680,
+            2590
+          ]
+        },
+        {
+          "id": "fg_058",
+          "type": "mousse",
+          "rect_local_xyxy": [
+            990,
+            785,
+            1160,
+            814
+          ],
+          "rect_global_xyxy": [
+            14430,
+            2945,
+            14600,
+            2974
+          ]
+        }
+      ],
+      "pixels_non_transparents": 13428,
+      "transparent_pct": 99.3524,
+      "sha256": "148ffee5a6b75021fec2744e6c14e5b7a9432368d02d7ac9c036e9c2de28133f"
+    }
+  ],
+  "qa": {
+    "png_count": 24,
+    "blank_intentional": [
+      "monde_x3_y0.png",
+      "monde_x4_y0.png",
+      "monde_x5_y0.png"
+    ],
+    "seams_verified": 37,
+    "seams_crossing_content": 7,
+    "seams": [
+      {
+        "axis": "x",
+        "x": 1920,
+        "y": 0,
+        "crossing_pixels": 105
+      },
+      {
+        "axis": "x",
+        "x": 3840,
+        "y": 0,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 5760,
+        "y": 0,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 7680,
+        "y": 0,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 9600,
+        "y": 0,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 11520,
+        "y": 0,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 13440,
+        "y": 0,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 1920,
+        "y": 1080,
+        "crossing_pixels": 28
+      },
+      {
+        "axis": "x",
+        "x": 3840,
+        "y": 1080,
+        "crossing_pixels": 19
+      },
+      {
+        "axis": "x",
+        "x": 5760,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 7680,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 9600,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 11520,
+        "y": 1080,
+        "crossing_pixels": 50
+      },
+      {
+        "axis": "x",
+        "x": 13440,
+        "y": 1080,
+        "crossing_pixels": 21
+      },
+      {
+        "axis": "x",
+        "x": 1920,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 3840,
+        "y": 2160,
+        "crossing_pixels": 75
+      },
+      {
+        "axis": "x",
+        "x": 5760,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 7680,
+        "y": 2160,
+        "crossing_pixels": 23
+      },
+      {
+        "axis": "x",
+        "x": 9600,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 11520,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "x",
+        "x": 13440,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 0,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 1920,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 3840,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 5760,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 7680,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 9600,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 11520,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 13440,
+        "y": 1080,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 0,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 1920,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 3840,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 5760,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 7680,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 9600,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 11520,
+        "y": 2160,
+        "crossing_pixels": 0
+      },
+      {
+        "axis": "y",
+        "x": 13440,
+        "y": 2160,
+        "crossing_pixels": 0
+      }
+    ],
+    "geometry_violations": []
+  }
+}

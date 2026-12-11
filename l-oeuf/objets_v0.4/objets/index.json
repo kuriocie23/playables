@@ -1,0 +1,1544 @@
+{
+  "version": "0.4",
+  "compte": 50,
+  "format": "PNG RGBA",
+  "origine_coordonnees": "coin supérieur gauche du PNG; x vers la droite, y vers le bas",
+  "echelle": "1 px de sprite = 1 px de monde à la taille conseillée; créature de référence 135 px",
+  "note": "Types d’interaction, points de prise et pivots sont des propositions de métadonnées à valider dans le moteur Gravity.",
+  "objets": [
+    {
+      "id": "pomme",
+      "nom": "Pomme",
+      "fichier": "pomme.png",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 61,
+        "hauteur": 62
+      },
+      "dimensions_visibles": {
+        "largeur": 53,
+        "hauteur": 54
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 54,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 30.0,
+        "y": 30.5
+      },
+      "point_prise_px": {
+        "x": 30.0,
+        "y": 30.5
+      },
+      "sha256": "f96203965fa90b5ff68674058847e9cf017a6503cfd3b5390ff4162517fa279c"
+    },
+    {
+      "id": "poire",
+      "nom": "Poire",
+      "fichier": "poire.png",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 58,
+        "hauteur": 66
+      },
+      "dimensions_visibles": {
+        "largeur": 50,
+        "hauteur": 58
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 58,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 28.5,
+        "y": 32.5
+      },
+      "point_prise_px": {
+        "x": 28.5,
+        "y": 35.35
+      },
+      "sha256": "57e5a643806271c5d6e24d1be1346be7fea46aedb2b90e3fe67e17765244ff3a"
+    },
+    {
+      "id": "raisin",
+      "nom": "Raisin",
+      "fichier": "raisin.png",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 56,
+        "hauteur": 66
+      },
+      "dimensions_visibles": {
+        "largeur": 48,
+        "hauteur": 58
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 58,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 27.5,
+        "y": 32.5
+      },
+      "point_prise_px": {
+        "x": 29.85,
+        "y": 18.25
+      },
+      "sha256": "aee449ab136834ad1de66a63ec1ab5f844e9a091891c327a1d5449c151581ec3"
+    },
+    {
+      "id": "prune",
+      "nom": "Prune",
+      "fichier": "prune.png",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 56,
+        "hauteur": 56
+      },
+      "dimensions_visibles": {
+        "largeur": 48,
+        "hauteur": 48
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 48,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 27.5,
+        "y": 27.5
+      },
+      "point_prise_px": {
+        "x": 27.5,
+        "y": 27.5
+      },
+      "sha256": "19560d330dc994223f94a8e5ba0f5c28d3c310a18faaf46f78d00002340b729e"
+    },
+    {
+      "id": "baie",
+      "nom": "Baie",
+      "fichier": "baie.png",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 42,
+        "hauteur": 48
+      },
+      "dimensions_visibles": {
+        "largeur": 34,
+        "hauteur": 40
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 40,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 20.5,
+        "y": 23.5
+      },
+      "point_prise_px": {
+        "x": 20.5,
+        "y": 23.5
+      },
+      "sha256": "7b64546e30bb6b6a90fb2bef5975b3233c21ac21a284aaeb81b8ada60e915df1"
+    },
+    {
+      "id": "noix",
+      "nom": "Noix",
+      "fichier": "noix.png",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 50,
+        "hauteur": 47
+      },
+      "dimensions_visibles": {
+        "largeur": 42,
+        "hauteur": 39
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 42,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "casser",
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 24.5,
+        "y": 23.0
+      },
+      "point_prise_px": {
+        "x": 24.5,
+        "y": 23.0
+      },
+      "sha256": "8fd78e3813f37c6686cb3d0e4c6187c56581ea471f38f91ca13e226a9bdab8ef"
+    },
+    {
+      "id": "carotte",
+      "nom": "Carotte",
+      "fichier": "carotte.png",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 75,
+        "hauteur": 78
+      },
+      "dimensions_visibles": {
+        "largeur": 67,
+        "hauteur": 70
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 70,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "arracher",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 37.0,
+        "y": 38.5
+      },
+      "point_prise_px": {
+        "x": 40.3,
+        "y": 35.05
+      },
+      "sha256": "be0b7ddf7b7ed840920e073c2293433883da16d9ff4a4c5130778a643e92bdcf"
+    },
+    {
+      "id": "navet",
+      "nom": "Navet",
+      "fichier": "navet.png",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 62,
+        "hauteur": 70
+      },
+      "dimensions_visibles": {
+        "largeur": 54,
+        "hauteur": 62
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 62,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "arracher",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 30.5,
+        "y": 34.5
+      },
+      "point_prise_px": {
+        "x": 30.5,
+        "y": 37.55
+      },
+      "sha256": "e86bddee7cb41a9a6149f584e431c30d208c9e3526f643d72545aef3e0a3a838"
+    },
+    {
+      "id": "tomate",
+      "nom": "Tomate",
+      "fichier": "tomate.png",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 62,
+        "hauteur": 59
+      },
+      "dimensions_visibles": {
+        "largeur": 54,
+        "hauteur": 51
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 54,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 30.5,
+        "y": 29.0
+      },
+      "point_prise_px": {
+        "x": 30.5,
+        "y": 29.0
+      },
+      "sha256": "24d6f136292d0204ff9e5150077f79951ea8a3a3f7484d267d44a4b229635bdf"
+    },
+    {
+      "id": "citrouille",
+      "nom": "Citrouille",
+      "fichier": "citrouille.png",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 95,
+        "hauteur": 96
+      },
+      "dimensions_visibles": {
+        "largeur": 87,
+        "hauteur": 88
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 88,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "pousser",
+        "récolter"
+      ],
+      "pivot_px": {
+        "x": 47.0,
+        "y": 47.5
+      },
+      "point_prise_px": {
+        "x": 47.0,
+        "y": 47.5
+      },
+      "sha256": "228b8d36b1fdc6c03fea2b3ee1770024302caab2a4a049f7f06a1e78d47d3149"
+    },
+    {
+      "id": "radis",
+      "nom": "Radis",
+      "fichier": "radis.png",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 57,
+        "hauteur": 63
+      },
+      "dimensions_visibles": {
+        "largeur": 49,
+        "hauteur": 55
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 55,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "manger",
+        "arracher",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 28.0,
+        "y": 31.0
+      },
+      "point_prise_px": {
+        "x": 25.6,
+        "y": 33.7
+      },
+      "sha256": "fcb859fe51d0191b9906a06a8dcce9a83b254b23333baaf769737493f6198ff4"
+    },
+    {
+      "id": "ballon",
+      "nom": "Ballon",
+      "fichier": "ballon.png",
+      "categorie": "jouet",
+      "dimensions": {
+        "largeur": 76,
+        "hauteur": 74
+      },
+      "dimensions_visibles": {
+        "largeur": 68,
+        "hauteur": 66
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 68,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "lancer",
+        "rouler",
+        "rebondir"
+      ],
+      "pivot_px": {
+        "x": 37.5,
+        "y": 36.5
+      },
+      "point_prise_px": {
+        "x": 37.5,
+        "y": 36.5
+      },
+      "sha256": "8578fe9837dd68ffe53f1686514bb0d09788145cc4d25bffc6342a90236bbe58"
+    },
+    {
+      "id": "balle_rebondissante",
+      "nom": "Balle rebondissante",
+      "fichier": "balle_rebondissante.png",
+      "categorie": "jouet",
+      "dimensions": {
+        "largeur": 52,
+        "hauteur": 51
+      },
+      "dimensions_visibles": {
+        "largeur": 44,
+        "hauteur": 43
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 44,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "lancer",
+        "rebondir"
+      ],
+      "pivot_px": {
+        "x": 25.5,
+        "y": 25.0
+      },
+      "point_prise_px": {
+        "x": 25.5,
+        "y": 25.0
+      },
+      "sha256": "280ba1f173336ee83f4877f5d959f2084450c952d8723ad9e9c2edf1858b823c"
+    },
+    {
+      "id": "toupie",
+      "nom": "Toupie",
+      "fichier": "toupie.png",
+      "categorie": "jouet",
+      "dimensions": {
+        "largeur": 57,
+        "hauteur": 68
+      },
+      "dimensions_visibles": {
+        "largeur": 49,
+        "hauteur": 60
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 60,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "faire tourner",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 28.0,
+        "y": 33.5
+      },
+      "point_prise_px": {
+        "x": 30.4,
+        "y": 11.08
+      },
+      "sha256": "cb421739cffe8dc7be2d600fe7805ed1c602e1db5b134ad2c8e5a83d3c38a9e3"
+    },
+    {
+      "id": "tambour",
+      "nom": "Tambour",
+      "fichier": "tambour.png",
+      "categorie": "musique",
+      "dimensions": {
+        "largeur": 86,
+        "hauteur": 79
+      },
+      "dimensions_visibles": {
+        "largeur": 78,
+        "hauteur": 71
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 78,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "frapper",
+        "jouer"
+      ],
+      "pivot_px": {
+        "x": 42.5,
+        "y": 74.0
+      },
+      "point_prise_px": {
+        "x": 42.5,
+        "y": 56.5
+      },
+      "sha256": "3030dcabe8888c7d8b1bbbb4bf5ce8504791178c4c09c921c8571098bf72cd04"
+    },
+    {
+      "id": "flute",
+      "nom": "Flûte",
+      "fichier": "flute.png",
+      "categorie": "musique",
+      "dimensions": {
+        "largeur": 80,
+        "hauteur": 84
+      },
+      "dimensions_visibles": {
+        "largeur": 72,
+        "hauteur": 76
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 76,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "souffler",
+        "jouer",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 39.5,
+        "y": 41.5
+      },
+      "point_prise_px": {
+        "x": 39.5,
+        "y": 41.5
+      },
+      "sha256": "33655b361b84d4e21b33a815a2d4582679511bcb2ebdc326219907f3b242420d"
+    },
+    {
+      "id": "carillon",
+      "nom": "Carillon",
+      "fichier": "carillon.png",
+      "categorie": "musique",
+      "dimensions": {
+        "largeur": 52,
+        "hauteur": 84
+      },
+      "dimensions_visibles": {
+        "largeur": 44,
+        "hauteur": 76
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 76,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "agiter",
+        "suspendre"
+      ],
+      "pivot_px": {
+        "x": 25.5,
+        "y": 5.5
+      },
+      "point_prise_px": null,
+      "sha256": "095bae049966062aefa2aae3dc5859cd11f11d6db78563609a9b102fedefb03c"
+    },
+    {
+      "id": "arrosoir",
+      "nom": "Arrosoir",
+      "fichier": "arrosoir.png",
+      "categorie": "jardinage",
+      "dimensions": {
+        "largeur": 86,
+        "hauteur": 70
+      },
+      "dimensions_visibles": {
+        "largeur": 78,
+        "hauteur": 62
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 78,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "arroser",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 42.5,
+        "y": 65.0
+      },
+      "point_prise_px": {
+        "x": 59.44,
+        "y": 18.03
+      },
+      "sha256": "ed56f28c0539a7e4395aaa46f3fc2fcef67aa02ffb4d5aac8738a396c5b01128"
+    },
+    {
+      "id": "pelle",
+      "nom": "Pelle",
+      "fichier": "pelle.png",
+      "categorie": "jardinage",
+      "dimensions": {
+        "largeur": 72,
+        "hauteur": 90
+      },
+      "dimensions_visibles": {
+        "largeur": 64,
+        "hauteur": 82
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 82,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "creuser",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 35.5,
+        "y": 44.5
+      },
+      "point_prise_px": {
+        "x": 51.25,
+        "y": 20.2
+      },
+      "sha256": "449daad2d97ccb88326a1a962784c90ea9c8245394a74307aedcb9a51d7e9432"
+    },
+    {
+      "id": "seau",
+      "nom": "Seau",
+      "fichier": "seau.png",
+      "categorie": "jardinage",
+      "dimensions": {
+        "largeur": 68,
+        "hauteur": 78
+      },
+      "dimensions_visibles": {
+        "largeur": 60,
+        "hauteur": 70
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 70,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "remplir",
+        "transporter"
+      ],
+      "pivot_px": {
+        "x": 33.5,
+        "y": 73.0
+      },
+      "point_prise_px": {
+        "x": 33.5,
+        "y": 12.97
+      },
+      "sha256": "b1e1fc91169194d116572cfa5e82bd5d26447813d61b29e1e9d498b4e4beaf33"
+    },
+    {
+      "id": "panier",
+      "nom": "Panier",
+      "fichier": "panier.png",
+      "categorie": "conteneur",
+      "dimensions": {
+        "largeur": 84,
+        "hauteur": 84
+      },
+      "dimensions_visibles": {
+        "largeur": 76,
+        "hauteur": 76
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 76,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "ramasser",
+        "transporter"
+      ],
+      "pivot_px": {
+        "x": 41.5,
+        "y": 79.0
+      },
+      "point_prise_px": {
+        "x": 41.5,
+        "y": 16.0
+      },
+      "sha256": "398d05253d5bc3878c60634d6c80cf546c2619f974d00f823a7c23ce141bcb0d"
+    },
+    {
+      "id": "livre",
+      "nom": "Livre",
+      "fichier": "livre.png",
+      "categorie": "loisir",
+      "dimensions": {
+        "largeur": 74,
+        "hauteur": 71
+      },
+      "dimensions_visibles": {
+        "largeur": 66,
+        "hauteur": 63
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 66,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "ouvrir",
+        "lire",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 36.5,
+        "y": 35.0
+      },
+      "point_prise_px": {
+        "x": 36.5,
+        "y": 38.1
+      },
+      "sha256": "89edb08611f1400ca88259a90c22d8e54466673fc80de9dd3271b84411e37ee5"
+    },
+    {
+      "id": "peluche",
+      "nom": "Peluche",
+      "fichier": "peluche.png",
+      "categorie": "jouet",
+      "dimensions": {
+        "largeur": 73,
+        "hauteur": 78
+      },
+      "dimensions_visibles": {
+        "largeur": 65,
+        "hauteur": 70
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 70,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "câliner",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 36.0,
+        "y": 73.0
+      },
+      "point_prise_px": {
+        "x": 36.0,
+        "y": 45.4
+      },
+      "sha256": "9fb4f70d34af4fccc42d16fb3cfb4477fdd09bae998307e7f5076f605886f179"
+    },
+    {
+      "id": "bouton",
+      "nom": "Bouton",
+      "fichier": "bouton.png",
+      "categorie": "machine",
+      "dimensions": {
+        "largeur": 64,
+        "hauteur": 54
+      },
+      "dimensions_visibles": {
+        "largeur": 56,
+        "hauteur": 46
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 56,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "appuyer"
+      ],
+      "pivot_px": {
+        "x": 31.5,
+        "y": 49.0
+      },
+      "point_prise_px": null,
+      "sha256": "1c17ce02db716ea1ad73412276b1cadfd4636dc7033e36dbeb2a2334116ba7ec"
+    },
+    {
+      "id": "levier",
+      "nom": "Levier",
+      "fichier": "levier.png",
+      "categorie": "machine",
+      "dimensions": {
+        "largeur": 69,
+        "hauteur": 80
+      },
+      "dimensions_visibles": {
+        "largeur": 61,
+        "hauteur": 72
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 72,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "basculer"
+      ],
+      "pivot_px": {
+        "x": 34.0,
+        "y": 75.0
+      },
+      "point_prise_px": {
+        "x": 49.0,
+        "y": 13.23
+      },
+      "sha256": "3fc17ae53e70b0b739c90a86776c4e82c42ca3f08a3dc457062c5dc758191e18"
+    },
+    {
+      "id": "engrenage",
+      "nom": "Engrenage",
+      "fichier": "engrenage.png",
+      "categorie": "machine",
+      "dimensions": {
+        "largeur": 73,
+        "hauteur": 72
+      },
+      "dimensions_visibles": {
+        "largeur": 65,
+        "hauteur": 64
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 65,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "tourner",
+        "assembler"
+      ],
+      "pivot_px": {
+        "x": 36.0,
+        "y": 35.5
+      },
+      "point_prise_px": {
+        "x": 55.2,
+        "y": 35.5
+      },
+      "sha256": "c1b05f4ab4e5d99c41628a1866559a82848c2788cd36934888b583392a58865a"
+    },
+    {
+      "id": "tube",
+      "nom": "Tube",
+      "fichier": "tube.png",
+      "categorie": "laboratoire",
+      "dimensions": {
+        "largeur": 39,
+        "hauteur": 74
+      },
+      "dimensions_visibles": {
+        "largeur": 31,
+        "hauteur": 66
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 66,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "remplir",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 19.0,
+        "y": 69.0
+      },
+      "point_prise_px": {
+        "x": 19.0,
+        "y": 33.25
+      },
+      "sha256": "a3749db36a73dd09a260926d906c66fcb1c326ccbe5b372f4aa611e9d1d17a87"
+    },
+    {
+      "id": "console_adn",
+      "nom": "Console ADN",
+      "fichier": "console_adn.png",
+      "categorie": "laboratoire",
+      "dimensions": {
+        "largeur": 98,
+        "hauteur": 72
+      },
+      "dimensions_visibles": {
+        "largeur": 90,
+        "hauteur": 64
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 90,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "examiner",
+        "activer"
+      ],
+      "pivot_px": {
+        "x": 48.5,
+        "y": 67.0
+      },
+      "point_prise_px": null,
+      "sha256": "9705ff5ae24abb02211df42e869fbe20497f8f92e2cb5af23f0bfb99cf69b371"
+    },
+    {
+      "id": "incubateur",
+      "nom": "Incubateur",
+      "fichier": "incubateur.png",
+      "categorie": "laboratoire",
+      "dimensions": {
+        "largeur": 90,
+        "hauteur": 96
+      },
+      "dimensions_visibles": {
+        "largeur": 82,
+        "hauteur": 88
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 88,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "incuber",
+        "activer"
+      ],
+      "pivot_px": {
+        "x": 44.5,
+        "y": 91.0
+      },
+      "point_prise_px": null,
+      "sha256": "c6757eababa5690bf6bd1c66ffa0dc274a8e7635d0835468106c449d6e1d89a2"
+    },
+    {
+      "id": "lampe",
+      "nom": "Lampe",
+      "fichier": "lampe.png",
+      "categorie": "machine",
+      "dimensions": {
+        "largeur": 77,
+        "hauteur": 86
+      },
+      "dimensions_visibles": {
+        "largeur": 69,
+        "hauteur": 78
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 78,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "allumer",
+        "éteindre"
+      ],
+      "pivot_px": {
+        "x": 38.0,
+        "y": 81.0
+      },
+      "point_prise_px": null,
+      "sha256": "7b68abcf71aa576a7aa2999acf9809dd12ac2a358f1cf43d7daa018d11760968"
+    },
+    {
+      "id": "ventilateur",
+      "nom": "Ventilateur",
+      "fichier": "ventilateur.png",
+      "categorie": "machine",
+      "dimensions": {
+        "largeur": 79,
+        "hauteur": 92
+      },
+      "dimensions_visibles": {
+        "largeur": 71,
+        "hauteur": 84
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 84,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "allumer",
+        "éteindre"
+      ],
+      "pivot_px": {
+        "x": 39.0,
+        "y": 87.0
+      },
+      "point_prise_px": null,
+      "sha256": "bea6c5df759aed97804609fedd5f2a3d2fd9767ea6f143eba7bd1e4861fcd8b5"
+    },
+    {
+      "id": "graine",
+      "nom": "Graine",
+      "fichier": "graine.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 44,
+        "hauteur": 48
+      },
+      "dimensions_visibles": {
+        "largeur": 36,
+        "hauteur": 40
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 40,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "planter",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 21.5,
+        "y": 23.5
+      },
+      "point_prise_px": {
+        "x": 21.5,
+        "y": 23.5
+      },
+      "sha256": "08f231261ef3080a6ee66c7e4b418e19ec32435400ba16288ca97aa6874c56b3"
+    },
+    {
+      "id": "pousse",
+      "nom": "Pousse",
+      "fichier": "pousse.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 68,
+        "hauteur": 60
+      },
+      "dimensions_visibles": {
+        "largeur": 60,
+        "hauteur": 52
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 60,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "arroser",
+        "faire pousser"
+      ],
+      "pivot_px": {
+        "x": 33.5,
+        "y": 55.0
+      },
+      "point_prise_px": null,
+      "sha256": "764e4fc97a50a871133572c692abd03b5b66ea0437721fc67ab7e1b669487ef0"
+    },
+    {
+      "id": "fleur",
+      "nom": "Fleur",
+      "fichier": "fleur.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 74,
+        "hauteur": 70
+      },
+      "dimensions_visibles": {
+        "largeur": 66,
+        "hauteur": 62
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 66,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "sentir",
+        "cueillir"
+      ],
+      "pivot_px": {
+        "x": 36.5,
+        "y": 65.0
+      },
+      "point_prise_px": {
+        "x": 36.5,
+        "y": 49.75
+      },
+      "sha256": "e8656839488d91ac7da6637ee53f7386edf2b5dfa0c2f501846db5b11de20f0b"
+    },
+    {
+      "id": "champignon",
+      "nom": "Champignon",
+      "fichier": "champignon.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 68,
+        "hauteur": 66
+      },
+      "dimensions_visibles": {
+        "largeur": 60,
+        "hauteur": 58
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 60,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "cueillir",
+        "examiner"
+      ],
+      "pivot_px": {
+        "x": 33.5,
+        "y": 61.0
+      },
+      "point_prise_px": {
+        "x": 33.5,
+        "y": 46.75
+      },
+      "sha256": "ad5c8db6abc96b3b3cc281ddd483c5b0a4f444750669394d94571ebcb1e69c25"
+    },
+    {
+      "id": "cristal",
+      "nom": "Cristal",
+      "fichier": "cristal.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 73,
+        "hauteur": 78
+      },
+      "dimensions_visibles": {
+        "largeur": 65,
+        "hauteur": 70
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 70,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "collecter",
+        "examiner"
+      ],
+      "pivot_px": {
+        "x": 36.0,
+        "y": 73.0
+      },
+      "point_prise_px": {
+        "x": 36.0,
+        "y": 55.75
+      },
+      "sha256": "1d4439df896f21cad3b7e6fb150da58f20a686fb520d90b818cfc0fbd532946f"
+    },
+    {
+      "id": "coquillage",
+      "nom": "Coquillage",
+      "fichier": "coquillage.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 60,
+        "hauteur": 52
+      },
+      "dimensions_visibles": {
+        "largeur": 52,
+        "hauteur": 44
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 52,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "ramasser",
+        "écouter"
+      ],
+      "pivot_px": {
+        "x": 29.5,
+        "y": 25.5
+      },
+      "point_prise_px": {
+        "x": 29.5,
+        "y": 27.65
+      },
+      "sha256": "a6bb6edb836a3bb85632662976e8872a4cffd49954a97f3b17cda81138cf93f4"
+    },
+    {
+      "id": "miel",
+      "nom": "Miel",
+      "fichier": "miel.png",
+      "categorie": "aliment",
+      "dimensions": {
+        "largeur": 76,
+        "hauteur": 71
+      },
+      "dimensions_visibles": {
+        "largeur": 68,
+        "hauteur": 63
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 68,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "ouvrir",
+        "manger",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 37.5,
+        "y": 66.0
+      },
+      "point_prise_px": {
+        "x": 37.5,
+        "y": 38.1
+      },
+      "sha256": "b8c9934cdba0ca3863e4060c400d873e41dab0146307d16eaf1900062f345d71"
+    },
+    {
+      "id": "buche",
+      "nom": "Bûche",
+      "fichier": "buche.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 92,
+        "hauteur": 72
+      },
+      "dimensions_visibles": {
+        "largeur": 84,
+        "hauteur": 64
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 84,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "porter",
+        "empiler"
+      ],
+      "pivot_px": {
+        "x": 45.5,
+        "y": 67.0
+      },
+      "point_prise_px": {
+        "x": 45.5,
+        "y": 35.5
+      },
+      "sha256": "a38bffc241ef3a2c97506caefa7f9c6a2857193e8840e0c9dc80a875572092dc"
+    },
+    {
+      "id": "pierre",
+      "nom": "Pierre",
+      "fichier": "pierre.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 68,
+        "hauteur": 53
+      },
+      "dimensions_visibles": {
+        "largeur": 60,
+        "hauteur": 45
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 60,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "ramasser",
+        "lancer"
+      ],
+      "pivot_px": {
+        "x": 33.5,
+        "y": 48.0
+      },
+      "point_prise_px": {
+        "x": 33.5,
+        "y": 26.0
+      },
+      "sha256": "8996db160ee492901ec29aa3a27357417a278c54ad21494ba415d7c51f1b147a"
+    },
+    {
+      "id": "plume",
+      "nom": "Plume",
+      "fichier": "plume.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 68,
+        "hauteur": 66
+      },
+      "dimensions_visibles": {
+        "largeur": 60,
+        "hauteur": 58
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 60,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "ramasser",
+        "chatouiller"
+      ],
+      "pivot_px": {
+        "x": 33.5,
+        "y": 32.5
+      },
+      "point_prise_px": {
+        "x": 20.52,
+        "y": 46.75
+      },
+      "sha256": "c17ac889af7bc7fb32d75eee0c418ed76eb0f2d4e4a92bbc236634d325ab331e"
+    },
+    {
+      "id": "cle",
+      "nom": "Clé",
+      "fichier": "cle.png",
+      "categorie": "outil",
+      "dimensions": {
+        "largeur": 55,
+        "hauteur": 60
+      },
+      "dimensions_visibles": {
+        "largeur": 47,
+        "hauteur": 52
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 52,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "déverrouiller",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 27.0,
+        "y": 29.5
+      },
+      "point_prise_px": {
+        "x": 37.12,
+        "y": 18.28
+      },
+      "sha256": "e4a5a9989cdba167c3a430b3d3ba33d9c9d9a083989997d645e493fac83b8ea9"
+    },
+    {
+      "id": "corde",
+      "nom": "Corde",
+      "fichier": "corde.png",
+      "categorie": "outil",
+      "dimensions": {
+        "largeur": 78,
+        "hauteur": 65
+      },
+      "dimensions_visibles": {
+        "largeur": 70,
+        "hauteur": 57
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 70,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "attacher",
+        "tirer",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 38.5,
+        "y": 60.0
+      },
+      "point_prise_px": {
+        "x": 52.3,
+        "y": 43.2
+      },
+      "sha256": "80b31e14f25e1ab2adf5ee9ecb68d3a7620d3808d40c66a845b3cdc3c1854ca9"
+    },
+    {
+      "id": "loupe",
+      "nom": "Loupe",
+      "fichier": "loupe.png",
+      "categorie": "outil",
+      "dimensions": {
+        "largeur": 69,
+        "hauteur": 74
+      },
+      "dimensions_visibles": {
+        "largeur": 61,
+        "hauteur": 66
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 66,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "examiner",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 34.0,
+        "y": 36.5
+      },
+      "point_prise_px": {
+        "x": 49.0,
+        "y": 53.4
+      },
+      "sha256": "117c54ab6c9ce5a0a553dc67c71aa001a7192023b63ed6ba5b7ee4fb850b6447"
+    },
+    {
+      "id": "canne_a_peche",
+      "nom": "Canne à pêche",
+      "fichier": "canne_a_peche.png",
+      "categorie": "outil",
+      "dimensions": {
+        "largeur": 98,
+        "hauteur": 92
+      },
+      "dimensions_visibles": {
+        "largeur": 90,
+        "hauteur": 84
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 90,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "pêcher",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 48.5,
+        "y": 45.5
+      },
+      "point_prise_px": {
+        "x": 19.13,
+        "y": 67.91
+      },
+      "sha256": "96c05ab59d57690a7ff6725a2eb3ff98672702323df7108657b0010567027fa3"
+    },
+    {
+      "id": "oeuf",
+      "nom": "Œuf",
+      "fichier": "oeuf.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 61,
+        "hauteur": 70
+      },
+      "dimensions_visibles": {
+        "largeur": 53,
+        "hauteur": 62
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 62,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "porter",
+        "incuber"
+      ],
+      "pivot_px": {
+        "x": 30.0,
+        "y": 65.0
+      },
+      "point_prise_px": {
+        "x": 30.0,
+        "y": 37.55
+      },
+      "sha256": "29a7099e648ccd1d85be60e634552fa0a785c271b26a14ecba55eb33d3641aa0"
+    },
+    {
+      "id": "nid",
+      "nom": "Nid",
+      "fichier": "nid.png",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 92,
+        "hauteur": 66
+      },
+      "dimensions_visibles": {
+        "largeur": 84,
+        "hauteur": 58
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 84,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "déposer un œuf",
+        "examiner"
+      ],
+      "pivot_px": {
+        "x": 45.5,
+        "y": 61.0
+      },
+      "point_prise_px": null,
+      "sha256": "4dd43a89fa5f0c1f9c3761f9c5e17c06eff8da4412b73c341de8b239838dd222"
+    },
+    {
+      "id": "batterie",
+      "nom": "Batterie",
+      "fichier": "batterie.png",
+      "categorie": "machine",
+      "dimensions": {
+        "largeur": 56,
+        "hauteur": 72
+      },
+      "dimensions_visibles": {
+        "largeur": 48,
+        "hauteur": 64
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 64,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "alimenter",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 27.5,
+        "y": 67.0
+      },
+      "point_prise_px": {
+        "x": 27.5,
+        "y": 35.5
+      },
+      "sha256": "f04afa5d0605bcc3c4b75cadedda00d4143c54f04d0c6109e328b0a8f22e63e5"
+    },
+    {
+      "id": "cle_a_molette",
+      "nom": "Clé à molette",
+      "fichier": "cle_a_molette.png",
+      "categorie": "outil",
+      "dimensions": {
+        "largeur": 84,
+        "hauteur": 80
+      },
+      "dimensions_visibles": {
+        "largeur": 76,
+        "hauteur": 72
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 76,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "réparer",
+        "serrer",
+        "saisir"
+      ],
+      "pivot_px": {
+        "x": 41.5,
+        "y": 39.5
+      },
+      "point_prise_px": {
+        "x": 22.75,
+        "y": 59.38
+      },
+      "sha256": "7f5f47889dea07383cfa1df500fd58324b8a1ba36dd1df3f1d0d7f6384b17ed5"
+    },
+    {
+      "id": "cloche",
+      "nom": "Cloche",
+      "fichier": "cloche.png",
+      "categorie": "musique",
+      "dimensions": {
+        "largeur": 71,
+        "hauteur": 74
+      },
+      "dimensions_visibles": {
+        "largeur": 63,
+        "hauteur": 66
+      },
+      "echelle_conseillee": {
+        "dimension_max_px": 66,
+        "facteur": 1.0
+      },
+      "type_interaction": [
+        "sonner",
+        "suspendre"
+      ],
+      "pivot_px": {
+        "x": 35.0,
+        "y": 5.3
+      },
+      "point_prise_px": {
+        "x": 35.0,
+        "y": 11.8
+      },
+      "sha256": "47b819663535eef0feeb142dc9025771a22ef7cf8e291117510b84d009fddb40"
+    }
+  ]
+}

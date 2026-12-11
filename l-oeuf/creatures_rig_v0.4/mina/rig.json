@@ -1,0 +1,972 @@
+{
+  "schema": "loeuf.rig.v0.4.proposed",
+  "name": "mina",
+  "species": "Pyroïde",
+  "orientation": "right",
+  "coordinate_system": "pixels; x right, y down; position = rest sprite top-left; pivot = sprite-local; local_joint = parent-relative joint; clockwise degrees",
+  "canvas": [
+    180,
+    155
+  ],
+  "height_px": 135,
+  "target_height_px": 135,
+  "ground_y": 143,
+  "rest_alpha_bbox": [
+    12,
+    8,
+    114,
+    143
+  ],
+  "root": "torso",
+  "default_expression": {
+    "eyes": "open",
+    "mouth": "neutral",
+    "hand_near": "open",
+    "hand_far": "open"
+  },
+  "draw_order": [
+    "tail_1",
+    "tail_2",
+    "tail_3",
+    "thigh_far",
+    "shin_foot_far",
+    "upper_arm_far",
+    "forearm_far",
+    "hand_far_open",
+    "hand_far_closed",
+    "torso",
+    "thigh_near",
+    "shin_foot_near",
+    "upper_arm_near",
+    "forearm_near",
+    "hand_near_open",
+    "hand_near_closed",
+    "ear_far",
+    "horn_far",
+    "head",
+    "ear_near",
+    "horn_near",
+    "eyes_open",
+    "eyes_half_closed",
+    "eyes_closed",
+    "eyes_fear",
+    "eyes_joy",
+    "mouth_neutral",
+    "mouth_smile",
+    "mouth_open",
+    "mouth_sad",
+    "mouth_chew"
+  ],
+  "state_groups": {
+    "eyes": {
+      "open": "eyes_open",
+      "half_closed": "eyes_half_closed",
+      "closed": "eyes_closed",
+      "fear": "eyes_fear",
+      "joy": "eyes_joy"
+    },
+    "mouth": {
+      "neutral": "mouth_neutral",
+      "smile": "mouth_smile",
+      "open": "mouth_open",
+      "sad": "mouth_sad",
+      "chew": "mouth_chew"
+    },
+    "hand_near": {
+      "open": "hand_near_open",
+      "closed": "hand_near_closed"
+    },
+    "hand_far": {
+      "open": "hand_far_open",
+      "closed": "hand_far_closed"
+    }
+  },
+  "parts": {
+    "ear_far": {
+      "file": "ear_far.png",
+      "parent": "head",
+      "z": 40,
+      "position": [
+        58,
+        20
+      ],
+      "pivot": [
+        11.305,
+        10.556
+      ],
+      "world_pivot": [
+        69.305,
+        30.556
+      ],
+      "size": [
+        18,
+        20
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        1.895,
+        -29.832
+      ],
+      "rest_rotation_deg": 0
+    },
+    "horn_far": {
+      "file": "horn_far.png",
+      "parent": "head",
+      "z": 41,
+      "position": [
+        63,
+        8
+      ],
+      "pivot": [
+        20.037,
+        14.98
+      ],
+      "world_pivot": [
+        83.037,
+        22.98
+      ],
+      "size": [
+        26,
+        24
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        15.627,
+        -37.408
+      ],
+      "rest_rotation_deg": 0
+    },
+    "head": {
+      "file": "head.png",
+      "parent": "torso",
+      "z": 50,
+      "position": [
+        50,
+        20
+      ],
+      "pivot": [
+        17.41,
+        40.388
+      ],
+      "world_pivot": [
+        67.41,
+        60.388
+      ],
+      "size": [
+        47,
+        66
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        7.052,
+        -36.269
+      ],
+      "rest_rotation_deg": 0
+    },
+    "ear_near": {
+      "file": "ear_near.png",
+      "parent": "head",
+      "z": 51,
+      "position": [
+        38,
+        26
+      ],
+      "pivot": [
+        21.834,
+        10.238
+      ],
+      "world_pivot": [
+        59.834,
+        36.238
+      ],
+      "size": [
+        31,
+        22
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        -7.576,
+        -24.15
+      ],
+      "rest_rotation_deg": 0
+    },
+    "horn_near": {
+      "file": "horn_near.png",
+      "parent": "head",
+      "z": 52,
+      "position": [
+        42,
+        8
+      ],
+      "pivot": [
+        23.99,
+        21.609
+      ],
+      "world_pivot": [
+        65.99,
+        29.609
+      ],
+      "size": [
+        32,
+        28
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        -1.42,
+        -30.779
+      ],
+      "rest_rotation_deg": 0
+    },
+    "eyes_open": {
+      "file": "eyes_open.png",
+      "parent": "head",
+      "z": 60,
+      "position": [
+        68,
+        34
+      ],
+      "pivot": [
+        10.302,
+        12.656
+      ],
+      "world_pivot": [
+        78.302,
+        46.656
+      ],
+      "size": [
+        19,
+        24
+      ],
+      "group": "eyes",
+      "state": "open",
+      "local_joint": [
+        10.892,
+        -13.732
+      ],
+      "rest_rotation_deg": 0
+    },
+    "eyes_half_closed": {
+      "file": "eyes_half_closed.png",
+      "parent": "head",
+      "z": 60,
+      "position": [
+        71,
+        43
+      ],
+      "pivot": [
+        7.302,
+        3.656
+      ],
+      "world_pivot": [
+        78.302,
+        46.656
+      ],
+      "size": [
+        14,
+        9
+      ],
+      "group": "eyes",
+      "state": "half_closed",
+      "local_joint": [
+        10.892,
+        -13.732
+      ],
+      "rest_rotation_deg": 0
+    },
+    "eyes_closed": {
+      "file": "eyes_closed.png",
+      "parent": "head",
+      "z": 60,
+      "position": [
+        71,
+        44
+      ],
+      "pivot": [
+        7.302,
+        2.656
+      ],
+      "world_pivot": [
+        78.302,
+        46.656
+      ],
+      "size": [
+        13,
+        7
+      ],
+      "group": "eyes",
+      "state": "closed",
+      "local_joint": [
+        10.892,
+        -13.732
+      ],
+      "rest_rotation_deg": 0
+    },
+    "eyes_fear": {
+      "file": "eyes_fear.png",
+      "parent": "head",
+      "z": 60,
+      "position": [
+        71,
+        35
+      ],
+      "pivot": [
+        7.302,
+        11.656
+      ],
+      "world_pivot": [
+        78.302,
+        46.656
+      ],
+      "size": [
+        14,
+        19
+      ],
+      "group": "eyes",
+      "state": "fear",
+      "local_joint": [
+        10.892,
+        -13.732
+      ],
+      "rest_rotation_deg": 0
+    },
+    "eyes_joy": {
+      "file": "eyes_joy.png",
+      "parent": "head",
+      "z": 60,
+      "position": [
+        71,
+        41
+      ],
+      "pivot": [
+        7.302,
+        5.656
+      ],
+      "world_pivot": [
+        78.302,
+        46.656
+      ],
+      "size": [
+        14,
+        9
+      ],
+      "group": "eyes",
+      "state": "joy",
+      "local_joint": [
+        10.892,
+        -13.732
+      ],
+      "rest_rotation_deg": 0
+    },
+    "mouth_neutral": {
+      "file": "mouth_neutral.png",
+      "parent": "head",
+      "z": 61,
+      "position": [
+        78,
+        52
+      ],
+      "pivot": [
+        9.772,
+        5.547
+      ],
+      "world_pivot": [
+        87.772,
+        57.547
+      ],
+      "size": [
+        18,
+        14
+      ],
+      "group": "mouth",
+      "state": "neutral",
+      "local_joint": [
+        20.362,
+        -2.841
+      ],
+      "rest_rotation_deg": 0
+    },
+    "mouth_smile": {
+      "file": "mouth_smile.png",
+      "parent": "head",
+      "z": 61,
+      "position": [
+        82,
+        54
+      ],
+      "pivot": [
+        5.772,
+        3.547
+      ],
+      "world_pivot": [
+        87.772,
+        57.547
+      ],
+      "size": [
+        13,
+        8
+      ],
+      "group": "mouth",
+      "state": "smile",
+      "local_joint": [
+        20.362,
+        -2.841
+      ],
+      "rest_rotation_deg": 0
+    },
+    "mouth_open": {
+      "file": "mouth_open.png",
+      "parent": "head",
+      "z": 61,
+      "position": [
+        83,
+        54
+      ],
+      "pivot": [
+        4.772,
+        3.547
+      ],
+      "world_pivot": [
+        87.772,
+        57.547
+      ],
+      "size": [
+        11,
+        9
+      ],
+      "group": "mouth",
+      "state": "open",
+      "local_joint": [
+        20.362,
+        -2.841
+      ],
+      "rest_rotation_deg": 0
+    },
+    "mouth_sad": {
+      "file": "mouth_sad.png",
+      "parent": "head",
+      "z": 61,
+      "position": [
+        82,
+        54
+      ],
+      "pivot": [
+        5.772,
+        3.547
+      ],
+      "world_pivot": [
+        87.772,
+        57.547
+      ],
+      "size": [
+        12,
+        7
+      ],
+      "group": "mouth",
+      "state": "sad",
+      "local_joint": [
+        20.362,
+        -2.841
+      ],
+      "rest_rotation_deg": 0
+    },
+    "mouth_chew": {
+      "file": "mouth_chew.png",
+      "parent": "head",
+      "z": 61,
+      "position": [
+        82,
+        52
+      ],
+      "pivot": [
+        5.772,
+        5.547
+      ],
+      "world_pivot": [
+        87.772,
+        57.547
+      ],
+      "size": [
+        11,
+        10
+      ],
+      "group": "mouth",
+      "state": "chew",
+      "local_joint": [
+        20.362,
+        -2.841
+      ],
+      "rest_rotation_deg": 0
+    },
+    "torso": {
+      "file": "torso.png",
+      "parent": null,
+      "z": 25,
+      "position": [
+        39,
+        50
+      ],
+      "pivot": [
+        21.358,
+        46.657
+      ],
+      "world_pivot": [
+        60.358,
+        96.657
+      ],
+      "size": [
+        45,
+        60
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        60.358,
+        96.657
+      ],
+      "rest_rotation_deg": 0
+    },
+    "tail_1": {
+      "file": "tail_1.png",
+      "parent": "torso",
+      "z": 1,
+      "position": [
+        30,
+        84
+      ],
+      "pivot": [
+        17.261,
+        4.597
+      ],
+      "world_pivot": [
+        47.261,
+        88.597
+      ],
+      "size": [
+        24,
+        11
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        -13.097,
+        -8.06
+      ],
+      "rest_rotation_deg": 0
+    },
+    "tail_2": {
+      "file": "tail_2.png",
+      "parent": "tail_1",
+      "z": 2,
+      "position": [
+        18,
+        84
+      ],
+      "pivot": [
+        17.424,
+        5.071
+      ],
+      "world_pivot": [
+        35.424,
+        89.071
+      ],
+      "size": [
+        26,
+        18
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        -11.837,
+        0.474
+      ],
+      "rest_rotation_deg": 0
+    },
+    "tail_3": {
+      "file": "tail_3.png",
+      "parent": "tail_2",
+      "z": 3,
+      "position": [
+        12,
+        93
+      ],
+      "pivot": [
+        11.111,
+        3.173
+      ],
+      "world_pivot": [
+        23.111,
+        96.173
+      ],
+      "size": [
+        17,
+        29
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        -12.313,
+        7.102
+      ],
+      "rest_rotation_deg": 0
+    },
+    "thigh_far": {
+      "file": "thigh_far.png",
+      "parent": "torso",
+      "z": 10,
+      "position": [
+        57,
+        91
+      ],
+      "pivot": [
+        10.41,
+        5.657
+      ],
+      "world_pivot": [
+        67.41,
+        96.657
+      ],
+      "size": [
+        24,
+        31
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        7.052,
+        0.0
+      ],
+      "rest_rotation_deg": 0
+    },
+    "shin_foot_far": {
+      "file": "shin_foot_far.png",
+      "parent": "thigh_far",
+      "z": 11,
+      "position": [
+        65,
+        110
+      ],
+      "pivot": [
+        8.455,
+        6.806
+      ],
+      "world_pivot": [
+        73.455,
+        116.806
+      ],
+      "size": [
+        30,
+        33
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        6.045,
+        20.149
+      ],
+      "rest_rotation_deg": 0
+    },
+    "upper_arm_far": {
+      "file": "upper_arm_far.png",
+      "parent": "torso",
+      "z": 12,
+      "position": [
+        67,
+        67
+      ],
+      "pivot": [
+        8.47,
+        6.485
+      ],
+      "world_pivot": [
+        75.47,
+        73.485
+      ],
+      "size": [
+        24,
+        26
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        15.112,
+        -23.172
+      ],
+      "rest_rotation_deg": 0
+    },
+    "forearm_far": {
+      "file": "forearm_far.png",
+      "parent": "upper_arm_far",
+      "z": 13,
+      "position": [
+        81,
+        82
+      ],
+      "pivot": [
+        4.545,
+        6.597
+      ],
+      "world_pivot": [
+        85.545,
+        88.597
+      ],
+      "size": [
+        22,
+        18
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        10.075,
+        15.112
+      ],
+      "rest_rotation_deg": 0
+    },
+    "hand_far_open": {
+      "file": "hand_far_open.png",
+      "parent": "forearm_far",
+      "z": 14,
+      "position": [
+        90,
+        87
+      ],
+      "pivot": [
+        7.634,
+        6.634
+      ],
+      "world_pivot": [
+        97.634,
+        93.634
+      ],
+      "size": [
+        24,
+        20
+      ],
+      "group": "hand_far",
+      "state": "open",
+      "local_joint": [
+        12.089,
+        5.037
+      ],
+      "rest_rotation_deg": 0,
+      "grip_point_local": [
+        13.679,
+        8.649
+      ]
+    },
+    "hand_far_closed": {
+      "file": "hand_far_closed.png",
+      "parent": "forearm_far",
+      "z": 14,
+      "position": [
+        91,
+        86
+      ],
+      "pivot": [
+        6.634,
+        7.634
+      ],
+      "world_pivot": [
+        97.634,
+        93.634
+      ],
+      "size": [
+        22,
+        20
+      ],
+      "group": "hand_far",
+      "state": "closed",
+      "local_joint": [
+        12.089,
+        5.037
+      ],
+      "rest_rotation_deg": 0,
+      "grip_point_local": [
+        12.679,
+        9.649
+      ]
+    },
+    "thigh_near": {
+      "file": "thigh_near.png",
+      "parent": "torso",
+      "z": 30,
+      "position": [
+        43,
+        91
+      ],
+      "pivot": [
+        12.321,
+        5.657
+      ],
+      "world_pivot": [
+        55.321,
+        96.657
+      ],
+      "size": [
+        23,
+        31
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        -5.037,
+        0.0
+      ],
+      "rest_rotation_deg": 0
+    },
+    "shin_foot_near": {
+      "file": "shin_foot_near.png",
+      "parent": "thigh_near",
+      "z": 31,
+      "position": [
+        41,
+        110
+      ],
+      "pivot": [
+        11.299,
+        6.806
+      ],
+      "world_pivot": [
+        52.299,
+        116.806
+      ],
+      "size": [
+        29,
+        33
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        -3.022,
+        20.149
+      ],
+      "rest_rotation_deg": 0
+    },
+    "upper_arm_near": {
+      "file": "upper_arm_near.png",
+      "parent": "torso",
+      "z": 32,
+      "position": [
+        51,
+        66
+      ],
+      "pivot": [
+        9.358,
+        5.47
+      ],
+      "world_pivot": [
+        60.358,
+        71.47
+      ],
+      "size": [
+        19,
+        25
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        0.0,
+        -25.187
+      ],
+      "rest_rotation_deg": 0
+    },
+    "forearm_near": {
+      "file": "forearm_near.png",
+      "parent": "upper_arm_near",
+      "z": 33,
+      "position": [
+        56,
+        81
+      ],
+      "pivot": [
+        7.381,
+        5.582
+      ],
+      "world_pivot": [
+        63.381,
+        86.582
+      ],
+      "size": [
+        21,
+        23
+      ],
+      "group": null,
+      "state": null,
+      "local_joint": [
+        3.023,
+        15.112
+      ],
+      "rest_rotation_deg": 0
+    },
+    "hand_near_open": {
+      "file": "hand_near_open.png",
+      "parent": "forearm_near",
+      "z": 34,
+      "position": [
+        63,
+        92
+      ],
+      "pivot": [
+        8.44,
+        6.672
+      ],
+      "world_pivot": [
+        71.44,
+        98.672
+      ],
+      "size": [
+        24,
+        20
+      ],
+      "group": "hand_near",
+      "state": "open",
+      "local_joint": [
+        8.059,
+        12.09
+      ],
+      "rest_rotation_deg": 0,
+      "grip_point_local": [
+        14.485,
+        8.687
+      ]
+    },
+    "hand_near_closed": {
+      "file": "hand_near_closed.png",
+      "parent": "forearm_near",
+      "z": 34,
+      "position": [
+        64,
+        91
+      ],
+      "pivot": [
+        7.44,
+        7.672
+      ],
+      "world_pivot": [
+        71.44,
+        98.672
+      ],
+      "size": [
+        22,
+        20
+      ],
+      "group": "hand_near",
+      "state": "closed",
+      "local_joint": [
+        8.059,
+        12.09
+      ],
+      "rest_rotation_deg": 0,
+      "grip_point_local": [
+        13.485,
+        9.687
+      ]
+    }
+  },
+  "source": "Drive creatures_rig_v0.3 archive; retained facial/head/ear/horn/tail art, newly drawn textured torso and limbs",
+  "notes": "Rest pose only; engine integration/animation not tested. Ground_y exclusive. Render exactly one sprite per state group. Rotate child joints with parent. Grip is a visual anchor, not physics collider."
+}

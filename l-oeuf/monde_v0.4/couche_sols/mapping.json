@@ -1,0 +1,414 @@
+{
+  "version": "0.4",
+  "source_sols": "1hHsUUu0CPkOp0N8jct2WX78r9lWYK9-W",
+  "source_zones": "1QYibqumfMDSVxcgrD-7V0LngK9qydkdl",
+  "tile_size": [
+    1920,
+    1080
+  ],
+  "world_size": [
+    15360,
+    3240
+  ],
+  "ground_global_y": [
+    780,
+    1860,
+    2940
+  ],
+  "ground_local_y": 780,
+  "layer": "sols et structures arrière",
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "origin": [
+        0,
+        0
+      ],
+      "zones": [
+        "yggdrasil"
+      ],
+      "sols": [
+        "sol_yggdrasil_nid"
+      ],
+      "jour": "jour/monde_x0_y0.png",
+      "nuit": "nuit/monde_nuit_x0_y0.png"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "origin": [
+        1920,
+        0
+      ],
+      "zones": [
+        "yggdrasil",
+        "telepherique"
+      ],
+      "sols": [
+        "sol_yggdrasil_nid",
+        "sol_telepherique_haut"
+      ],
+      "jour": "jour/monde_x1_y0.png",
+      "nuit": "nuit/monde_nuit_x1_y0.png"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "origin": [
+        3840,
+        0
+      ],
+      "zones": [
+        "telepherique"
+      ],
+      "sols": [
+        "sol_telepherique_haut"
+      ],
+      "jour": "jour/monde_x2_y0.png",
+      "nuit": "nuit/monde_nuit_x2_y0.png"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "origin": [
+        5760,
+        0
+      ],
+      "zones": [
+        "telepherique"
+      ],
+      "sols": [],
+      "jour": "jour/monde_x3_y0.png",
+      "nuit": "nuit/monde_nuit_x3_y0.png"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "origin": [
+        7680,
+        0
+      ],
+      "zones": [],
+      "sols": [],
+      "jour": "jour/monde_x4_y0.png",
+      "nuit": "nuit/monde_nuit_x4_y0.png"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "origin": [
+        9600,
+        0
+      ],
+      "zones": [],
+      "sols": [],
+      "jour": "jour/monde_x5_y0.png",
+      "nuit": "nuit/monde_nuit_x5_y0.png"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "origin": [
+        11520,
+        0
+      ],
+      "zones": [
+        "phare"
+      ],
+      "sols": [
+        "sol_phare_observatoire"
+      ],
+      "jour": "jour/monde_x6_y0.png",
+      "nuit": "nuit/monde_nuit_x6_y0.png"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "origin": [
+        13440,
+        0
+      ],
+      "zones": [
+        "phare"
+      ],
+      "sols": [
+        "sol_phare_observatoire"
+      ],
+      "jour": "jour/monde_x7_y0.png",
+      "nuit": "nuit/monde_nuit_x7_y0.png"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "origin": [
+        0,
+        1080
+      ],
+      "zones": [
+        "yggdrasil"
+      ],
+      "sols": [
+        "sol_surface_ouest"
+      ],
+      "jour": "jour/monde_x0_y1.png",
+      "nuit": "nuit/monde_nuit_x0_y1.png"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "origin": [
+        1920,
+        1080
+      ],
+      "zones": [
+        "yggdrasil",
+        "telepherique",
+        "jardin"
+      ],
+      "sols": [
+        "sol_surface_ouest"
+      ],
+      "jour": "jour/monde_x1_y1.png",
+      "nuit": "nuit/monde_nuit_x1_y1.png"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "origin": [
+        3840,
+        1080
+      ],
+      "zones": [
+        "telepherique",
+        "jardin",
+        "ruches",
+        "basket"
+      ],
+      "sols": [
+        "sol_surface_ouest"
+      ],
+      "jour": "jour/monde_x2_y1.png",
+      "nuit": "nuit/monde_nuit_x2_y1.png"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "origin": [
+        5760,
+        1080
+      ],
+      "zones": [
+        "telepherique",
+        "basket",
+        "aquarium"
+      ],
+      "sols": [
+        "sol_surface_ouest",
+        "sol_aquarium_galerie"
+      ],
+      "jour": "jour/monde_x3_y1.png",
+      "nuit": "nuit/monde_nuit_x3_y1.png"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "origin": [
+        7680,
+        1080
+      ],
+      "zones": [
+        "aquarium"
+      ],
+      "sols": [
+        "sol_aquarium_galerie"
+      ],
+      "jour": "jour/monde_x4_y1.png",
+      "nuit": "nuit/monde_nuit_x4_y1.png"
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "origin": [
+        9600,
+        1080
+      ],
+      "zones": [
+        "rivage",
+        "laboratoire"
+      ],
+      "sols": [
+        "sol_surface_est"
+      ],
+      "jour": "jour/monde_x5_y1.png",
+      "nuit": "nuit/monde_nuit_x5_y1.png"
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "origin": [
+        11520,
+        1080
+      ],
+      "zones": [
+        "laboratoire",
+        "refuges",
+        "phare"
+      ],
+      "sols": [
+        "sol_surface_est"
+      ],
+      "jour": "jour/monde_x6_y1.png",
+      "nuit": "nuit/monde_nuit_x6_y1.png"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "origin": [
+        13440,
+        1080
+      ],
+      "zones": [
+        "phare"
+      ],
+      "sols": [
+        "sol_surface_est"
+      ],
+      "jour": "jour/monde_x7_y1.png",
+      "nuit": "nuit/monde_nuit_x7_y1.png"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "origin": [
+        0,
+        2160
+      ],
+      "zones": [
+        "mine"
+      ],
+      "sols": [
+        "sol_mine"
+      ],
+      "jour": "jour/monde_x0_y2.png",
+      "nuit": "nuit/monde_nuit_x0_y2.png"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "origin": [
+        1920,
+        2160
+      ],
+      "zones": [
+        "mine"
+      ],
+      "sols": [
+        "sol_mine"
+      ],
+      "jour": "jour/monde_x1_y2.png",
+      "nuit": "nuit/monde_nuit_x1_y2.png"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "origin": [
+        3840,
+        2160
+      ],
+      "zones": [
+        "mine",
+        "grotte"
+      ],
+      "sols": [
+        "sol_mine",
+        "sol_grotte_champignons"
+      ],
+      "jour": "jour/monde_x2_y2.png",
+      "nuit": "nuit/monde_nuit_x2_y2.png"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "origin": [
+        5760,
+        2160
+      ],
+      "zones": [
+        "aquarium",
+        "grotte"
+      ],
+      "sols": [
+        "sol_grotte_champignons",
+        "sol_aquarium_fond"
+      ],
+      "jour": "jour/monde_x3_y2.png",
+      "nuit": "nuit/monde_nuit_x3_y2.png"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "origin": [
+        7680,
+        2160
+      ],
+      "zones": [
+        "aquarium"
+      ],
+      "sols": [
+        "sol_aquarium_fond"
+      ],
+      "jour": "jour/monde_x4_y2.png",
+      "nuit": "nuit/monde_nuit_x4_y2.png"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "origin": [
+        9600,
+        2160
+      ],
+      "zones": [
+        "ruines_machines"
+      ],
+      "sols": [
+        "sol_aquarium_fond",
+        "sol_ruines_machines"
+      ],
+      "jour": "jour/monde_x5_y2.png",
+      "nuit": "nuit/monde_nuit_x5_y2.png"
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "origin": [
+        11520,
+        2160
+      ],
+      "zones": [
+        "ruines_machines"
+      ],
+      "sols": [
+        "sol_ruines_machines"
+      ],
+      "jour": "jour/monde_x6_y2.png",
+      "nuit": "nuit/monde_nuit_x6_y2.png"
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "origin": [
+        13440,
+        2160
+      ],
+      "zones": [
+        "ruines_machines"
+      ],
+      "sols": [
+        "sol_ruines_machines"
+      ],
+      "jour": "jour/monde_x7_y2.png",
+      "nuit": "nuit/monde_nuit_x7_y2.png"
+    }
+  ]
+}

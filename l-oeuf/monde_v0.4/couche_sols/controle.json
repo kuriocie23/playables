@@ -1,0 +1,394 @@
+{
+  "count": 48,
+  "rgba_dimensions": "PASS",
+  "alpha_day_night_equal": "PASS",
+  "canonical_floor_pixels": "PASS",
+  "row_reconstruction_exact": "PASS",
+  "visual_style": "procedural textured artwork, not validated in engine",
+  "files": [
+    {
+      "file": "jour/monde_x0_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "0677c8ce236d1e5208d56f014f84f59bfc2a2388e5379905e15cea950721db56"
+    },
+    {
+      "file": "nuit/monde_nuit_x0_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "c1305afa46f71f15f25ca68908523efa3dfcd9cd5ee2f182520477951c8b2130"
+    },
+    {
+      "file": "jour/monde_x1_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "f3b72bef618dae099b3eca951f5e464dc0a35f912faba69f7846fc6b2b695f4e"
+    },
+    {
+      "file": "nuit/monde_nuit_x1_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "af874933bc7258864304dce3eae1f248461ca2e76fe8dbad677a3fb825d4a1e6"
+    },
+    {
+      "file": "jour/monde_x2_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "766a908878e7fea02766f839e51fe81f65887bd6741be3f4985e14dca709896c"
+    },
+    {
+      "file": "nuit/monde_nuit_x2_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "d8c39fabbe2623863a6307cf089a09652388622db1f3651e45a6ee6bc80670c6"
+    },
+    {
+      "file": "jour/monde_x3_y0.png",
+      "alpha_minmax": [
+        0,
+        0
+      ],
+      "sha256": "9e4d66e6d6866383c5507f8c5b316148b41f6f67b0352edf550da6310e6f073d"
+    },
+    {
+      "file": "nuit/monde_nuit_x3_y0.png",
+      "alpha_minmax": [
+        0,
+        0
+      ],
+      "sha256": "9e4d66e6d6866383c5507f8c5b316148b41f6f67b0352edf550da6310e6f073d"
+    },
+    {
+      "file": "jour/monde_x4_y0.png",
+      "alpha_minmax": [
+        0,
+        0
+      ],
+      "sha256": "9e4d66e6d6866383c5507f8c5b316148b41f6f67b0352edf550da6310e6f073d"
+    },
+    {
+      "file": "nuit/monde_nuit_x4_y0.png",
+      "alpha_minmax": [
+        0,
+        0
+      ],
+      "sha256": "9e4d66e6d6866383c5507f8c5b316148b41f6f67b0352edf550da6310e6f073d"
+    },
+    {
+      "file": "jour/monde_x5_y0.png",
+      "alpha_minmax": [
+        0,
+        0
+      ],
+      "sha256": "9e4d66e6d6866383c5507f8c5b316148b41f6f67b0352edf550da6310e6f073d"
+    },
+    {
+      "file": "nuit/monde_nuit_x5_y0.png",
+      "alpha_minmax": [
+        0,
+        0
+      ],
+      "sha256": "9e4d66e6d6866383c5507f8c5b316148b41f6f67b0352edf550da6310e6f073d"
+    },
+    {
+      "file": "jour/monde_x6_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "38d554c6a545da3807c44a231decf8174e896d1cc1af305e2a5c59e4962d5e4e"
+    },
+    {
+      "file": "nuit/monde_nuit_x6_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "ef72f8dd6a27ee8c63586827f509e7317059151ddd0ae37bc579af3f444431ec"
+    },
+    {
+      "file": "jour/monde_x7_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "6912ac428eaa7f4491b949253cda31f3263b86687c30b5237f27c85a2ba49198"
+    },
+    {
+      "file": "nuit/monde_nuit_x7_y0.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "cb64cb969244c036705c2ea0783dcd4dad2ed74971bbbfda3ae54cb594a7d155"
+    },
+    {
+      "file": "jour/monde_x0_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "19b6177cce8c5a242fc58630838db991790185eb020de8f92a0323ebe172865a"
+    },
+    {
+      "file": "nuit/monde_nuit_x0_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "215fd28bb4a90503774fada45e67335b1d52761270bc9b8c41db8fa685265e4b"
+    },
+    {
+      "file": "jour/monde_x1_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "07f41427b58d543d416a549d86c49cb8d4f0c9eb243fae1a8c7f54c0019e0de5"
+    },
+    {
+      "file": "nuit/monde_nuit_x1_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "07d42ca8374abe14619c4007a69c646cf859de9e21f407f95e5ce187e591a641"
+    },
+    {
+      "file": "jour/monde_x2_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "b93d2c223f7be47e0001a85bcdc8f151b696f85f2ee56e5e0a48d368c42185b8"
+    },
+    {
+      "file": "nuit/monde_nuit_x2_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "28a3ef41de904afe5b186270941d93afeb520db3453d6393ce1bf52b4368fced"
+    },
+    {
+      "file": "jour/monde_x3_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "097936fa822449753489284254b94e908ccb18b5d14ba0ab58c9593449761f3e"
+    },
+    {
+      "file": "nuit/monde_nuit_x3_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "551841c974029e15b41c9dd1a53534904e269a167b0a71e12ffebb12400b6802"
+    },
+    {
+      "file": "jour/monde_x4_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "f63ddc8445718078e659c1d5e8bb63050fc8ad94cf83a74c296ab4d2042c3681"
+    },
+    {
+      "file": "nuit/monde_nuit_x4_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "3594b62407f478e2b214d0612fc42349fa87fae94b7f4c96d0a0b7ee2529aaf3"
+    },
+    {
+      "file": "jour/monde_x5_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "0d8e3f482959d9969db487c159b7a251cd5009bcdbe5ece6e701fcdf86348a15"
+    },
+    {
+      "file": "nuit/monde_nuit_x5_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "b8ceae9b34f121dc74a15c5e5c9298c9804c9f9e8564f8509f00a785ec01fdb2"
+    },
+    {
+      "file": "jour/monde_x6_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "d62659faa8a2d0427c8557441264a0a0f2f087894674039dc65717e671d2464f"
+    },
+    {
+      "file": "nuit/monde_nuit_x6_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "c39f91ad029302525deab46636dedd9b19a954170fb87a61bbaf6acef8e22ef4"
+    },
+    {
+      "file": "jour/monde_x7_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "072e90d7c5cd33a178e5b7108b5b4d1605a4e1e7c36bac8c5d141036fea3498e"
+    },
+    {
+      "file": "nuit/monde_nuit_x7_y1.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "e27ae761abc9503e9b88e32c26aa98f6e1e3489dc39b212028d2f90af88014d4"
+    },
+    {
+      "file": "jour/monde_x0_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "0952fa8533cd0abd0701d50ef226b142b693d9a3eea47ff598b3d592a271adc6"
+    },
+    {
+      "file": "nuit/monde_nuit_x0_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "1a7a6a76b2925afa7844bf7d8dc8ce9f95478e353475a20afe9e4e2cad558b58"
+    },
+    {
+      "file": "jour/monde_x1_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "10a8c2b19244bd06752b436c1a98680b02e5fece7797a7307279a3cae9b6508f"
+    },
+    {
+      "file": "nuit/monde_nuit_x1_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "b238ffbf4faf45ece77de352705526415df7db78decd0d31a172c516be848fa2"
+    },
+    {
+      "file": "jour/monde_x2_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "c2a68635e8c8ab0586a54e7c2dad1f031dfc95ee9031b562d3ac0180251945e5"
+    },
+    {
+      "file": "nuit/monde_nuit_x2_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "aaa37c2ee51828810819eaaa3a3b208cbf07ce5c7fa4bdc2744fcfe26e6fec1f"
+    },
+    {
+      "file": "jour/monde_x3_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "2cd5d4d5c93736f299c347a76ea9971ce0d6231eee273653a4219f2f23a788b3"
+    },
+    {
+      "file": "nuit/monde_nuit_x3_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "b2e1d7d1cf1089cffcfcf6255fcb6408c6cd04eb3284d7c0dc4c3a5dbc360c5d"
+    },
+    {
+      "file": "jour/monde_x4_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "f83eca682b0d7560a25b2fb0041c30df778820a30a21759ef0c8ee632c91dc91"
+    },
+    {
+      "file": "nuit/monde_nuit_x4_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "8eee4c4adc322bb43dda3289763ea6c7833d52853582da4f82b054fcdcde2ecb"
+    },
+    {
+      "file": "jour/monde_x5_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "855b054492009936d5134f7cf14622d550e5613a1e1c30fcdd45e11e3b16f4c3"
+    },
+    {
+      "file": "nuit/monde_nuit_x5_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "51bf85f931799d11f8fb516150a3add258f60b8f4bf12257bad33df508c4deb1"
+    },
+    {
+      "file": "jour/monde_x6_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "1b0987d2cbb654a2e3a0b6e206f6f1e2680da36c57288a820a482b4da6583c67"
+    },
+    {
+      "file": "nuit/monde_nuit_x6_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "bf3c179d766bd931f55990dc8baf315c2df45fbedb58231fe38d0d3bf00342aa"
+    },
+    {
+      "file": "jour/monde_x7_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "ded3bdc719a7017e87e53201a1d25a307465286ad91ef1fac33f733e84518326"
+    },
+    {
+      "file": "nuit/monde_nuit_x7_y2.png",
+      "alpha_minmax": [
+        0,
+        255
+      ],
+      "sha256": "87d557cbc756e6df29d11fa237008206784aa0aad19c659dd86ea279cbe8eee8"
+    }
+  ]
+}

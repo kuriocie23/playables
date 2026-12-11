@@ -1,0 +1,172 @@
+{
+  "version": "0.3.0",
+  "dimensions": {
+    "largeur": 15360,
+    "hauteur": 3240,
+    "tuile_l": 1920,
+    "tuile_h": 1080,
+    "cols": 8,
+    "rows": 3
+  },
+  "echelle_creature_px": 135,
+  "sols": [
+    {
+      "id": "sol_yggdrasil_nid",
+      "x1": 400,
+      "y1": 780,
+      "x2": 2600,
+      "y2": 780,
+      "type": "cabane"
+    },
+    {
+      "id": "sol_telepherique_haut",
+      "x1": 2600,
+      "y1": 780,
+      "x2": 4200,
+      "y2": 780,
+      "type": "passerelle"
+    },
+    {
+      "id": "sol_phare_observatoire",
+      "x1": 13200,
+      "y1": 780,
+      "x2": 14900,
+      "y2": 780,
+      "type": "observatoire"
+    },
+    {
+      "id": "sol_surface_ouest",
+      "x1": 200,
+      "y1": 1860,
+      "x2": 7400,
+      "y2": 1860,
+      "type": "sol"
+    },
+    {
+      "id": "sol_aquarium_galerie",
+      "x1": 7400,
+      "y1": 1860,
+      "x2": 9600,
+      "y2": 1860,
+      "type": "galerie"
+    },
+    {
+      "id": "sol_surface_est",
+      "x1": 9600,
+      "y1": 1860,
+      "x2": 15100,
+      "y2": 1860,
+      "type": "sol"
+    },
+    {
+      "id": "sol_mine",
+      "x1": 300,
+      "y1": 2940,
+      "x2": 4600,
+      "y2": 2940,
+      "type": "rails"
+    },
+    {
+      "id": "sol_grotte_champignons",
+      "x1": 4600,
+      "y1": 2940,
+      "x2": 7200,
+      "y2": 2940,
+      "type": "sol"
+    },
+    {
+      "id": "sol_aquarium_fond",
+      "x1": 7200,
+      "y1": 2940,
+      "x2": 9800,
+      "y2": 2940,
+      "type": "fond_marin"
+    },
+    {
+      "id": "sol_ruines_machines",
+      "x1": 9800,
+      "y1": 2940,
+      "x2": 14800,
+      "y2": 2940,
+      "type": "sol"
+    }
+  ],
+  "ascenseurs": [
+    {
+      "id": "asc_yggdrasil",
+      "x": 1500,
+      "y_haut": 780,
+      "y_bas": 2940,
+      "arrets": [
+        780,
+        1860,
+        2940
+      ],
+      "largeur": 180
+    },
+    {
+      "id": "asc_labo_aquarium",
+      "x": 9600,
+      "y_haut": 1860,
+      "y_bas": 2940,
+      "arrets": [
+        1860,
+        2940
+      ],
+      "largeur": 180
+    },
+    {
+      "id": "asc_phare",
+      "x": 14000,
+      "y_haut": 780,
+      "y_bas": 2940,
+      "arrets": [
+        780,
+        1860,
+        2940
+      ],
+      "largeur": 180
+    }
+  ],
+  "transports": [
+    {
+      "id": "telepherique_1",
+      "type": "telepherique",
+      "x1": 3800,
+      "y1": 780,
+      "x2": 6200,
+      "y2": 1860
+    },
+    {
+      "id": "wagonnet_mine",
+      "type": "wagonnet",
+      "x1": 500,
+      "y1": 2940,
+      "x2": 4400,
+      "y2": 2940
+    }
+  ],
+  "portes": [
+    {
+      "id": "porte_labo_o",
+      "x": 10200,
+      "y": 1860,
+      "largeur": 140,
+      "hauteur": 270
+    },
+    {
+      "id": "porte_labo_e",
+      "x": 11600,
+      "y": 1860,
+      "largeur": 140,
+      "hauteur": 270
+    },
+    {
+      "id": "passage_secret_ruines",
+      "x": 11200,
+      "y": 2940,
+      "largeur": 150,
+      "hauteur": 270
+    }
+  ]
+}

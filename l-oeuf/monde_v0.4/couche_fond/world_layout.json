@@ -1,0 +1,1863 @@
+{
+  "version": "0.4",
+  "layer": "couche_fond",
+  "status": "candidate_visual_not_engine_tested",
+  "world": {
+    "width": 15360,
+    "height": 3240,
+    "tile_width": 1920,
+    "tile_height": 1080,
+    "cols": 8,
+    "rows": 3,
+    "origin": "top-left"
+  },
+  "source": {
+    "day_art_size": [
+      2172,
+      724
+    ],
+    "resampling": "PCHIP coordinate mapping and Lanczos4; not native 15360x3240 detail",
+    "x_world_anchors": [
+      0,
+      1350,
+      4300,
+      7300,
+      9600,
+      11300,
+      14700,
+      15359
+    ],
+    "x_source_anchors": [
+      0,
+      150,
+      540,
+      990,
+      1320,
+      1600,
+      2120,
+      2171
+    ],
+    "y_world_anchors": [
+      0,
+      310,
+      1080,
+      1860,
+      2400,
+      3239
+    ],
+    "y_source_anchors": [
+      0,
+      120,
+      295,
+      430,
+      530,
+      723
+    ],
+    "night": "same geometry, cool tonal grade only",
+    "zones_drive_id": "1QYibqumfMDSVxcgrD-7V0LngK9qydkdl",
+    "sols_paired_drive_id": "1hHsUUu0CPkOp0N8jct2WX78r9lWYK9-W",
+    "sols_alternative_drive_id": "1VL7Opfp4HX7GySGXRZ-xfRfATl3dKiFW",
+    "canonical_folder_ambiguity": "three v0.3 folders; paired zones/sols chosen for zone positions; later sols schema has same main floor lines, differing aquarium details; no gameplay geometry painted"
+  },
+  "floor_reference_y": [
+    780,
+    1860,
+    2940
+  ],
+  "zones": [
+    {
+      "id": "yggdrasil",
+      "nom": "Arbre Yggdrasil & Nid",
+      "x": 400,
+      "y": 200,
+      "w": 2200,
+      "h": 900,
+      "fonction": "Éclosion & repos",
+      "objets": [
+        "nid_oeuf",
+        "incubateur"
+      ]
+    },
+    {
+      "id": "telepherique",
+      "nom": "Téléphérique",
+      "x": 2600,
+      "y": 600,
+      "w": 3600,
+      "h": 1300,
+      "fonction": "Transport aérien",
+      "objets": [
+        "nacelle_telepherique"
+      ]
+    },
+    {
+      "id": "jardin",
+      "nom": "Jardin & Serre",
+      "x": 2000,
+      "y": 1300,
+      "w": 2400,
+      "h": 600,
+      "fonction": "Nourriture & repousse",
+      "objets": [
+        "pommier",
+        "carottes",
+        "serre_experimentale"
+      ]
+    },
+    {
+      "id": "ruches",
+      "nom": "Ruches",
+      "x": 4400,
+      "y": 1300,
+      "w": 1200,
+      "h": 600,
+      "fonction": "Production de miel",
+      "objets": [
+        "ruche_1",
+        "pot_miel"
+      ]
+    },
+    {
+      "id": "basket",
+      "nom": "Terrain de Basket",
+      "x": 5600,
+      "y": 1300,
+      "w": 1800,
+      "h": 600,
+      "fonction": "Jeu & exercice",
+      "objets": [
+        "panier_basket",
+        "ballon_basket"
+      ]
+    },
+    {
+      "id": "aquarium",
+      "nom": "Aquarium Géant",
+      "x": 7400,
+      "y": 1400,
+      "w": 2200,
+      "h": 1600,
+      "fonction": "Observation & curiosité",
+      "objets": [
+        "galerie_verre",
+        "poissons"
+      ]
+    },
+    {
+      "id": "rivage",
+      "nom": "Rivage & Marées",
+      "x": 9600,
+      "y": 1400,
+      "w": 1600,
+      "h": 550,
+      "fonction": "Ressources & coquillages",
+      "objets": [
+        "maree",
+        "coquillage"
+      ]
+    },
+    {
+      "id": "laboratoire",
+      "nom": "Laboratoire Génétique",
+      "x": 10200,
+      "y": 1300,
+      "w": 1500,
+      "h": 600,
+      "fonction": "Analyse ADN",
+      "objets": [
+        "console_adn",
+        "incubateur_labo"
+      ]
+    },
+    {
+      "id": "refuges",
+      "nom": "Refuges",
+      "x": 11800,
+      "y": 1400,
+      "w": 1200,
+      "h": 500,
+      "fonction": "Sommeil",
+      "objets": [
+        "hamac",
+        "coussins"
+      ]
+    },
+    {
+      "id": "phare",
+      "nom": "Phare & Observatoire",
+      "x": 13200,
+      "y": 200,
+      "w": 1700,
+      "h": 1700,
+      "fonction": "Découverte & vue",
+      "objets": [
+        "lunette_phare",
+        "asc_phare"
+      ]
+    },
+    {
+      "id": "mine",
+      "nom": "Mine Souterraine",
+      "x": 300,
+      "y": 2400,
+      "w": 4300,
+      "h": 600,
+      "fonction": "Cristaux & wagonnet",
+      "objets": [
+        "wagonnet",
+        "cristaux"
+      ]
+    },
+    {
+      "id": "grotte",
+      "nom": "Grotte à Champignons",
+      "x": 4600,
+      "y": 2400,
+      "w": 2600,
+      "h": 600,
+      "fonction": "Champignons lumineux",
+      "objets": [
+        "champignon_geant"
+      ]
+    },
+    {
+      "id": "ruines_machines",
+      "nom": "Ruines & Salle des Machines",
+      "x": 9800,
+      "y": 2400,
+      "w": 5000,
+      "h": 600,
+      "fonction": "Leviers & passages secrets",
+      "objets": [
+        "levier_ancien",
+        "engrenages"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "origin": [
+        0,
+        0
+      ],
+      "zones_intersecting": [
+        "yggdrasil"
+      ],
+      "day": "jour/monde_x0_y0.png",
+      "night": "nuit/monde_nuit_x0_y0.png"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "origin": [
+        1920,
+        0
+      ],
+      "zones_intersecting": [
+        "yggdrasil",
+        "telepherique"
+      ],
+      "day": "jour/monde_x1_y0.png",
+      "night": "nuit/monde_nuit_x1_y0.png"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "origin": [
+        3840,
+        0
+      ],
+      "zones_intersecting": [
+        "telepherique"
+      ],
+      "day": "jour/monde_x2_y0.png",
+      "night": "nuit/monde_nuit_x2_y0.png"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "origin": [
+        5760,
+        0
+      ],
+      "zones_intersecting": [
+        "telepherique"
+      ],
+      "day": "jour/monde_x3_y0.png",
+      "night": "nuit/monde_nuit_x3_y0.png"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "origin": [
+        7680,
+        0
+      ],
+      "zones_intersecting": [],
+      "day": "jour/monde_x4_y0.png",
+      "night": "nuit/monde_nuit_x4_y0.png"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "origin": [
+        9600,
+        0
+      ],
+      "zones_intersecting": [],
+      "day": "jour/monde_x5_y0.png",
+      "night": "nuit/monde_nuit_x5_y0.png"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "origin": [
+        11520,
+        0
+      ],
+      "zones_intersecting": [
+        "phare"
+      ],
+      "day": "jour/monde_x6_y0.png",
+      "night": "nuit/monde_nuit_x6_y0.png"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "origin": [
+        13440,
+        0
+      ],
+      "zones_intersecting": [
+        "phare"
+      ],
+      "day": "jour/monde_x7_y0.png",
+      "night": "nuit/monde_nuit_x7_y0.png"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "origin": [
+        0,
+        1080
+      ],
+      "zones_intersecting": [
+        "yggdrasil"
+      ],
+      "day": "jour/monde_x0_y1.png",
+      "night": "nuit/monde_nuit_x0_y1.png"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "origin": [
+        1920,
+        1080
+      ],
+      "zones_intersecting": [
+        "yggdrasil",
+        "telepherique",
+        "jardin"
+      ],
+      "day": "jour/monde_x1_y1.png",
+      "night": "nuit/monde_nuit_x1_y1.png"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "origin": [
+        3840,
+        1080
+      ],
+      "zones_intersecting": [
+        "telepherique",
+        "jardin",
+        "ruches",
+        "basket"
+      ],
+      "day": "jour/monde_x2_y1.png",
+      "night": "nuit/monde_nuit_x2_y1.png"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "origin": [
+        5760,
+        1080
+      ],
+      "zones_intersecting": [
+        "telepherique",
+        "basket",
+        "aquarium"
+      ],
+      "day": "jour/monde_x3_y1.png",
+      "night": "nuit/monde_nuit_x3_y1.png"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "origin": [
+        7680,
+        1080
+      ],
+      "zones_intersecting": [
+        "aquarium"
+      ],
+      "day": "jour/monde_x4_y1.png",
+      "night": "nuit/monde_nuit_x4_y1.png"
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "origin": [
+        9600,
+        1080
+      ],
+      "zones_intersecting": [
+        "rivage",
+        "laboratoire"
+      ],
+      "day": "jour/monde_x5_y1.png",
+      "night": "nuit/monde_nuit_x5_y1.png"
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "origin": [
+        11520,
+        1080
+      ],
+      "zones_intersecting": [
+        "laboratoire",
+        "refuges",
+        "phare"
+      ],
+      "day": "jour/monde_x6_y1.png",
+      "night": "nuit/monde_nuit_x6_y1.png"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "origin": [
+        13440,
+        1080
+      ],
+      "zones_intersecting": [
+        "phare"
+      ],
+      "day": "jour/monde_x7_y1.png",
+      "night": "nuit/monde_nuit_x7_y1.png"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "origin": [
+        0,
+        2160
+      ],
+      "zones_intersecting": [
+        "mine"
+      ],
+      "day": "jour/monde_x0_y2.png",
+      "night": "nuit/monde_nuit_x0_y2.png"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "origin": [
+        1920,
+        2160
+      ],
+      "zones_intersecting": [
+        "mine"
+      ],
+      "day": "jour/monde_x1_y2.png",
+      "night": "nuit/monde_nuit_x1_y2.png"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "origin": [
+        3840,
+        2160
+      ],
+      "zones_intersecting": [
+        "mine",
+        "grotte"
+      ],
+      "day": "jour/monde_x2_y2.png",
+      "night": "nuit/monde_nuit_x2_y2.png"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "origin": [
+        5760,
+        2160
+      ],
+      "zones_intersecting": [
+        "aquarium",
+        "grotte"
+      ],
+      "day": "jour/monde_x3_y2.png",
+      "night": "nuit/monde_nuit_x3_y2.png"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "origin": [
+        7680,
+        2160
+      ],
+      "zones_intersecting": [
+        "aquarium"
+      ],
+      "day": "jour/monde_x4_y2.png",
+      "night": "nuit/monde_nuit_x4_y2.png"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "origin": [
+        9600,
+        2160
+      ],
+      "zones_intersecting": [
+        "ruines_machines"
+      ],
+      "day": "jour/monde_x5_y2.png",
+      "night": "nuit/monde_nuit_x5_y2.png"
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "origin": [
+        11520,
+        2160
+      ],
+      "zones_intersecting": [
+        "ruines_machines"
+      ],
+      "day": "jour/monde_x6_y2.png",
+      "night": "nuit/monde_nuit_x6_y2.png"
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "origin": [
+        13440,
+        2160
+      ],
+      "zones_intersecting": [
+        "ruines_machines"
+      ],
+      "day": "jour/monde_x7_y2.png",
+      "night": "nuit/monde_nuit_x7_y2.png"
+    }
+  ],
+  "limitations": [
+    "Illustration generated at lower resolution then resampled to exact output size; not native 1:1 brush detail.",
+    "Distant atmospheric silhouettes only; canonical zones provide mapping, not pixel-exact depictions of playable sites.",
+    "No engine test or comparison against every v0.3 art asset."
+  ],
+  "qa": {
+    "jour": {
+      "count": 24,
+      "horizontal": 21,
+      "vertical": 16,
+      "seams": [
+        {
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.438,
+          "max_rgb_jump": 8,
+          "mean_adjacent_interior_jump": 0.4461
+        },
+        {
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            0,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.8123,
+          "max_rgb_jump": 8,
+          "mean_adjacent_interior_jump": 0.8927
+        },
+        {
+          "a": [
+            1,
+            0
+          ],
+          "b": [
+            2,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.3444,
+          "max_rgb_jump": 10,
+          "mean_adjacent_interior_jump": 0.4335
+        },
+        {
+          "a": [
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.541,
+          "max_rgb_jump": 6,
+          "mean_adjacent_interior_jump": 0.6076
+        },
+        {
+          "a": [
+            2,
+            0
+          ],
+          "b": [
+            3,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.4466,
+          "max_rgb_jump": 6,
+          "mean_adjacent_interior_jump": 0.442
+        },
+        {
+          "a": [
+            2,
+            0
+          ],
+          "b": [
+            2,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.3845,
+          "max_rgb_jump": 5,
+          "mean_adjacent_interior_jump": 0.4479
+        },
+        {
+          "a": [
+            3,
+            0
+          ],
+          "b": [
+            4,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.3324,
+          "max_rgb_jump": 6,
+          "mean_adjacent_interior_jump": 0.2989
+        },
+        {
+          "a": [
+            3,
+            0
+          ],
+          "b": [
+            3,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.4443,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.4974
+        },
+        {
+          "a": [
+            4,
+            0
+          ],
+          "b": [
+            5,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2435,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.2562
+        },
+        {
+          "a": [
+            4,
+            0
+          ],
+          "b": [
+            4,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.4127,
+          "max_rgb_jump": 10,
+          "mean_adjacent_interior_jump": 0.4885
+        },
+        {
+          "a": [
+            5,
+            0
+          ],
+          "b": [
+            6,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2901,
+          "max_rgb_jump": 5,
+          "mean_adjacent_interior_jump": 0.34
+        },
+        {
+          "a": [
+            5,
+            0
+          ],
+          "b": [
+            5,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.6674,
+          "max_rgb_jump": 15,
+          "mean_adjacent_interior_jump": 0.738
+        },
+        {
+          "a": [
+            6,
+            0
+          ],
+          "b": [
+            7,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.3164,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.3011
+        },
+        {
+          "a": [
+            6,
+            0
+          ],
+          "b": [
+            6,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.366,
+          "max_rgb_jump": 10,
+          "mean_adjacent_interior_jump": 0.4336
+        },
+        {
+          "a": [
+            7,
+            0
+          ],
+          "b": [
+            7,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.6378,
+          "max_rgb_jump": 12,
+          "mean_adjacent_interior_jump": 0.7194
+        },
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.3488,
+          "max_rgb_jump": 6,
+          "mean_adjacent_interior_jump": 0.3222
+        },
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.2931,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.2408
+        },
+        {
+          "a": [
+            1,
+            1
+          ],
+          "b": [
+            2,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.4265,
+          "max_rgb_jump": 5,
+          "mean_adjacent_interior_jump": 0.5352
+        },
+        {
+          "a": [
+            1,
+            1
+          ],
+          "b": [
+            1,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.3253,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.3161
+        },
+        {
+          "a": [
+            2,
+            1
+          ],
+          "b": [
+            3,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.4059,
+          "max_rgb_jump": 6,
+          "mean_adjacent_interior_jump": 0.4097
+        },
+        {
+          "a": [
+            2,
+            1
+          ],
+          "b": [
+            2,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.2868,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.261
+        },
+        {
+          "a": [
+            3,
+            1
+          ],
+          "b": [
+            4,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2574,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.2313
+        },
+        {
+          "a": [
+            3,
+            1
+          ],
+          "b": [
+            3,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.3168,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.2804
+        },
+        {
+          "a": [
+            4,
+            1
+          ],
+          "b": [
+            5,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.3096,
+          "max_rgb_jump": 6,
+          "mean_adjacent_interior_jump": 0.3306
+        },
+        {
+          "a": [
+            4,
+            1
+          ],
+          "b": [
+            4,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.3672,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.3211
+        },
+        {
+          "a": [
+            5,
+            1
+          ],
+          "b": [
+            6,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.5426,
+          "max_rgb_jump": 5,
+          "mean_adjacent_interior_jump": 0.5823
+        },
+        {
+          "a": [
+            5,
+            1
+          ],
+          "b": [
+            5,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.3446,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.299
+        },
+        {
+          "a": [
+            6,
+            1
+          ],
+          "b": [
+            7,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2938,
+          "max_rgb_jump": 7,
+          "mean_adjacent_interior_jump": 0.2829
+        },
+        {
+          "a": [
+            6,
+            1
+          ],
+          "b": [
+            6,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.2823,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.239
+        },
+        {
+          "a": [
+            7,
+            1
+          ],
+          "b": [
+            7,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.3623,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.3388
+        },
+        {
+          "a": [
+            0,
+            2
+          ],
+          "b": [
+            1,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2108,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.1929
+        },
+        {
+          "a": [
+            1,
+            2
+          ],
+          "b": [
+            2,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1972,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.239
+        },
+        {
+          "a": [
+            2,
+            2
+          ],
+          "b": [
+            3,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2512,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.2505
+        },
+        {
+          "a": [
+            3,
+            2
+          ],
+          "b": [
+            4,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2364,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1856
+        },
+        {
+          "a": [
+            4,
+            2
+          ],
+          "b": [
+            5,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.142,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1793
+        },
+        {
+          "a": [
+            5,
+            2
+          ],
+          "b": [
+            6,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2827,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.2907
+        },
+        {
+          "a": [
+            6,
+            2
+          ],
+          "b": [
+            7,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2651,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.2819
+        }
+      ],
+      "max_mean_jump": 0.8123,
+      "files": [
+        {
+          "name": "monde_x0_y0.png",
+          "bytes": 1449235,
+          "sha256": "790a91d9d0c87f4c6a1142922995732fd5e5ca36794491666ff5f3553127f23c"
+        },
+        {
+          "name": "monde_x0_y1.png",
+          "bytes": 1256215,
+          "sha256": "90746e78cf3018c9b104bcaffe00ec861ab3a793d12280d5fa72a72d292811da"
+        },
+        {
+          "name": "monde_x0_y2.png",
+          "bytes": 1155582,
+          "sha256": "d7b30cb27b9b22da5e27feccdfcac84605ad8b0564d5c8ef74f9510cd01ee6e5"
+        },
+        {
+          "name": "monde_x1_y0.png",
+          "bytes": 1421167,
+          "sha256": "64e6e5933394eb301d3e467b64cf29aba81e1c0b76c4de29d79bf014e0bcb1c1"
+        },
+        {
+          "name": "monde_x1_y1.png",
+          "bytes": 1404863,
+          "sha256": "8f99e0dcbfa708a7a1afb342e45d2b40bf749113833195e2163114626e8d02cf"
+        },
+        {
+          "name": "monde_x1_y2.png",
+          "bytes": 1155491,
+          "sha256": "b15ac577c9b631245afb643a2c07b7747b0d0ef83114a49da41898f6b048a10d"
+        },
+        {
+          "name": "monde_x2_y0.png",
+          "bytes": 1436599,
+          "sha256": "fa113c80d80d3d8dd398bc16925b5f325b8c1e8c4c35ecb5ca357b721823c302"
+        },
+        {
+          "name": "monde_x2_y1.png",
+          "bytes": 1461213,
+          "sha256": "8d7a290a84164899f0469b20ff77403f03c72576c2d85dfd7b50f2eb235cce0c"
+        },
+        {
+          "name": "monde_x2_y2.png",
+          "bytes": 1162547,
+          "sha256": "52e39cb5e0acc6b56d3f569d7f1ca41bf7aa5eabd06ecdec07a4a4e3c3715925"
+        },
+        {
+          "name": "monde_x3_y0.png",
+          "bytes": 1386970,
+          "sha256": "c78dab9cf40f104e1e13a0723c7c81cf559e75b6cff7f3f19031a129ac084183"
+        },
+        {
+          "name": "monde_x3_y1.png",
+          "bytes": 1313999,
+          "sha256": "4500e9cb4893faacc96763cdca32cfec4b156d3852c78a1809507c18b1c34ae8"
+        },
+        {
+          "name": "monde_x3_y2.png",
+          "bytes": 1161423,
+          "sha256": "5b4f25c24e7f6ac3da4c38d060d9403d465a29aee452fb9496626eebbdc5a057"
+        },
+        {
+          "name": "monde_x4_y0.png",
+          "bytes": 1306233,
+          "sha256": "7a6af4bd58172b825542badbe766ce0c106bdbadd8c22da811e846feace4b601"
+        },
+        {
+          "name": "monde_x4_y1.png",
+          "bytes": 1271864,
+          "sha256": "e7f465745121dc45482b9cfb8f3c473baef00115edf2dab118288a467d122c8e"
+        },
+        {
+          "name": "monde_x4_y2.png",
+          "bytes": 1155234,
+          "sha256": "5aae4f57bb5ffdcd9e83c744ee0ad9bd2337b6dc5833e50a5f9d3bf4a19203d4"
+        },
+        {
+          "name": "monde_x5_y0.png",
+          "bytes": 1348005,
+          "sha256": "2af3cabaf950d043d9b6b34d64277a609200b3ccc69f52a89fd46adcfce42e99"
+        },
+        {
+          "name": "monde_x5_y1.png",
+          "bytes": 1394330,
+          "sha256": "b880bdd6db7f2a6af495263019d5783fecb2e71d9ec01d3e6a314fa3adfd7723"
+        },
+        {
+          "name": "monde_x5_y2.png",
+          "bytes": 1213761,
+          "sha256": "3c11574f227e86495fa98eaa75c1838eb6196f491453bd4b6a1ff9d44c7c20e0"
+        },
+        {
+          "name": "monde_x6_y0.png",
+          "bytes": 1342529,
+          "sha256": "85d3136f50ca36dcc09e9a634f3d8b36d4457696a3927914c02179d1c9b0547a"
+        },
+        {
+          "name": "monde_x6_y1.png",
+          "bytes": 1339538,
+          "sha256": "08489f9a02f83aa23726276b202ccc94035fe87421af18266ffd055f18885923"
+        },
+        {
+          "name": "monde_x6_y2.png",
+          "bytes": 1238734,
+          "sha256": "abb54ee579b5689bb4193041e54c5745c6199b7e1702d2461e30c969b0ca31c8"
+        },
+        {
+          "name": "monde_x7_y0.png",
+          "bytes": 1190710,
+          "sha256": "0432d1eab747437686dd7dab7bd4f0a9a0f17ceac74d460be8dcafbf3e74b46a"
+        },
+        {
+          "name": "monde_x7_y1.png",
+          "bytes": 1255714,
+          "sha256": "b6f18348b211125bd24d1dcab4d3ab30f4fddf4bfea2b7a1597aa20cfa3edf00"
+        },
+        {
+          "name": "monde_x7_y2.png",
+          "bytes": 1114610,
+          "sha256": "d19238904c742404a3681cdcaa8f14240d247dfd5a71b2de7f9d543d3f4e4358"
+        }
+      ]
+    },
+    "nuit": {
+      "count": 24,
+      "horizontal": 21,
+      "vertical": 16,
+      "seams": [
+        {
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            1,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1765,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.1801
+        },
+        {
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            0,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.3312,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.3597
+        },
+        {
+          "a": [
+            1,
+            0
+          ],
+          "b": [
+            2,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1377,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.1835
+        },
+        {
+          "a": [
+            1,
+            0
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.2408,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.26
+        },
+        {
+          "a": [
+            2,
+            0
+          ],
+          "b": [
+            3,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1877,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.1878
+        },
+        {
+          "a": [
+            2,
+            0
+          ],
+          "b": [
+            2,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1689,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.1885
+        },
+        {
+          "a": [
+            3,
+            0
+          ],
+          "b": [
+            4,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1472,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.1252
+        },
+        {
+          "a": [
+            3,
+            0
+          ],
+          "b": [
+            3,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1845,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.2062
+        },
+        {
+          "a": [
+            4,
+            0
+          ],
+          "b": [
+            5,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1028,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1062
+        },
+        {
+          "a": [
+            4,
+            0
+          ],
+          "b": [
+            4,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.175,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.2069
+        },
+        {
+          "a": [
+            5,
+            0
+          ],
+          "b": [
+            6,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1241,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1457
+        },
+        {
+          "a": [
+            5,
+            0
+          ],
+          "b": [
+            5,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.2733,
+          "max_rgb_jump": 6,
+          "mean_adjacent_interior_jump": 0.3182
+        },
+        {
+          "a": [
+            6,
+            0
+          ],
+          "b": [
+            7,
+            0
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1262,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1218
+        },
+        {
+          "a": [
+            6,
+            0
+          ],
+          "b": [
+            6,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1585,
+          "max_rgb_jump": 4,
+          "mean_adjacent_interior_jump": 0.1823
+        },
+        {
+          "a": [
+            7,
+            0
+          ],
+          "b": [
+            7,
+            1
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.267,
+          "max_rgb_jump": 5,
+          "mean_adjacent_interior_jump": 0.2988
+        },
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1494,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.1364
+        },
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1417,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1069
+        },
+        {
+          "a": [
+            1,
+            1
+          ],
+          "b": [
+            2,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1867,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.2285
+        },
+        {
+          "a": [
+            1,
+            1
+          ],
+          "b": [
+            1,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1227,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1286
+        },
+        {
+          "a": [
+            2,
+            1
+          ],
+          "b": [
+            3,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1664,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1752
+        },
+        {
+          "a": [
+            2,
+            1
+          ],
+          "b": [
+            2,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1253,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1137
+        },
+        {
+          "a": [
+            3,
+            1
+          ],
+          "b": [
+            4,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1167,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1035
+        },
+        {
+          "a": [
+            3,
+            1
+          ],
+          "b": [
+            3,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1474,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1218
+        },
+        {
+          "a": [
+            4,
+            1
+          ],
+          "b": [
+            5,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1336,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.1417
+        },
+        {
+          "a": [
+            4,
+            1
+          ],
+          "b": [
+            4,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1583,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1312
+        },
+        {
+          "a": [
+            5,
+            1
+          ],
+          "b": [
+            6,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.2401,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.2474
+        },
+        {
+          "a": [
+            5,
+            1
+          ],
+          "b": [
+            5,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1474,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1322
+        },
+        {
+          "a": [
+            6,
+            1
+          ],
+          "b": [
+            7,
+            1
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1302,
+          "max_rgb_jump": 3,
+          "mean_adjacent_interior_jump": 0.1231
+        },
+        {
+          "a": [
+            6,
+            1
+          ],
+          "b": [
+            6,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1137,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.0973
+        },
+        {
+          "a": [
+            7,
+            1
+          ],
+          "b": [
+            7,
+            2
+          ],
+          "orientation": "vertical",
+          "mean_rgb_jump": 0.1549,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1526
+        },
+        {
+          "a": [
+            0,
+            2
+          ],
+          "b": [
+            1,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.0948,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.0767
+        },
+        {
+          "a": [
+            1,
+            2
+          ],
+          "b": [
+            2,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.0907,
+          "max_rgb_jump": 2,
+          "mean_adjacent_interior_jump": 0.1065
+        },
+        {
+          "a": [
+            2,
+            2
+          ],
+          "b": [
+            3,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1117,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1097
+        },
+        {
+          "a": [
+            3,
+            2
+          ],
+          "b": [
+            4,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1102,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.0785
+        },
+        {
+          "a": [
+            4,
+            2
+          ],
+          "b": [
+            5,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.0571,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.0769
+        },
+        {
+          "a": [
+            5,
+            2
+          ],
+          "b": [
+            6,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1188,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1272
+        },
+        {
+          "a": [
+            6,
+            2
+          ],
+          "b": [
+            7,
+            2
+          ],
+          "orientation": "horizontal",
+          "mean_rgb_jump": 0.1247,
+          "max_rgb_jump": 1,
+          "mean_adjacent_interior_jump": 0.1245
+        }
+      ],
+      "max_mean_jump": 0.3312,
+      "files": [
+        {
+          "name": "monde_nuit_x0_y0.png",
+          "bytes": 1030608,
+          "sha256": "7612ce3fe4aba2d60b56680fad93198a62ffefa027dd87f3f74396871d957859"
+        },
+        {
+          "name": "monde_nuit_x0_y1.png",
+          "bytes": 846513,
+          "sha256": "e5432d7726bd726eda590811e529f9b9fd14af06776ceed646d7cf37faf63f5f"
+        },
+        {
+          "name": "monde_nuit_x0_y2.png",
+          "bytes": 741819,
+          "sha256": "b39a288068b8813b2a8e03dd2a0ec24e5e66fc5b5dd17687d4fdce5f9a809d58"
+        },
+        {
+          "name": "monde_nuit_x1_y0.png",
+          "bytes": 1001916,
+          "sha256": "e0699d53d03e342d496d0de30ad8062ae060db6a2250118780f98faa4cec8873"
+        },
+        {
+          "name": "monde_nuit_x1_y1.png",
+          "bytes": 986240,
+          "sha256": "ab36926e12fcadb35962b3724e3cd1ab8c590bf245b38ea35550e9dfb5270a29"
+        },
+        {
+          "name": "monde_nuit_x1_y2.png",
+          "bytes": 741875,
+          "sha256": "e61b472c2b1d38646c0764a6fb92c92def9efaf67dcd1ad493f59a92630161ca"
+        },
+        {
+          "name": "monde_nuit_x2_y0.png",
+          "bytes": 1017159,
+          "sha256": "10e261c01c183fff4d8540f6639f7e218c0c57a92750d7ae98e62b5d1e2a311c"
+        },
+        {
+          "name": "monde_nuit_x2_y1.png",
+          "bytes": 1035828,
+          "sha256": "0352ba10c0e2834dcbc080fbaf6bc61823559150d65115d833a434ae8096e257"
+        },
+        {
+          "name": "monde_nuit_x2_y2.png",
+          "bytes": 743063,
+          "sha256": "67da25900c29ce2cc15e5abf8f27a4ae81e034a2bd8927fe4c3f8d4bd2d137e8"
+        },
+        {
+          "name": "monde_nuit_x3_y0.png",
+          "bytes": 971817,
+          "sha256": "9a53a75078a94ad4c59f901f63cc1b4f5a2b69243912af51e5819e8903238c28"
+        },
+        {
+          "name": "monde_nuit_x3_y1.png",
+          "bytes": 887711,
+          "sha256": "f5c487b35aafc332a806b5caef7e5a639c4b0da9ea3a897e1fc561482c841b4a"
+        },
+        {
+          "name": "monde_nuit_x3_y2.png",
+          "bytes": 749707,
+          "sha256": "f8c4ba8ec14f137b5e9d38d3a2144e0968fadedc6e764b60ff9b558b02bbdf8c"
+        },
+        {
+          "name": "monde_nuit_x4_y0.png",
+          "bytes": 893569,
+          "sha256": "6dd64f42b0c15ad21474e13ab65e3503e601a578deea02a4bc9441d3f515decf"
+        },
+        {
+          "name": "monde_nuit_x4_y1.png",
+          "bytes": 844101,
+          "sha256": "2c8444c4c8035686f810ff8b3e73c66842195a1cca0a7c283ff8c8d5b58dca45"
+        },
+        {
+          "name": "monde_nuit_x4_y2.png",
+          "bytes": 744915,
+          "sha256": "6ec1ae4d0041662ec6577ac0c09c74ee822a008bf62145d17aebd3f39b324d95"
+        },
+        {
+          "name": "monde_nuit_x5_y0.png",
+          "bytes": 930878,
+          "sha256": "85c2dd7b3d053bebe284734bfcb6ebbbcc2080ee94052b2fc86901173fa05df3"
+        },
+        {
+          "name": "monde_nuit_x5_y1.png",
+          "bytes": 961549,
+          "sha256": "ee7f10b230831e079d0846d950b9f243c632b672fd5b68703cd0e51b115012ae"
+        },
+        {
+          "name": "monde_nuit_x5_y2.png",
+          "bytes": 793485,
+          "sha256": "c0620a9b463901bab4034842adec9ef2785cd144bc76f96cc8059d50cb9c071a"
+        },
+        {
+          "name": "monde_nuit_x6_y0.png",
+          "bytes": 922582,
+          "sha256": "d1b9a2ef7be6099fefe6737f02f525f5db1a24114d3b1b588d5c23ba2af91b1d"
+        },
+        {
+          "name": "monde_nuit_x6_y1.png",
+          "bytes": 909221,
+          "sha256": "fcd8511317d5c5a2d79efa002d9637709bbb5e734acc4c2bac394c574e67576b"
+        },
+        {
+          "name": "monde_nuit_x6_y2.png",
+          "bytes": 817674,
+          "sha256": "80a7a1b36245cda22cfc935d2db7a2b22dafaf5510541013d4dbad99b3217eb7"
+        },
+        {
+          "name": "monde_nuit_x7_y0.png",
+          "bytes": 796088,
+          "sha256": "7f815fcd1920a549954eeb2711e1e450c9a6a2fd69cb135a422e7708fa7ef3c5"
+        },
+        {
+          "name": "monde_nuit_x7_y1.png",
+          "bytes": 834010,
+          "sha256": "69be83ac2071f9edb69342e04540053f4c807581a443e690effcf8df971ee836"
+        },
+        {
+          "name": "monde_nuit_x7_y2.png",
+          "bytes": 715085,
+          "sha256": "d1aef75cdf560da7e1001d11f2f6c69770eb7249dff2126bb731c97b3fdecb07"
+        }
+      ]
+    }
+  }
+}
