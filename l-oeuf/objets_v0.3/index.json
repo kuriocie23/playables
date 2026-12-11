@@ -1,0 +1,724 @@
+{
+  "version": "0.3",
+  "unite": "px",
+  "reference_creature_hauteur_px": 135,
+  "objets_count": 30,
+  "petites_betes_count": 12,
+  "note": "Dimensions de rendu conseillées à 1x, marge transparente de 2 px. Les transports sont des sprites miniatures selon le brief 40–90 px, à agrandir si nécessaires pour accueillir une créature de 135 px. Sprites statiques, animation et interactions à intégrer dans le moteur.",
+  "assets": [
+    {
+      "nom": "pomme",
+      "fichier": "pomme.png",
+      "type": "objet",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 44,
+        "hauteur": 48
+      },
+      "echelle_conseillee": {
+        "largeur_px": 44,
+        "hauteur_px": 48,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "83035b8d24d43382cc87ca772d37dd9b6f61f4357ca898c91c8d40481ed5133d"
+    },
+    {
+      "nom": "poire",
+      "fichier": "poire.png",
+      "type": "objet",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 39,
+        "hauteur": 54
+      },
+      "echelle_conseillee": {
+        "largeur_px": 39,
+        "hauteur_px": 54,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "32cb16ecb55de2899ea13ec28c18a6dac40b0815746e5e1c1c13fd677a579398"
+    },
+    {
+      "nom": "raisin",
+      "fichier": "raisin.png",
+      "type": "objet",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 51,
+        "hauteur": 58
+      },
+      "echelle_conseillee": {
+        "largeur_px": 51,
+        "hauteur_px": 58,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "241c0e979e3470cec358ab990f1cb8584dab02add4506a4182fee98dcf3b5b43"
+    },
+    {
+      "nom": "carotte",
+      "fichier": "carotte.png",
+      "type": "objet",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 49,
+        "hauteur": 67
+      },
+      "echelle_conseillee": {
+        "largeur_px": 49,
+        "hauteur_px": 67,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "d2580ccd77973d86136001605c58f1cd81247ada91b6aa93499a0be88e201eeb"
+    },
+    {
+      "nom": "citrouille",
+      "fichier": "citrouille.png",
+      "type": "objet",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 78,
+        "hauteur": 76
+      },
+      "echelle_conseillee": {
+        "largeur_px": 78,
+        "hauteur_px": 76,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "085ce64ddd698b53a307cc9c32465c853b94fefe08bc3d5c377ecb29442d2873"
+    },
+    {
+      "nom": "navet",
+      "fichier": "navet.png",
+      "type": "objet",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 57,
+        "hauteur": 64
+      },
+      "echelle_conseillee": {
+        "largeur_px": 57,
+        "hauteur_px": 64,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "8cb72f4a2005c396e1dd01bb80e21abed35ab5082453f61642690954d1812c68"
+    },
+    {
+      "nom": "pot_miel",
+      "fichier": "pot_miel.png",
+      "type": "objet",
+      "categorie": "aliment",
+      "dimensions": {
+        "largeur": 57,
+        "hauteur": 60
+      },
+      "echelle_conseillee": {
+        "largeur_px": 57,
+        "hauteur_px": 60,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "0d09ea57185594cd96c4ed522e397aa71b45d30d9543d79e322595043b8990d9"
+    },
+    {
+      "nom": "panier",
+      "fichier": "panier.png",
+      "type": "objet",
+      "categorie": "contenant",
+      "dimensions": {
+        "largeur": 68,
+        "hauteur": 72
+      },
+      "echelle_conseillee": {
+        "largeur_px": 68,
+        "hauteur_px": 72,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "b355dcffca7dfe2140ff6963d305620b25053850adf31b96b8e257df4201bb2d"
+    },
+    {
+      "nom": "ballon_basket",
+      "fichier": "ballon_basket.png",
+      "type": "objet",
+      "categorie": "jeu",
+      "dimensions": {
+        "largeur": 57,
+        "hauteur": 58
+      },
+      "echelle_conseillee": {
+        "largeur_px": 57,
+        "hauteur_px": 58,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "a4fdbadeb941d7c3261949ac55fe087a9fe4d2a7f447e2fbef7415a8469adb99"
+    },
+    {
+      "nom": "sachet_graines",
+      "fichier": "sachet_graines.png",
+      "type": "objet",
+      "categorie": "jardin",
+      "dimensions": {
+        "largeur": 52,
+        "hauteur": 60
+      },
+      "echelle_conseillee": {
+        "largeur_px": 52,
+        "hauteur_px": 60,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "9cb8382eeb147138bee47f48709202d6a778a0ef4105b6a3c1278a65e597f779"
+    },
+    {
+      "nom": "coquillages",
+      "fichier": "coquillages.png",
+      "type": "objet",
+      "categorie": "rivage",
+      "dimensions": {
+        "largeur": 65,
+        "hauteur": 62
+      },
+      "echelle_conseillee": {
+        "largeur_px": 65,
+        "hauteur_px": 62,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "a22bfa2dec96406685fb7a0f5b58b2ed6426f52cf4f5b5abb8205ddbe8883aa6"
+    },
+    {
+      "nom": "champignons",
+      "fichier": "champignons.png",
+      "type": "objet",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 66,
+        "hauteur": 72
+      },
+      "echelle_conseillee": {
+        "largeur_px": 66,
+        "hauteur_px": 72,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "d6e012fd5ba90f16f39715ccf3847de9f858cf2a790e64582afda79aaf328a99"
+    },
+    {
+      "nom": "wagonnet",
+      "fichier": "wagonnet.png",
+      "type": "objet",
+      "categorie": "transport",
+      "dimensions": {
+        "largeur": 90,
+        "hauteur": 80
+      },
+      "echelle_conseillee": {
+        "largeur_px": 90,
+        "hauteur_px": 80,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "411e6f419394083b6e0ce8d0baa08a1632b0e40605e68bddb09eb418a6d11efb"
+    },
+    {
+      "nom": "nacelle_telepherique",
+      "fichier": "nacelle_telepherique.png",
+      "type": "objet",
+      "categorie": "transport",
+      "dimensions": {
+        "largeur": 86,
+        "hauteur": 90
+      },
+      "echelle_conseillee": {
+        "largeur_px": 86,
+        "hauteur_px": 90,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "c63bd42a242a68b92c7b3f740bcc8b2170259b67f5ed9ea4adbf47dc47016db8"
+    },
+    {
+      "nom": "cabine_ascenseur",
+      "fichier": "cabine_ascenseur.png",
+      "type": "objet",
+      "categorie": "transport",
+      "dimensions": {
+        "largeur": 68,
+        "hauteur": 90
+      },
+      "echelle_conseillee": {
+        "largeur_px": 68,
+        "hauteur_px": 90,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "a456e05ef1654ecec7e60079187ba4412c4e3396a5b28ae6cbe35d18cb4c4446"
+    },
+    {
+      "nom": "console_adn",
+      "fichier": "console_adn.png",
+      "type": "objet",
+      "categorie": "laboratoire",
+      "dimensions": {
+        "largeur": 81,
+        "hauteur": 88
+      },
+      "echelle_conseillee": {
+        "largeur_px": 81,
+        "hauteur_px": 88,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "a9e7c135a5955896614b582eec369188c792562f59056e860d1fd9d1277791fe"
+    },
+    {
+      "nom": "levier",
+      "fichier": "levier.png",
+      "type": "objet",
+      "categorie": "mecanisme",
+      "dimensions": {
+        "largeur": 65,
+        "hauteur": 80
+      },
+      "echelle_conseillee": {
+        "largeur_px": 65,
+        "hauteur_px": 80,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "8679083d572c1c4f9a2a2bb3946bd30a1ec28bb04a0f897b86c9675d4abf5523"
+    },
+    {
+      "nom": "engrenages",
+      "fichier": "engrenages.png",
+      "type": "objet",
+      "categorie": "mecanisme",
+      "dimensions": {
+        "largeur": 73,
+        "hauteur": 75
+      },
+      "echelle_conseillee": {
+        "largeur_px": 73,
+        "hauteur_px": 75,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "3a863d0462a10d7e7ec990a63783fba20e982b5c57a45c22e3f1a239b1083df8"
+    },
+    {
+      "nom": "cristal_bleu",
+      "fichier": "cristal_bleu.png",
+      "type": "objet",
+      "categorie": "mineral",
+      "dimensions": {
+        "largeur": 65,
+        "hauteur": 70
+      },
+      "echelle_conseillee": {
+        "largeur_px": 65,
+        "hauteur_px": 70,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "4cb9725837ac4f6dc53296d7c0ce0ce90d76bdc19034cf92c5d2ec371143cc75"
+    },
+    {
+      "nom": "cristal_ambre",
+      "fichier": "cristal_ambre.png",
+      "type": "objet",
+      "categorie": "mineral",
+      "dimensions": {
+        "largeur": 66,
+        "hauteur": 72
+      },
+      "echelle_conseillee": {
+        "largeur_px": 66,
+        "hauteur_px": 72,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "05cad160723aa65a59a329827043e0bef99e2829490b6f8682cfad8a45b0ca09"
+    },
+    {
+      "nom": "hamac",
+      "fichier": "hamac.png",
+      "type": "objet",
+      "categorie": "repos",
+      "dimensions": {
+        "largeur": 90,
+        "hauteur": 72
+      },
+      "echelle_conseillee": {
+        "largeur_px": 90,
+        "hauteur_px": 72,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "25e5ee2f8f9195e3f290ce2bb80565ec8ac0260f54d4ef3e7bf9d2457518f81a"
+    },
+    {
+      "nom": "coussins",
+      "fichier": "coussins.png",
+      "type": "objet",
+      "categorie": "repos",
+      "dimensions": {
+        "largeur": 80,
+        "hauteur": 68
+      },
+      "echelle_conseillee": {
+        "largeur_px": 80,
+        "hauteur_px": 68,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "496913e296de810c6fd293a9324078c0fbc75f8695915bcfbe60938c42874bcb"
+    },
+    {
+      "nom": "lunette",
+      "fichier": "lunette.png",
+      "type": "objet",
+      "categorie": "exploration",
+      "dimensions": {
+        "largeur": 76,
+        "hauteur": 55
+      },
+      "echelle_conseillee": {
+        "largeur_px": 76,
+        "hauteur_px": 55,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "b86be42bc91a621e2ba8f801297375c327c7f0d8314a81b0d3254d62b5b93155"
+    },
+    {
+      "nom": "orties",
+      "fichier": "orties.png",
+      "type": "objet",
+      "categorie": "nature",
+      "dimensions": {
+        "largeur": 75,
+        "hauteur": 73
+      },
+      "echelle_conseillee": {
+        "largeur_px": 75,
+        "hauteur_px": 73,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "6e3f5881960b029d242a71bb07bb3c8d207048b06cbeb402cc8668bce1660428"
+    },
+    {
+      "nom": "prune",
+      "fichier": "prune.png",
+      "type": "objet",
+      "categorie": "fruit",
+      "dimensions": {
+        "largeur": 40,
+        "hauteur": 45
+      },
+      "echelle_conseillee": {
+        "largeur_px": 40,
+        "hauteur_px": 45,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "5fa097c70ee5a9931594600dfa670cfbd8a9a7eab5a0177ee9ab343fe754d295"
+    },
+    {
+      "nom": "tomate",
+      "fichier": "tomate.png",
+      "type": "objet",
+      "categorie": "legume",
+      "dimensions": {
+        "largeur": 50,
+        "hauteur": 49
+      },
+      "echelle_conseillee": {
+        "largeur_px": 50,
+        "hauteur_px": 49,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "c43956b7ada5c97485d1133735aab603ce8eb19a9240c25da8b8d6c9948b63a8"
+    },
+    {
+      "nom": "rayon_miel",
+      "fichier": "rayon_miel.png",
+      "type": "objet",
+      "categorie": "aliment",
+      "dimensions": {
+        "largeur": 55,
+        "hauteur": 52
+      },
+      "echelle_conseillee": {
+        "largeur_px": 55,
+        "hauteur_px": 52,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "7c39f04fe64ab59b338afa534f9c7d59152a4ccaa001e1751061b04bbf7d93fb"
+    },
+    {
+      "nom": "cristal_eclats",
+      "fichier": "cristal_eclats.png",
+      "type": "objet",
+      "categorie": "mineral",
+      "dimensions": {
+        "largeur": 61,
+        "hauteur": 62
+      },
+      "echelle_conseillee": {
+        "largeur_px": 61,
+        "hauteur_px": 62,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "cd9511a6797ea26bee9402d48b56bfd42c4e7d4ab4f1978d9cf711dcd4d463fb"
+    },
+    {
+      "nom": "pot_pousse",
+      "fichier": "pot_pousse.png",
+      "type": "objet",
+      "categorie": "jardin",
+      "dimensions": {
+        "largeur": 49,
+        "hauteur": 66
+      },
+      "echelle_conseillee": {
+        "largeur_px": 49,
+        "hauteur_px": 66,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "999ff932a1e382eb1bdbe089d1d0078ee762cf244565bb4f92311a14f2390586"
+    },
+    {
+      "nom": "seau_graines",
+      "fichier": "seau_graines.png",
+      "type": "objet",
+      "categorie": "jardin",
+      "dimensions": {
+        "largeur": 70,
+        "hauteur": 70
+      },
+      "echelle_conseillee": {
+        "largeur_px": 70,
+        "hauteur_px": 70,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "d47c7c77f10e16d0e66819d336c1bd1cee21e25110cb80e9f8ab19d22b44a53e"
+    },
+    {
+      "nom": "papillon_orange",
+      "fichier": "papillon_orange.png",
+      "type": "petite_bete",
+      "categorie": "papillon",
+      "dimensions": {
+        "largeur": 55,
+        "hauteur": 41
+      },
+      "echelle_conseillee": {
+        "largeur_px": 55,
+        "hauteur_px": 41,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "6c9694b81f6f274d284904398765afd0781174f77ac37917eb7cf002d60273f8"
+    },
+    {
+      "nom": "papillon_bleu",
+      "fichier": "papillon_bleu.png",
+      "type": "petite_bete",
+      "categorie": "papillon",
+      "dimensions": {
+        "largeur": 55,
+        "hauteur": 41
+      },
+      "echelle_conseillee": {
+        "largeur_px": 55,
+        "hauteur_px": 41,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "a1a45e59e088e86306d3c405477c068c64cdc4e2191ce87a310e2d829a642a25"
+    },
+    {
+      "nom": "papillon_rose",
+      "fichier": "papillon_rose.png",
+      "type": "petite_bete",
+      "categorie": "papillon",
+      "dimensions": {
+        "largeur": 55,
+        "hauteur": 41
+      },
+      "echelle_conseillee": {
+        "largeur_px": 55,
+        "hauteur_px": 41,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "86200a4e51e534ebca687557783a8b34b83fa216818540aee15364bff4d7231f"
+    },
+    {
+      "nom": "luciole_ambre",
+      "fichier": "luciole_ambre.png",
+      "type": "petite_bete",
+      "categorie": "luciole",
+      "dimensions": {
+        "largeur": 40,
+        "hauteur": 33
+      },
+      "echelle_conseillee": {
+        "largeur_px": 40,
+        "hauteur_px": 33,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "a6914a9c1861e6250973c81826844930b08404097f8a38f83433a3f9f73685db"
+    },
+    {
+      "nom": "luciole_verte",
+      "fichier": "luciole_verte.png",
+      "type": "petite_bete",
+      "categorie": "luciole",
+      "dimensions": {
+        "largeur": 40,
+        "hauteur": 31
+      },
+      "echelle_conseillee": {
+        "largeur_px": 40,
+        "hauteur_px": 31,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "bed591ec03bc7eaaf4b8cf59df6b8834f8546fefd37d18feb352ff1cc00273f2"
+    },
+    {
+      "nom": "luciole_mauve",
+      "fichier": "luciole_mauve.png",
+      "type": "petite_bete",
+      "categorie": "luciole",
+      "dimensions": {
+        "largeur": 40,
+        "hauteur": 31
+      },
+      "echelle_conseillee": {
+        "largeur_px": 40,
+        "hauteur_px": 31,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "615fba0d3c59f9faaf4e5745aba2b5ebc281fcdfffc19f9d0f2e2220efe63219"
+    },
+    {
+      "nom": "poisson_orange",
+      "fichier": "poisson_orange.png",
+      "type": "petite_bete",
+      "categorie": "poisson",
+      "dimensions": {
+        "largeur": 60,
+        "hauteur": 39
+      },
+      "echelle_conseillee": {
+        "largeur_px": 60,
+        "hauteur_px": 39,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "5a2c98144ba87c97edc4e7db85c95cdb06a6fb43a76ac89d61a54db4f3c4d430"
+    },
+    {
+      "nom": "poisson_olive",
+      "fichier": "poisson_olive.png",
+      "type": "petite_bete",
+      "categorie": "poisson",
+      "dimensions": {
+        "largeur": 60,
+        "hauteur": 36
+      },
+      "echelle_conseillee": {
+        "largeur_px": 60,
+        "hauteur_px": 36,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "a14972432e83155433b99717311ca32cdf263046bc1b40eaf6a8e515bce0167e"
+    },
+    {
+      "nom": "poisson_bleu",
+      "fichier": "poisson_bleu.png",
+      "type": "petite_bete",
+      "categorie": "poisson",
+      "dimensions": {
+        "largeur": 60,
+        "hauteur": 37
+      },
+      "echelle_conseillee": {
+        "largeur_px": 60,
+        "hauteur_px": 37,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "9717b7cbf607a935bb0f975d85e2ecff8d99415c20d491b48bdb74db7f4105ad"
+    },
+    {
+      "nom": "abeille_doree",
+      "fichier": "abeille_doree.png",
+      "type": "petite_bete",
+      "categorie": "abeille",
+      "dimensions": {
+        "largeur": 45,
+        "hauteur": 45
+      },
+      "echelle_conseillee": {
+        "largeur_px": 45,
+        "hauteur_px": 45,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "99211cf6794e6c6fc6638fc477157dca8e8be13909c480e0e324b775ced87c20"
+    },
+    {
+      "nom": "abeille_rousse",
+      "fichier": "abeille_rousse.png",
+      "type": "petite_bete",
+      "categorie": "abeille",
+      "dimensions": {
+        "largeur": 45,
+        "hauteur": 43
+      },
+      "echelle_conseillee": {
+        "largeur_px": 45,
+        "hauteur_px": 43,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "0b06a59791860eb8d4406d930e2f32c5460b94e6c64f6b7980f2433c6fdd19eb"
+    },
+    {
+      "nom": "abeille_bourdon",
+      "fichier": "abeille_bourdon.png",
+      "type": "petite_bete",
+      "categorie": "abeille",
+      "dimensions": {
+        "largeur": 45,
+        "hauteur": 45
+      },
+      "echelle_conseillee": {
+        "largeur_px": 45,
+        "hauteur_px": 45,
+        "facteur": 1.0
+      },
+      "alpha": "RGBA",
+      "sha256": "3922b81e0263ffa59da0a468cf9e7ec1bc7f012d70bc36efb7f6da72a10fcd1d"
+    }
+  ]
+}

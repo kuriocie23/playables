@@ -1,0 +1,800 @@
+{
+  "version": "0.3.0-illustrated-day",
+  "status": "illustrated_candidate",
+  "dimensions": {
+    "largeur": 15360,
+    "hauteur": 3240,
+    "tuile_l": 1920,
+    "tuile_h": 1080,
+    "cols": 8,
+    "rows": 3
+  },
+  "echelle_creature_px": 135,
+  "floor_y": [
+    780,
+    1860,
+    2940
+  ],
+  "sols": [
+    {
+      "id": "sol_yggdrasil_nid",
+      "x1": 400,
+      "y1": 780,
+      "x2": 2600,
+      "y2": 780,
+      "type": "cabane"
+    },
+    {
+      "id": "sol_telepherique_haut",
+      "x1": 2600,
+      "y1": 780,
+      "x2": 4200,
+      "y2": 780,
+      "type": "passerelle"
+    },
+    {
+      "id": "sol_phare_observatoire",
+      "x1": 13200,
+      "y1": 780,
+      "x2": 14900,
+      "y2": 780,
+      "type": "observatoire"
+    },
+    {
+      "id": "sol_surface_ouest",
+      "x1": 200,
+      "y1": 1860,
+      "x2": 7400,
+      "y2": 1860,
+      "type": "sol"
+    },
+    {
+      "id": "sol_aquarium_galerie",
+      "x1": 7400,
+      "y1": 1860,
+      "x2": 9600,
+      "y2": 1860,
+      "type": "galerie"
+    },
+    {
+      "id": "sol_surface_est",
+      "x1": 9600,
+      "y1": 1860,
+      "x2": 15100,
+      "y2": 1860,
+      "type": "sol"
+    },
+    {
+      "id": "sol_mine",
+      "x1": 300,
+      "y1": 2940,
+      "x2": 4600,
+      "y2": 2940,
+      "type": "rails"
+    },
+    {
+      "id": "sol_grotte_champignons",
+      "x1": 4600,
+      "y1": 2940,
+      "x2": 7200,
+      "y2": 2940,
+      "type": "sol"
+    },
+    {
+      "id": "sol_aquarium_fond",
+      "x1": 7200,
+      "y1": 2940,
+      "x2": 9800,
+      "y2": 2940,
+      "type": "fond_marin"
+    },
+    {
+      "id": "sol_ruines_machines",
+      "x1": 9800,
+      "y1": 2940,
+      "x2": 14800,
+      "y2": 2940,
+      "type": "sol"
+    }
+  ],
+  "ascenseurs": [
+    {
+      "id": "asc_yggdrasil",
+      "x": 1500,
+      "y_haut": 780,
+      "y_bas": 2940,
+      "arrets": [
+        780,
+        1860,
+        2940
+      ],
+      "largeur": 180
+    },
+    {
+      "id": "asc_labo_aquarium",
+      "x": 9600,
+      "y_haut": 1860,
+      "y_bas": 2940,
+      "arrets": [
+        1860,
+        2940
+      ],
+      "largeur": 180
+    },
+    {
+      "id": "asc_phare",
+      "x": 14000,
+      "y_haut": 780,
+      "y_bas": 2940,
+      "arrets": [
+        780,
+        1860,
+        2940
+      ],
+      "largeur": 180
+    }
+  ],
+  "transports": [
+    {
+      "id": "telepherique_1",
+      "type": "telepherique",
+      "x1": 3800,
+      "y1": 780,
+      "x2": 6200,
+      "y2": 1860
+    },
+    {
+      "id": "wagonnet_mine",
+      "type": "wagonnet",
+      "x1": 500,
+      "y1": 2940,
+      "x2": 4400,
+      "y2": 2940
+    }
+  ],
+  "portes": [
+    {
+      "id": "porte_labo_o",
+      "x": 10200,
+      "y": 1860,
+      "largeur": 140,
+      "hauteur": 270
+    },
+    {
+      "id": "porte_labo_e",
+      "x": 11600,
+      "y": 1860,
+      "largeur": 140,
+      "hauteur": 270
+    },
+    {
+      "id": "passage_secret_ruines",
+      "x": 11200,
+      "y": 2940,
+      "largeur": 150,
+      "hauteur": 270
+    }
+  ],
+  "zones": [
+    {
+      "id": "yggdrasil",
+      "nom": "Arbre Yggdrasil & Nid",
+      "x": 400,
+      "y": 200,
+      "w": 2200,
+      "h": 900,
+      "fonction": "Éclosion & repos",
+      "objets": [
+        "nid_oeuf",
+        "incubateur"
+      ]
+    },
+    {
+      "id": "telepherique",
+      "nom": "Téléphérique",
+      "x": 2600,
+      "y": 600,
+      "w": 3600,
+      "h": 1300,
+      "fonction": "Transport aérien",
+      "objets": [
+        "nacelle_telepherique"
+      ]
+    },
+    {
+      "id": "jardin",
+      "nom": "Jardin & Serre",
+      "x": 2000,
+      "y": 1300,
+      "w": 2400,
+      "h": 600,
+      "fonction": "Nourriture & repousse",
+      "objets": [
+        "pommier",
+        "carottes",
+        "serre_experimentale"
+      ]
+    },
+    {
+      "id": "ruches",
+      "nom": "Ruches",
+      "x": 4400,
+      "y": 1300,
+      "w": 1200,
+      "h": 600,
+      "fonction": "Production de miel",
+      "objets": [
+        "ruche_1",
+        "pot_miel"
+      ]
+    },
+    {
+      "id": "basket",
+      "nom": "Terrain de Basket",
+      "x": 5600,
+      "y": 1300,
+      "w": 1800,
+      "h": 600,
+      "fonction": "Jeu & exercice",
+      "objets": [
+        "panier_basket",
+        "ballon_basket"
+      ]
+    },
+    {
+      "id": "aquarium",
+      "nom": "Aquarium Géant",
+      "x": 7400,
+      "y": 1400,
+      "w": 2200,
+      "h": 1600,
+      "fonction": "Observation & curiosité",
+      "objets": [
+        "galerie_verre",
+        "poissons"
+      ]
+    },
+    {
+      "id": "rivage",
+      "nom": "Rivage & Marées",
+      "x": 9600,
+      "y": 1400,
+      "w": 1600,
+      "h": 550,
+      "fonction": "Ressources & coquillages",
+      "objets": [
+        "maree",
+        "coquillage"
+      ]
+    },
+    {
+      "id": "laboratoire",
+      "nom": "Laboratoire Génétique",
+      "x": 10200,
+      "y": 1300,
+      "w": 1500,
+      "h": 600,
+      "fonction": "Analyse ADN",
+      "objets": [
+        "console_adn",
+        "incubateur_labo"
+      ]
+    },
+    {
+      "id": "refuges",
+      "nom": "Refuges",
+      "x": 11800,
+      "y": 1400,
+      "w": 1200,
+      "h": 500,
+      "fonction": "Sommeil",
+      "objets": [
+        "hamac",
+        "coussins"
+      ]
+    },
+    {
+      "id": "phare",
+      "nom": "Phare & Observatoire",
+      "x": 13200,
+      "y": 200,
+      "w": 1700,
+      "h": 1700,
+      "fonction": "Découverte & vue",
+      "objets": [
+        "lunette_phare",
+        "asc_phare"
+      ]
+    },
+    {
+      "id": "mine",
+      "nom": "Mine Souterraine",
+      "x": 300,
+      "y": 2400,
+      "w": 4300,
+      "h": 600,
+      "fonction": "Cristaux & wagonnet",
+      "objets": [
+        "wagonnet",
+        "cristaux"
+      ]
+    },
+    {
+      "id": "grotte",
+      "nom": "Grotte à Champignons",
+      "x": 4600,
+      "y": 2400,
+      "w": 2600,
+      "h": 600,
+      "fonction": "Champignons lumineux",
+      "objets": [
+        "champignon_geant"
+      ]
+    },
+    {
+      "id": "ruines_machines",
+      "nom": "Ruines & Salle des Machines",
+      "x": 9800,
+      "y": 2400,
+      "w": 5000,
+      "h": 600,
+      "fonction": "Leviers & passages secrets",
+      "objets": [
+        "levier_ancien",
+        "engrenages"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "file": "monde_x0_y0.png",
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "489afc5a983de13827bfd3dbea7fbc05c9a2bc36f0ef8cf43168fa51b3e30dac",
+      "bytes": 2666846
+    },
+    {
+      "file": "monde_x1_y0.png",
+      "x": 1920,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "2e695be36456df9dce19517811d0f3ab7763830b11c6f5ebe3deadd8e6a6029a",
+      "bytes": 2647551
+    },
+    {
+      "file": "monde_x2_y0.png",
+      "x": 3840,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "7b9b9248d4af93648dda39e2b7ecaa90a97d637d206710278155a8c5de378f48",
+      "bytes": 1995845
+    },
+    {
+      "file": "monde_x3_y0.png",
+      "x": 5760,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9fc1384babf1a4965449b9a40ad09155818a8c77838d853bc3e5d9dd3feb0a27",
+      "bytes": 1936323
+    },
+    {
+      "file": "monde_x4_y0.png",
+      "x": 7680,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "aeb4aaa9551198980d47d9438a0e090bd936cc98d2a1e015e18c6f666f68ad82",
+      "bytes": 2264448
+    },
+    {
+      "file": "monde_x5_y0.png",
+      "x": 9600,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "734d94d8f3f1044b603c2a7d613970f98b84f8fa326012f656704eeff344f518",
+      "bytes": 2074979
+    },
+    {
+      "file": "monde_x6_y0.png",
+      "x": 11520,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "74e9f20d6f332d61f63936b6ba1be250e39c410f5f9519b5c8b5c06c02a25442",
+      "bytes": 2117957
+    },
+    {
+      "file": "monde_x7_y0.png",
+      "x": 13440,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "31ff065bc152baf22aba17f49ec413bfe5192c6ebbc7cfd971d79741631c1d4f",
+      "bytes": 2272241
+    },
+    {
+      "file": "monde_x0_y1.png",
+      "x": 0,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "6b58473210257df3cbac8baebc9428a0e3aff996a5e2724cc7d5fa40e908e5e6",
+      "bytes": 2667837
+    },
+    {
+      "file": "monde_x1_y1.png",
+      "x": 1920,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "8adf1c379f3083f1b24e649c491ef264db8afbb8b3c767fe750afd9bbf62f428",
+      "bytes": 2680578
+    },
+    {
+      "file": "monde_x2_y1.png",
+      "x": 3840,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "11c5d3c774492d9aa29328732db4d9563b54a5f8c156e09cc7ccf95f5a6db219",
+      "bytes": 2633041
+    },
+    {
+      "file": "monde_x3_y1.png",
+      "x": 5760,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d2cb6646cfbcd92100aadc17c35753477eaaa5ae21e2ffce01462cbd7fd1a0a0",
+      "bytes": 2606071
+    },
+    {
+      "file": "monde_x4_y1.png",
+      "x": 7680,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c5375fc881ede686ba0ea9a698dcb64476c5a9b4d0929e870a30fad3f5bd99ad",
+      "bytes": 2843068
+    },
+    {
+      "file": "monde_x5_y1.png",
+      "x": 9600,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3089d55b7de786d768e861cf564841d215fdc3978c45adf4752bbda189e36931",
+      "bytes": 2959782
+    },
+    {
+      "file": "monde_x6_y1.png",
+      "x": 11520,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ff95c4f1ae07cf3acef0e520d0eb36005e501e1bbe47c5a9618775fd7a956f8c",
+      "bytes": 2656911
+    },
+    {
+      "file": "monde_x7_y1.png",
+      "x": 13440,
+      "y": 1080,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "41a854b94b3c393ca5acdd36abdc42a72089fc50e0f7a05ae48ae0f99b8f464a",
+      "bytes": 2623912
+    },
+    {
+      "file": "monde_x0_y2.png",
+      "x": 0,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d170ceff8ff14a364f5b5ce78d45bf0b839a38c3d13c363a13f54e3c326790b6",
+      "bytes": 2472446
+    },
+    {
+      "file": "monde_x1_y2.png",
+      "x": 1920,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "8072e302aadc6c28de4c554b9f5389a35fbac1f579294a8b0b17b463c97ced50",
+      "bytes": 2265754
+    },
+    {
+      "file": "monde_x2_y2.png",
+      "x": 3840,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9bb1be0e1d3361221d0f1551507462b32f922d528de974c51d0112ab8ee1d899",
+      "bytes": 2454532
+    },
+    {
+      "file": "monde_x3_y2.png",
+      "x": 5760,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c44c2dbcb0f7c06315e1d6c8efb1b94bcd4d690fee86d930a1c05ba01fc0e9ab",
+      "bytes": 2566165
+    },
+    {
+      "file": "monde_x4_y2.png",
+      "x": 7680,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ce84782cc3fb6c371ff0274921f60c9d34f0aec3bf17fab5da030ae22f7cc2e1",
+      "bytes": 2577573
+    },
+    {
+      "file": "monde_x5_y2.png",
+      "x": 9600,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "65a6032a26824f0eafe22e9a9b56c0a5e0119e12d63d3f5220b6e2e26eb94bce",
+      "bytes": 2834187
+    },
+    {
+      "file": "monde_x6_y2.png",
+      "x": 11520,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "48a23e769aff9c0674467a2baa98166bf0057f699c6a0c51e67697e6f4ba8e15",
+      "bytes": 2416293
+    },
+    {
+      "file": "monde_x7_y2.png",
+      "x": 13440,
+      "y": 2160,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9398e14dab1a2f686efde6bd6dd51a7fa3ead5c8a825f822fb4049233a16af14",
+      "bytes": 2284635
+    }
+  ],
+  "qa": {
+    "png_count": 24,
+    "opaque_rgb_count": 24,
+    "seams_measured": [
+      {
+        "axis": "x",
+        "boundary": 1920,
+        "row": 0,
+        "mean_abs_rgb_delta": 1.98
+      },
+      {
+        "axis": "x",
+        "boundary": 3840,
+        "row": 0,
+        "mean_abs_rgb_delta": 1.172
+      },
+      {
+        "axis": "x",
+        "boundary": 5760,
+        "row": 0,
+        "mean_abs_rgb_delta": 0.662
+      },
+      {
+        "axis": "x",
+        "boundary": 7680,
+        "row": 0,
+        "mean_abs_rgb_delta": 0.348
+      },
+      {
+        "axis": "x",
+        "boundary": 9600,
+        "row": 0,
+        "mean_abs_rgb_delta": 1.981
+      },
+      {
+        "axis": "x",
+        "boundary": 11520,
+        "row": 0,
+        "mean_abs_rgb_delta": 0.951
+      },
+      {
+        "axis": "x",
+        "boundary": 13440,
+        "row": 0,
+        "mean_abs_rgb_delta": 1.105
+      },
+      {
+        "axis": "x",
+        "boundary": 1920,
+        "row": 1,
+        "mean_abs_rgb_delta": 2.077
+      },
+      {
+        "axis": "x",
+        "boundary": 3840,
+        "row": 1,
+        "mean_abs_rgb_delta": 2.129
+      },
+      {
+        "axis": "x",
+        "boundary": 5760,
+        "row": 1,
+        "mean_abs_rgb_delta": 2.377
+      },
+      {
+        "axis": "x",
+        "boundary": 7680,
+        "row": 1,
+        "mean_abs_rgb_delta": 0.703
+      },
+      {
+        "axis": "x",
+        "boundary": 9600,
+        "row": 1,
+        "mean_abs_rgb_delta": 7.113
+      },
+      {
+        "axis": "x",
+        "boundary": 11520,
+        "row": 1,
+        "mean_abs_rgb_delta": 2.728
+      },
+      {
+        "axis": "x",
+        "boundary": 13440,
+        "row": 1,
+        "mean_abs_rgb_delta": 1.669
+      },
+      {
+        "axis": "x",
+        "boundary": 1920,
+        "row": 2,
+        "mean_abs_rgb_delta": 1.149
+      },
+      {
+        "axis": "x",
+        "boundary": 3840,
+        "row": 2,
+        "mean_abs_rgb_delta": 1.545
+      },
+      {
+        "axis": "x",
+        "boundary": 5760,
+        "row": 2,
+        "mean_abs_rgb_delta": 2.885
+      },
+      {
+        "axis": "x",
+        "boundary": 7680,
+        "row": 2,
+        "mean_abs_rgb_delta": 0.384
+      },
+      {
+        "axis": "x",
+        "boundary": 9600,
+        "row": 2,
+        "mean_abs_rgb_delta": 9.634
+      },
+      {
+        "axis": "x",
+        "boundary": 11520,
+        "row": 2,
+        "mean_abs_rgb_delta": 2.374
+      },
+      {
+        "axis": "x",
+        "boundary": 13440,
+        "row": 2,
+        "mean_abs_rgb_delta": 0.785
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 0,
+        "mean_abs_rgb_delta": 1.948
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 1,
+        "mean_abs_rgb_delta": 2.428
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 2,
+        "mean_abs_rgb_delta": 1.209
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 3,
+        "mean_abs_rgb_delta": 1.241
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 4,
+        "mean_abs_rgb_delta": 4.063
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 5,
+        "mean_abs_rgb_delta": 4.074
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 6,
+        "mean_abs_rgb_delta": 2.938
+      },
+      {
+        "axis": "y",
+        "boundary": 1080,
+        "col": 7,
+        "mean_abs_rgb_delta": 1.465
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 0,
+        "mean_abs_rgb_delta": 1.927
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 1,
+        "mean_abs_rgb_delta": 1.603
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 2,
+        "mean_abs_rgb_delta": 1.459
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 3,
+        "mean_abs_rgb_delta": 1.907
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 4,
+        "mean_abs_rgb_delta": 3.398
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 5,
+        "mean_abs_rgb_delta": 2.087
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 6,
+        "mean_abs_rgb_delta": 1.746
+      },
+      {
+        "axis": "y",
+        "boundary": 2160,
+        "col": 7,
+        "mean_abs_rgb_delta": 1.978
+      }
+    ],
+    "visual_alignment": "Repères graphiques recalés par transformation monotone à partir de positions estimées sur les deux illustrations. Les coordonnées de collision sont exactes dans ce JSON; la conformité au pixel près de tous les éléments peints et du raccord artistique central reste non certifiée.",
+    "native_source_resolution": [
+      1930,
+      815
+    ],
+    "upscaled": true
+  }
+}

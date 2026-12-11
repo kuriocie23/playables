@@ -1,0 +1,205 @@
+{
+  "version": "0.3",
+  "origine": "planche peinte générée, recadrage alpha",
+  "note": "Hotspots proposés, à régler en jeu; taille en pixels CSS à zoom UI 1.",
+  "sprites": [
+    {
+      "id": "main_ouverte",
+      "fichier": "main_ouverte.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        19,
+        16,
+        237,
+        240
+      ],
+      "taille_affichage_px": 64,
+      "hotspot_px": [
+        110,
+        93
+      ],
+      "sha256": "08031c53f16c18b0d940afb59ac67b8a06d7accd02017e3fc467d6ce66e8b46f"
+    },
+    {
+      "id": "main_fermee",
+      "fichier": "main_fermee.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        26,
+        16,
+        229,
+        240
+      ],
+      "taille_affichage_px": 64,
+      "hotspot_px": [
+        104,
+        106
+      ],
+      "sha256": "fa2721dc4135005e1175bbbacd1ae9341f15240263142dae7efc62dcc0ac3171"
+    },
+    {
+      "id": "main_caresse",
+      "fichier": "main_caresse.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        16,
+        38,
+        240,
+        218
+      ],
+      "taille_affichage_px": 64,
+      "hotspot_px": [
+        40,
+        107
+      ],
+      "sha256": "61323aae3ce08f4fcbc55318edcb6064cdc7baf7f02e6341075b3c735ea7a09f"
+    },
+    {
+      "id": "icone_faim",
+      "fichier": "icone_faim.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        24,
+        16,
+        231,
+        240
+      ],
+      "taille_affichage_px": 40,
+      "hotspot_px": null,
+      "sha256": "29cdbe6f8b9565a05e69593de79bd156b35a15569d3178780378922323131ec2"
+    },
+    {
+      "id": "icone_soif",
+      "fichier": "icone_soif.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        48,
+        16,
+        208,
+        240
+      ],
+      "taille_affichage_px": 40,
+      "hotspot_px": null,
+      "sha256": "6c8875f0187bbcb0d2309568c9233b79d15ea5cf61baeb7dc2ccf7071c60e5c0"
+    },
+    {
+      "id": "icone_fatigue",
+      "fichier": "icone_fatigue.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        21,
+        16,
+        234,
+        240
+      ],
+      "taille_affichage_px": 40,
+      "hotspot_px": null,
+      "sha256": "6c81e69e77b0cd8ea73635eccc4d19fe30fe59e9d51a45470161d783de73b448"
+    },
+    {
+      "id": "icone_chaleur",
+      "fichier": "icone_chaleur.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        35,
+        16,
+        220,
+        240
+      ],
+      "taille_affichage_px": 40,
+      "hotspot_px": null,
+      "sha256": "1cb9a6201431316bd77c09b18f8bf27b44c893a28bfb447489f4a1cfdd77ab1e"
+    },
+    {
+      "id": "icone_joie",
+      "fichier": "icone_joie.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        16,
+        18,
+        240,
+        237
+      ],
+      "taille_affichage_px": 40,
+      "hotspot_px": null,
+      "sha256": "e8e3f45643d2c04d57330a8aabd01163fc9eaad1b039c2e47be2b94716ae7978"
+    },
+    {
+      "id": "icone_peur",
+      "fichier": "icone_peur.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "bbox": [
+        16,
+        22,
+        240,
+        233
+      ],
+      "taille_affichage_px": 40,
+      "hotspot_px": null,
+      "sha256": "f6a85500cda83dba9d125e79e3d76ae802eebb5caa7336b0f564111761b73ff1"
+    }
+  ]
+}

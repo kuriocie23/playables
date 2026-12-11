@@ -1,0 +1,29 @@
+{
+  "gromo": {
+    "pieces": 27,
+    "height": 135,
+    "rgba": true,
+    "montage_reproduced": true,
+    "pivots_in_bounds": true,
+    "files": 29,
+    "status": "candidate_extracted"
+  },
+  "mina": {
+    "pieces": 27,
+    "height": 135,
+    "rgba": true,
+    "montage_reproduced": true,
+    "pivots_in_bounds": true,
+    "files": 29,
+    "status": "candidate_extracted"
+  },
+  "lumi": {
+    "pieces": 27,
+    "height": 135,
+    "rgba": true,
+    "montage_reproduced": true,
+    "pivots_in_bounds": true,
+    "files": 29,
+    "status": "provisional_lumi"
+  }
+}

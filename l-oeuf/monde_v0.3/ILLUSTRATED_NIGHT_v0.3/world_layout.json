@@ -1,0 +1,1105 @@
+{
+  "version": "0.3",
+  "variant": "ILLUSTRATED_NIGHT",
+  "dimensions": {
+    "largeur": 15360,
+    "hauteur": 3240,
+    "tuile_l": 1920,
+    "tuile_h": 1080,
+    "cols": 8,
+    "rows": 3
+  },
+  "echelle_creature_px": 135,
+  "source_sha256": {
+    "sols.json": "80a9b312ab974361c0980f21263539d7f0e98a368caf9c8f31e7b7d31b5873df",
+    "zones.json": "feb53b45306580d6df6eee2a097a3d4dcb93674e045423a653bbb6f868e3d79f"
+  },
+  "sols": [
+    {
+      "id": "sol_yggdrasil_nid",
+      "x1": 400,
+      "y1": 780,
+      "x2": 2600,
+      "y2": 780,
+      "type": "cabane"
+    },
+    {
+      "id": "sol_telepherique_haut",
+      "x1": 2600,
+      "y1": 780,
+      "x2": 4200,
+      "y2": 780,
+      "type": "passerelle"
+    },
+    {
+      "id": "sol_phare_observatoire",
+      "x1": 13200,
+      "y1": 780,
+      "x2": 14900,
+      "y2": 780,
+      "type": "observatoire"
+    },
+    {
+      "id": "sol_surface_ouest",
+      "x1": 200,
+      "y1": 1860,
+      "x2": 7400,
+      "y2": 1860,
+      "type": "sol"
+    },
+    {
+      "id": "sol_aquarium_galerie",
+      "x1": 7400,
+      "y1": 1860,
+      "x2": 9600,
+      "y2": 1860,
+      "type": "galerie"
+    },
+    {
+      "id": "sol_surface_est",
+      "x1": 9600,
+      "y1": 1860,
+      "x2": 15100,
+      "y2": 1860,
+      "type": "sol"
+    },
+    {
+      "id": "sol_mine",
+      "x1": 300,
+      "y1": 2940,
+      "x2": 4600,
+      "y2": 2940,
+      "type": "rails"
+    },
+    {
+      "id": "sol_grotte_champignons",
+      "x1": 4600,
+      "y1": 2940,
+      "x2": 7200,
+      "y2": 2940,
+      "type": "sol"
+    },
+    {
+      "id": "sol_aquarium_fond",
+      "x1": 7200,
+      "y1": 2940,
+      "x2": 9800,
+      "y2": 2940,
+      "type": "fond_marin"
+    },
+    {
+      "id": "sol_ruines_machines",
+      "x1": 9800,
+      "y1": 2940,
+      "x2": 14800,
+      "y2": 2940,
+      "type": "sol"
+    }
+  ],
+  "ascenseurs": [
+    {
+      "id": "asc_yggdrasil",
+      "x": 1500,
+      "y_haut": 780,
+      "y_bas": 2940,
+      "arrets": [
+        780,
+        1860,
+        2940
+      ],
+      "largeur": 180
+    },
+    {
+      "id": "asc_labo_aquarium",
+      "x": 9600,
+      "y_haut": 1860,
+      "y_bas": 2940,
+      "arrets": [
+        1860,
+        2940
+      ],
+      "largeur": 180
+    },
+    {
+      "id": "asc_phare",
+      "x": 14000,
+      "y_haut": 780,
+      "y_bas": 2940,
+      "arrets": [
+        780,
+        1860,
+        2940
+      ],
+      "largeur": 180
+    }
+  ],
+  "transports": [
+    {
+      "id": "telepherique_1",
+      "type": "telepherique",
+      "x1": 3800,
+      "y1": 780,
+      "x2": 6200,
+      "y2": 1860
+    },
+    {
+      "id": "wagonnet_mine",
+      "type": "wagonnet",
+      "x1": 500,
+      "y1": 2940,
+      "x2": 4400,
+      "y2": 2940
+    }
+  ],
+  "portes": [
+    {
+      "id": "porte_labo_o",
+      "x": 10200,
+      "y": 1860,
+      "largeur": 140,
+      "hauteur": 270
+    },
+    {
+      "id": "porte_labo_e",
+      "x": 11600,
+      "y": 1860,
+      "largeur": 140,
+      "hauteur": 270
+    },
+    {
+      "id": "passage_secret_ruines",
+      "x": 11200,
+      "y": 2940,
+      "largeur": 150,
+      "hauteur": 270
+    }
+  ],
+  "zones": [
+    {
+      "id": "yggdrasil",
+      "nom": "Arbre Yggdrasil & Nid",
+      "x": 400,
+      "y": 200,
+      "w": 2200,
+      "h": 900,
+      "fonction": "Éclosion & repos",
+      "objets": [
+        "nid_oeuf",
+        "incubateur"
+      ]
+    },
+    {
+      "id": "telepherique",
+      "nom": "Téléphérique",
+      "x": 2600,
+      "y": 600,
+      "w": 3600,
+      "h": 1300,
+      "fonction": "Transport aérien",
+      "objets": [
+        "nacelle_telepherique"
+      ]
+    },
+    {
+      "id": "jardin",
+      "nom": "Jardin & Serre",
+      "x": 2000,
+      "y": 1300,
+      "w": 2400,
+      "h": 600,
+      "fonction": "Nourriture & repousse",
+      "objets": [
+        "pommier",
+        "carottes",
+        "serre_experimentale"
+      ]
+    },
+    {
+      "id": "ruches",
+      "nom": "Ruches",
+      "x": 4400,
+      "y": 1300,
+      "w": 1200,
+      "h": 600,
+      "fonction": "Production de miel",
+      "objets": [
+        "ruche_1",
+        "pot_miel"
+      ]
+    },
+    {
+      "id": "basket",
+      "nom": "Terrain de Basket",
+      "x": 5600,
+      "y": 1300,
+      "w": 1800,
+      "h": 600,
+      "fonction": "Jeu & exercice",
+      "objets": [
+        "panier_basket",
+        "ballon_basket"
+      ]
+    },
+    {
+      "id": "aquarium",
+      "nom": "Aquarium Géant",
+      "x": 7400,
+      "y": 1400,
+      "w": 2200,
+      "h": 1600,
+      "fonction": "Observation & curiosité",
+      "objets": [
+        "galerie_verre",
+        "poissons"
+      ]
+    },
+    {
+      "id": "rivage",
+      "nom": "Rivage & Marées",
+      "x": 9600,
+      "y": 1400,
+      "w": 1600,
+      "h": 550,
+      "fonction": "Ressources & coquillages",
+      "objets": [
+        "maree",
+        "coquillage"
+      ]
+    },
+    {
+      "id": "laboratoire",
+      "nom": "Laboratoire Génétique",
+      "x": 10200,
+      "y": 1300,
+      "w": 1500,
+      "h": 600,
+      "fonction": "Analyse ADN",
+      "objets": [
+        "console_adn",
+        "incubateur_labo"
+      ]
+    },
+    {
+      "id": "refuges",
+      "nom": "Refuges",
+      "x": 11800,
+      "y": 1400,
+      "w": 1200,
+      "h": 500,
+      "fonction": "Sommeil",
+      "objets": [
+        "hamac",
+        "coussins"
+      ]
+    },
+    {
+      "id": "phare",
+      "nom": "Phare & Observatoire",
+      "x": 13200,
+      "y": 200,
+      "w": 1700,
+      "h": 1700,
+      "fonction": "Découverte & vue",
+      "objets": [
+        "lunette_phare",
+        "asc_phare"
+      ]
+    },
+    {
+      "id": "mine",
+      "nom": "Mine Souterraine",
+      "x": 300,
+      "y": 2400,
+      "w": 4300,
+      "h": 600,
+      "fonction": "Cristaux & wagonnet",
+      "objets": [
+        "wagonnet",
+        "cristaux"
+      ]
+    },
+    {
+      "id": "grotte",
+      "nom": "Grotte à Champignons",
+      "x": 4600,
+      "y": 2400,
+      "w": 2600,
+      "h": 600,
+      "fonction": "Champignons lumineux",
+      "objets": [
+        "champignon_geant"
+      ]
+    },
+    {
+      "id": "ruines_machines",
+      "nom": "Ruines & Salle des Machines",
+      "x": 9800,
+      "y": 2400,
+      "w": 5000,
+      "h": 600,
+      "fonction": "Leviers & passages secrets",
+      "objets": [
+        "levier_ancien",
+        "engrenages"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "file": "monde_nuit_x0_y0.png",
+      "x": 0,
+      "y": 0,
+      "bounds": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "zones": [
+        {
+          "id": "yggdrasil",
+          "nom": "Arbre Yggdrasil & Nid",
+          "intersection": [
+            400,
+            200,
+            1920,
+            1080
+          ]
+        }
+      ],
+      "sols": [
+        "sol_yggdrasil_nid"
+      ],
+      "sha256": "1ee70e723e0ff71db884941546e5ffc131a32520d2fd1593232aa0a7b1667b77"
+    },
+    {
+      "file": "monde_nuit_x1_y0.png",
+      "x": 1,
+      "y": 0,
+      "bounds": [
+        1920,
+        0,
+        3840,
+        1080
+      ],
+      "zones": [
+        {
+          "id": "yggdrasil",
+          "nom": "Arbre Yggdrasil & Nid",
+          "intersection": [
+            1920,
+            200,
+            2600,
+            1080
+          ]
+        },
+        {
+          "id": "telepherique",
+          "nom": "Téléphérique",
+          "intersection": [
+            2600,
+            600,
+            3840,
+            1080
+          ]
+        }
+      ],
+      "sols": [
+        "sol_yggdrasil_nid",
+        "sol_telepherique_haut"
+      ],
+      "sha256": "20432a047501f9b70e9ed827d49159a761a2a6f60881566a6e471afe03d1c56f"
+    },
+    {
+      "file": "monde_nuit_x2_y0.png",
+      "x": 2,
+      "y": 0,
+      "bounds": [
+        3840,
+        0,
+        5760,
+        1080
+      ],
+      "zones": [
+        {
+          "id": "telepherique",
+          "nom": "Téléphérique",
+          "intersection": [
+            3840,
+            600,
+            5760,
+            1080
+          ]
+        }
+      ],
+      "sols": [
+        "sol_telepherique_haut"
+      ],
+      "sha256": "dd2d34be306deeb95d8bd988a06ca5c4b176a7f5fc685fd1e524cbf34d5eb978"
+    },
+    {
+      "file": "monde_nuit_x3_y0.png",
+      "x": 3,
+      "y": 0,
+      "bounds": [
+        5760,
+        0,
+        7680,
+        1080
+      ],
+      "zones": [
+        {
+          "id": "telepherique",
+          "nom": "Téléphérique",
+          "intersection": [
+            5760,
+            600,
+            6200,
+            1080
+          ]
+        }
+      ],
+      "sols": [],
+      "sha256": "6124ae85f50729c0ba6376507f75004d0a9fc772d77991d2125ed89609a568cf"
+    },
+    {
+      "file": "monde_nuit_x4_y0.png",
+      "x": 4,
+      "y": 0,
+      "bounds": [
+        7680,
+        0,
+        9600,
+        1080
+      ],
+      "zones": [],
+      "sols": [],
+      "sha256": "8a03217037900f55a6051deabfdd76f8b9e0221ece0c9659f345bd369829489c"
+    },
+    {
+      "file": "monde_nuit_x5_y0.png",
+      "x": 5,
+      "y": 0,
+      "bounds": [
+        9600,
+        0,
+        11520,
+        1080
+      ],
+      "zones": [],
+      "sols": [],
+      "sha256": "9bb23666ffed5aa3189ab111ec42df180875d5482e6ad6413a114ff89f833439"
+    },
+    {
+      "file": "monde_nuit_x6_y0.png",
+      "x": 6,
+      "y": 0,
+      "bounds": [
+        11520,
+        0,
+        13440,
+        1080
+      ],
+      "zones": [
+        {
+          "id": "phare",
+          "nom": "Phare & Observatoire",
+          "intersection": [
+            13200,
+            200,
+            13440,
+            1080
+          ]
+        }
+      ],
+      "sols": [
+        "sol_phare_observatoire"
+      ],
+      "sha256": "8caf475c9ba6dec58b3808a68f67efb0bf1231abf14b52bf54c902b6025e4f81"
+    },
+    {
+      "file": "monde_nuit_x7_y0.png",
+      "x": 7,
+      "y": 0,
+      "bounds": [
+        13440,
+        0,
+        15360,
+        1080
+      ],
+      "zones": [
+        {
+          "id": "phare",
+          "nom": "Phare & Observatoire",
+          "intersection": [
+            13440,
+            200,
+            14900,
+            1080
+          ]
+        }
+      ],
+      "sols": [
+        "sol_phare_observatoire"
+      ],
+      "sha256": "43ba50c973109b22a557af3d4caa6633ffc1446a82267c348b42205eb7832fb5"
+    },
+    {
+      "file": "monde_nuit_x0_y1.png",
+      "x": 0,
+      "y": 1,
+      "bounds": [
+        0,
+        1080,
+        1920,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "yggdrasil",
+          "nom": "Arbre Yggdrasil & Nid",
+          "intersection": [
+            400,
+            1080,
+            1920,
+            1100
+          ]
+        }
+      ],
+      "sols": [
+        "sol_surface_ouest"
+      ],
+      "sha256": "c3a6519fc2cb2e465dbda0372f319f64c24e95bdc41e3b499b22b0c354975617"
+    },
+    {
+      "file": "monde_nuit_x1_y1.png",
+      "x": 1,
+      "y": 1,
+      "bounds": [
+        1920,
+        1080,
+        3840,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "yggdrasil",
+          "nom": "Arbre Yggdrasil & Nid",
+          "intersection": [
+            1920,
+            1080,
+            2600,
+            1100
+          ]
+        },
+        {
+          "id": "telepherique",
+          "nom": "Téléphérique",
+          "intersection": [
+            2600,
+            1080,
+            3840,
+            1900
+          ]
+        },
+        {
+          "id": "jardin",
+          "nom": "Jardin & Serre",
+          "intersection": [
+            2000,
+            1300,
+            3840,
+            1900
+          ]
+        }
+      ],
+      "sols": [
+        "sol_surface_ouest"
+      ],
+      "sha256": "905795e498c48beee13f0a5e38bdf3c41bedbf4697733f407780fa153110cad8"
+    },
+    {
+      "file": "monde_nuit_x2_y1.png",
+      "x": 2,
+      "y": 1,
+      "bounds": [
+        3840,
+        1080,
+        5760,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "telepherique",
+          "nom": "Téléphérique",
+          "intersection": [
+            3840,
+            1080,
+            5760,
+            1900
+          ]
+        },
+        {
+          "id": "jardin",
+          "nom": "Jardin & Serre",
+          "intersection": [
+            3840,
+            1300,
+            4400,
+            1900
+          ]
+        },
+        {
+          "id": "ruches",
+          "nom": "Ruches",
+          "intersection": [
+            4400,
+            1300,
+            5600,
+            1900
+          ]
+        },
+        {
+          "id": "basket",
+          "nom": "Terrain de Basket",
+          "intersection": [
+            5600,
+            1300,
+            5760,
+            1900
+          ]
+        }
+      ],
+      "sols": [
+        "sol_surface_ouest"
+      ],
+      "sha256": "2abcce432111683dbe0c2998dddb1c97d0b814ef206b9e8b583ff467a277df05"
+    },
+    {
+      "file": "monde_nuit_x3_y1.png",
+      "x": 3,
+      "y": 1,
+      "bounds": [
+        5760,
+        1080,
+        7680,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "telepherique",
+          "nom": "Téléphérique",
+          "intersection": [
+            5760,
+            1080,
+            6200,
+            1900
+          ]
+        },
+        {
+          "id": "basket",
+          "nom": "Terrain de Basket",
+          "intersection": [
+            5760,
+            1300,
+            7400,
+            1900
+          ]
+        },
+        {
+          "id": "aquarium",
+          "nom": "Aquarium Géant",
+          "intersection": [
+            7400,
+            1400,
+            7680,
+            2160
+          ]
+        }
+      ],
+      "sols": [
+        "sol_surface_ouest",
+        "sol_aquarium_galerie"
+      ],
+      "sha256": "5ff32c328f716f394e5a6bf8a061fef053226f5ba3958d2210e7c551989b7822"
+    },
+    {
+      "file": "monde_nuit_x4_y1.png",
+      "x": 4,
+      "y": 1,
+      "bounds": [
+        7680,
+        1080,
+        9600,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "aquarium",
+          "nom": "Aquarium Géant",
+          "intersection": [
+            7680,
+            1400,
+            9600,
+            2160
+          ]
+        }
+      ],
+      "sols": [
+        "sol_aquarium_galerie"
+      ],
+      "sha256": "4f5e7a2fe5ab09b998aa72cac5ca22899ad423d5e35c4ad25a428f105775e0ea"
+    },
+    {
+      "file": "monde_nuit_x5_y1.png",
+      "x": 5,
+      "y": 1,
+      "bounds": [
+        9600,
+        1080,
+        11520,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "rivage",
+          "nom": "Rivage & Marées",
+          "intersection": [
+            9600,
+            1400,
+            11200,
+            1950
+          ]
+        },
+        {
+          "id": "laboratoire",
+          "nom": "Laboratoire Génétique",
+          "intersection": [
+            10200,
+            1300,
+            11520,
+            1900
+          ]
+        }
+      ],
+      "sols": [
+        "sol_surface_est"
+      ],
+      "sha256": "3889ddf752a71ddc27aac79207b2c45c041f07fc2a67ae4b08a20745ce2c1a38"
+    },
+    {
+      "file": "monde_nuit_x6_y1.png",
+      "x": 6,
+      "y": 1,
+      "bounds": [
+        11520,
+        1080,
+        13440,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "laboratoire",
+          "nom": "Laboratoire Génétique",
+          "intersection": [
+            11520,
+            1300,
+            11700,
+            1900
+          ]
+        },
+        {
+          "id": "refuges",
+          "nom": "Refuges",
+          "intersection": [
+            11800,
+            1400,
+            13000,
+            1900
+          ]
+        },
+        {
+          "id": "phare",
+          "nom": "Phare & Observatoire",
+          "intersection": [
+            13200,
+            1080,
+            13440,
+            1900
+          ]
+        }
+      ],
+      "sols": [
+        "sol_surface_est"
+      ],
+      "sha256": "f477b04d39eccdf31aa40600f455ca69873f61e76c5365dde0b0d284e6736102"
+    },
+    {
+      "file": "monde_nuit_x7_y1.png",
+      "x": 7,
+      "y": 1,
+      "bounds": [
+        13440,
+        1080,
+        15360,
+        2160
+      ],
+      "zones": [
+        {
+          "id": "phare",
+          "nom": "Phare & Observatoire",
+          "intersection": [
+            13440,
+            1080,
+            14900,
+            1900
+          ]
+        }
+      ],
+      "sols": [
+        "sol_surface_est"
+      ],
+      "sha256": "592c83959b2ad6fb08fa5e0d5cd0f6354792c11f5d81f823ad9265bad97ae8a1"
+    },
+    {
+      "file": "monde_nuit_x0_y2.png",
+      "x": 0,
+      "y": 2,
+      "bounds": [
+        0,
+        2160,
+        1920,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "mine",
+          "nom": "Mine Souterraine",
+          "intersection": [
+            300,
+            2400,
+            1920,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_mine"
+      ],
+      "sha256": "5df65b76bf4756d3d1ad983168eb87bf630c5070b9b3a9dc3b1eabe7039268b4"
+    },
+    {
+      "file": "monde_nuit_x1_y2.png",
+      "x": 1,
+      "y": 2,
+      "bounds": [
+        1920,
+        2160,
+        3840,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "mine",
+          "nom": "Mine Souterraine",
+          "intersection": [
+            1920,
+            2400,
+            3840,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_mine"
+      ],
+      "sha256": "ad03f226003317e7037cec8a58878be862c430eaf037204c8e8d5840fc1c0cf4"
+    },
+    {
+      "file": "monde_nuit_x2_y2.png",
+      "x": 2,
+      "y": 2,
+      "bounds": [
+        3840,
+        2160,
+        5760,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "mine",
+          "nom": "Mine Souterraine",
+          "intersection": [
+            3840,
+            2400,
+            4600,
+            3000
+          ]
+        },
+        {
+          "id": "grotte",
+          "nom": "Grotte à Champignons",
+          "intersection": [
+            4600,
+            2400,
+            5760,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_mine",
+        "sol_grotte_champignons"
+      ],
+      "sha256": "a94756d16c602fb50c397e5fea02e6060ebac24351407abd5bb31e14de194770"
+    },
+    {
+      "file": "monde_nuit_x3_y2.png",
+      "x": 3,
+      "y": 2,
+      "bounds": [
+        5760,
+        2160,
+        7680,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "aquarium",
+          "nom": "Aquarium Géant",
+          "intersection": [
+            7400,
+            2160,
+            7680,
+            3000
+          ]
+        },
+        {
+          "id": "grotte",
+          "nom": "Grotte à Champignons",
+          "intersection": [
+            5760,
+            2400,
+            7200,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_grotte_champignons",
+        "sol_aquarium_fond"
+      ],
+      "sha256": "a3cf9127f79ba6eebf5f6a71dc543537bd0ece95d9ae74eaad9719d610163eb3"
+    },
+    {
+      "file": "monde_nuit_x4_y2.png",
+      "x": 4,
+      "y": 2,
+      "bounds": [
+        7680,
+        2160,
+        9600,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "aquarium",
+          "nom": "Aquarium Géant",
+          "intersection": [
+            7680,
+            2160,
+            9600,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_aquarium_fond"
+      ],
+      "sha256": "b6b3189ea7f13ddb73896a17a6d1109cf96c2d01972c73df763da01e18fd7a55"
+    },
+    {
+      "file": "monde_nuit_x5_y2.png",
+      "x": 5,
+      "y": 2,
+      "bounds": [
+        9600,
+        2160,
+        11520,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "ruines_machines",
+          "nom": "Ruines & Salle des Machines",
+          "intersection": [
+            9800,
+            2400,
+            11520,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_aquarium_fond",
+        "sol_ruines_machines"
+      ],
+      "sha256": "d548f23cca52e9e92cc8dbec52e82fc6dee28937e8bc53d785a5ca2cf3595473"
+    },
+    {
+      "file": "monde_nuit_x6_y2.png",
+      "x": 6,
+      "y": 2,
+      "bounds": [
+        11520,
+        2160,
+        13440,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "ruines_machines",
+          "nom": "Ruines & Salle des Machines",
+          "intersection": [
+            11520,
+            2400,
+            13440,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_ruines_machines"
+      ],
+      "sha256": "6f04fb6d50084e7e8161d3d3d406f655f1f2d858ad62b077d0c8a5b92b7cfccb"
+    },
+    {
+      "file": "monde_nuit_x7_y2.png",
+      "x": 7,
+      "y": 2,
+      "bounds": [
+        13440,
+        2160,
+        15360,
+        3240
+      ],
+      "zones": [
+        {
+          "id": "ruines_machines",
+          "nom": "Ruines & Salle des Machines",
+          "intersection": [
+            13440,
+            2400,
+            14800,
+            3000
+          ]
+        }
+      ],
+      "sols": [
+        "sol_ruines_machines"
+      ],
+      "sha256": "389190d06c467d069557aebd4a5c524be2d0fcdfd99fa2b9afa882c7fba80652"
+    }
+  ],
+  "note": "Composition peinte générée puis repositionnée et assemblée sur une carte unique. Les zones et coordonnées de collision sont celles des JSON initiaux; correspondance pixel à pixel du jour illustré non vérifiée. Les tableaux artistiques source sont de résolution inférieure, rééchantillonnés. Les éléments mobiles doivent rester des sprites séparés."
+}
