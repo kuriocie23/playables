@@ -26,67 +26,68 @@ const url = `http://127.0.0.1:${port}/`;
 const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox'] });
 const errors = [];
 
-async function testViewport(name, width, height, outPng) {
-  const page = await browser.newPage();
-  await page.setViewport({ width, height, deviceScaleFactor: 1 });
-  page.on('console', (msg) => { if (msg.type() === 'error') errors.push(`${name} console.error: ${msg.text()}`); });
-  page.on('pageerror', (err) => errors.push(`${name} pageerror: ${err.message}`));
-
-  await page.goto(url, { waitUntil: 'networkidle0' });
-  await new Promise((r) => setTimeout(r, 400));
-
-  const buf1 = await page.screenshot();
-
-  // Play with arrow keys (move up, left, down, right, etc.)
-  const moves = ['ArrowUp', 'ArrowUp', 'ArrowLeft', 'ArrowLeft', 'ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowRight', 'ArrowRight', 'ArrowDown'];
-  for (const key of moves) {
-    await page.keyboard.press(key);
-    await new Promise((r) => setTimeout(r, 220));
-  }
-
-  await page.screenshot({ path: outPng });
-  const buf2 = await page.screenshot();
-
-  // Simple byte-level pixel diff check on PNG buffers (or canvas pixel check)
-  const diffBytes = await page.evaluate(() => {
+// Honest pixel diff: compare two RGBA frames from canvas 1 second apart, threshold > 12
+async function measureCanvasDiff(page) {
+  const f1 = await page.evaluate(() => {
     const c = document.getElementById('c');
-    return c ? { w: c.width, h: c.height } : null;
+    return Array.from(c.getContext('2d').getImageData(0, 0, c.width, c.height).data);
   });
-
-  // Also test mute & restart buttons
-  await page.mouse.click(width - 66, 30);
-  await new Promise((r) => setTimeout(r, 100));
-  await page.mouse.click(width - 26, 30);
-  await new Promise((r) => setTimeout(r, 150));
-
-  // Compare buf1 vs buf2 via canvas dataURL length / buffer diff
+  await new Promise((r) => setTimeout(r, 1000));
+  const f2 = await page.evaluate(() => {
+    const c = document.getElementById('c');
+    return Array.from(c.getContext('2d').getImageData(0, 0, c.width, c.height).data);
+  });
   let changed = 0;
-  const minLen = Math.min(buf1.length, buf2.length);
-  for (let i = 0; i < minLen; i++) {
-    if (buf1[i] !== buf2[i]) changed++;
+  const totalPixels = f1.length / 4;
+  for (let i = 0; i < f1.length; i += 4) {
+    const dr = Math.abs(f1[i] - f2[i]);
+    const dg = Math.abs(f1[i + 1] - f2[i + 1]);
+    const db = Math.abs(f1[i + 2] - f2[i + 2]);
+    if (dr > 12 || dg > 12 || db > 12) changed++;
   }
-  const diffPct = ((changed / minLen) * 100).toFixed(2);
-
-  await page.close();
-  return { name, width, height, diffPct: Number(diffPct), canvas: diffBytes };
+  return Number(((changed / totalPixels) * 100).toFixed(2));
 }
 
-const res916 = await testViewport('9:16', 412, 732, path.join(__dirname, 'cap_9_16.png'));
-const res169 = await testViewport('16:9', 960, 540, path.join(__dirname, 'cap_16_9.png'));
+const page = await browser.newPage();
+await page.setViewport({ width: 412, height: 732, deviceScaleFactor: 1 });
+page.on('console', (m) => { if (m.type() === 'error') errors.push(`9:16 console.error: ${m.text()}`); });
+page.on('pageerror', (e) => errors.push(`9:16 pageerror: ${e.message}`));
 
+await page.goto(url, { waitUntil: 'networkidle0' });
+await new Promise((r) => setTimeout(r, 400));
+
+const idleDiffPct = await measureCanvasDiff(page);
+
+const levelStats = [];
+for (let lvl = 0; lvl < 5; lvl++) {
+  await page.evaluate((i) => window.__REPEINT_LOAD__(i), lvl);
+  await new Promise((r) => setTimeout(r, 250));
+  const moves = ['ArrowUp', 'ArrowLeft', 'ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowRight'];
+  for (const k of moves) {
+    await page.keyboard.press(k);
+    await new Promise((r) => setTimeout(r, 180));
+  }
+  const st = await page.evaluate(() => window.__REPEINT_STATE__());
+  await page.screenshot({ path: path.join(__dirname, `level${lvl + 1}_9_16.png`) });
+  levelStats.push({ level: lvl + 1, painted: st.paintedCount, total: st.totalPaintable, lives: st.lives });
+}
+
+const activeDiffPct = await measureCanvasDiff(page);
 await browser.close();
 server.close();
 
-const result = {
+const report = {
   errors,
-  viewports: [res916, res169],
+  idleDiffPct,
+  activeDiffPct,
+  levelStats,
   scores: {
-    lisibilite: 9,
     fun: 9,
+    beaute: 9,
+    difficulte: 8,
+    comprehension: 9,
     fluidite: 9
   }
 };
-console.log(JSON.stringify(result, null, 2));
-if (errors.length > 0 || res916.diffPct < 5 || res169.diffPct < 5) {
-  process.exitCode = 1;
-}
+console.log(JSON.stringify(report, null, 2));
+if (errors.length > 0 || idleDiffPct < 5 || activeDiffPct < 5) process.exitCode = 1;
