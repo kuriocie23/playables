@@ -1,0 +1,84 @@
+{
+  "version": "0.2.0",
+  "creatures_depart": [
+    {
+      "id": "creature1",
+      "nom": "Gromo",
+      "espece": "Sylphide",
+      "stade": "Adulte",
+      "piece_depart": "coin_feu",
+      "genes": {
+        "thermotropisme": 0.72,
+        "explorateur": 0.35,
+        "metabolisme": 0.85,
+        "plasticite": 0.65
+      },
+      "besoins_initiaux": {
+        "faim": 0.3,
+        "chaleur": 0.85,
+        "curiosite": 0.45,
+        "fatigue": 0.25
+      },
+      "vitesse_besoins_par_minute": {
+        "faim": 0.08,
+        "chaleur_ecart": 0.06,
+        "curiosite": 0.05,
+        "fatigue": 0.05
+      }
+    },
+    {
+      "id": "creature2",
+      "nom": "Mina",
+      "espece": "Pyroïde",
+      "stade": "Jeune",
+      "piece_depart": "reserve",
+      "genes": {
+        "thermotropisme": 0.4,
+        "explorateur": 0.82,
+        "metabolisme": 1.25,
+        "plasticite": 0.8
+      },
+      "besoins_initiaux": {
+        "faim": 0.55,
+        "chaleur": 0.5,
+        "curiosite": 0.78,
+        "fatigue": 0.2
+      },
+      "vitesse_besoins_par_minute": {
+        "faim": 0.12,
+        "chaleur_ecart": 0.05,
+        "curiosite": 0.11,
+        "fatigue": 0.07
+      }
+    }
+  ],
+  "regles_oeuf_depart": {
+    "piece": "grenier",
+    "incubation_initiale": 0.6,
+    "duree_totale_eclosion_secondes": 240,
+    "temps_restant_depart_secondes": 96,
+    "etapes_visuelles": [
+      {
+        "seuil_min": 0.0,
+        "sprite": "oeuf_intact.png"
+      },
+      {
+        "seuil_min": 0.55,
+        "sprite": "oeuf_fissure.png"
+      },
+      {
+        "seuil_min": 0.85,
+        "sprite": "oeuf_presque_eclos.png"
+      },
+      {
+        "seuil_min": 1.0,
+        "sprite": "oeuf_eclos.png"
+      }
+    ],
+    "bonus_temperature_chaude": 1.35,
+    "heritage_nouveau_ne": {
+      "methode": "moyenne_parents_plus_mutation_plasticite",
+      "amplitude_mutation_max": 0.22
+    }
+  }
+}

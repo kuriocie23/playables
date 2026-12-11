@@ -1,0 +1,288 @@
+{
+  "version": "0.2.0",
+  "frequence_hz": 10,
+  "architecture": {
+    "entrees": [
+      "besoin_faim",
+      "besoin_inconfort_thermique",
+      "besoin_fatigue",
+      "besoin_curiosite",
+      "piece_nourriture",
+      "piece_chaleur",
+      "piece_objet_interactif",
+      "piece_autre_creature",
+      "joueur_presence_recente",
+      "memoire_piece_actuelle",
+      "memoire_objet_actuel",
+      "biais"
+    ],
+    "neurones_caches": 8,
+    "activation_cachee": "tanh",
+    "sorties_actions": [
+      "manger",
+      "dormir",
+      "explorer_piece_voisine",
+      "jouer_avec_objet",
+      "socialiser",
+      "fuir_abriter"
+    ],
+    "sorties_emotions": [
+      "joie",
+      "faim",
+      "peur",
+      "curiosite",
+      "fatigue"
+    ]
+  },
+  "hyperparametres": {
+    "taux_apprentissage_base": 0.08,
+    "facteur_oubli_par_minute": 0.005,
+    "poids_min": -1.5,
+    "poids_max": 1.5
+  },
+  "poids_initiaux": {
+    "W_entree_cachee_12x8": [
+      [
+        0.85,
+        -0.2,
+        0.1,
+        -0.3,
+        0.0,
+        0.15,
+        0.05,
+        -0.1
+      ],
+      [
+        -0.1,
+        0.8,
+        0.15,
+        -0.25,
+        -0.1,
+        0.45,
+        0.0,
+        0.1
+      ],
+      [
+        -0.25,
+        0.75,
+        -0.4,
+        -0.35,
+        -0.15,
+        0.3,
+        0.05,
+        -0.2
+      ],
+      [
+        0.05,
+        -0.2,
+        0.85,
+        0.65,
+        0.2,
+        -0.1,
+        0.15,
+        0.05
+      ],
+      [
+        0.9,
+        0.0,
+        0.1,
+        0.15,
+        0.1,
+        -0.3,
+        0.2,
+        0.0
+      ],
+      [
+        0.0,
+        0.7,
+        0.05,
+        0.1,
+        0.05,
+        -0.25,
+        0.15,
+        0.05
+      ],
+      [
+        0.05,
+        0.0,
+        0.4,
+        0.9,
+        0.25,
+        -0.1,
+        0.1,
+        0.05
+      ],
+      [
+        0.0,
+        0.1,
+        0.25,
+        0.2,
+        0.85,
+        -0.15,
+        0.1,
+        0.0
+      ],
+      [
+        0.25,
+        0.15,
+        0.2,
+        0.3,
+        0.6,
+        -0.35,
+        0.4,
+        0.1
+      ],
+      [
+        0.45,
+        0.45,
+        0.3,
+        0.35,
+        0.3,
+        -0.65,
+        0.5,
+        0.2
+      ],
+      [
+        0.2,
+        0.1,
+        0.35,
+        0.75,
+        0.25,
+        -0.45,
+        0.35,
+        0.15
+      ],
+      [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        -0.1,
+        0.1,
+        0.05
+      ]
+    ],
+    "W_cachee_sortie_8x6": [
+      [
+        0.95,
+        -0.2,
+        0.1,
+        0.05,
+        0.0,
+        -0.3
+      ],
+      [
+        -0.15,
+        0.95,
+        -0.2,
+        -0.1,
+        0.05,
+        0.15
+      ],
+      [
+        0.1,
+        -0.3,
+        0.95,
+        0.35,
+        0.2,
+        -0.1
+      ],
+      [
+        0.1,
+        -0.2,
+        0.3,
+        0.95,
+        0.15,
+        -0.1
+      ],
+      [
+        0.05,
+        0.05,
+        0.15,
+        0.2,
+        0.95,
+        -0.25
+      ],
+      [
+        -0.2,
+        0.25,
+        -0.15,
+        -0.25,
+        -0.4,
+        0.95
+      ],
+      [
+        0.3,
+        0.25,
+        0.2,
+        0.25,
+        0.3,
+        -0.4
+      ],
+      [
+        0.1,
+        0.1,
+        0.05,
+        0.1,
+        0.05,
+        0.1
+      ]
+    ]
+  },
+  "renforcement_joueur_et_besoins": {
+    "besoin_diminue_auto": {
+      "recompense": 0.45,
+      "icone": "icone_plus.png"
+    },
+    "besoin_critique_augmente": {
+      "punition": -0.4,
+      "icone": "icone_moins.png"
+    },
+    "caresser": {
+      "recompense": 0.6,
+      "memoire_joueur": 0.15,
+      "memoire_piece": 0.1,
+      "icone": "icone_plus.png"
+    },
+    "nourrir": {
+      "recompense": 0.75,
+      "memoire_joueur": 0.2,
+      "memoire_piece": 0.25,
+      "icone": "icone_plus.png"
+    },
+    "gronder": {
+      "punition": -0.8,
+      "memoire_joueur": -0.1,
+      "memoire_piece": -0.2,
+      "icone": "icone_moins.png"
+    },
+    "jouer_objet": {
+      "recompense": 0.5,
+      "memoire_objet": 0.3,
+      "icone": "icone_plus.png"
+    }
+  },
+  "seuils_emotions": {
+    "peur": {
+      "priorite": 1,
+      "condition": "stress_ou_gronderie >= 0.65"
+    },
+    "faim": {
+      "priorite": 2,
+      "condition": "besoin_faim >= 0.65"
+    },
+    "fatigue": {
+      "priorite": 3,
+      "condition": "besoin_fatigue >= 0.70"
+    },
+    "curiosite": {
+      "priorite": 4,
+      "condition": "besoin_curiosite >= 0.60"
+    },
+    "joie": {
+      "priorite": 5,
+      "condition": "defaut_si_besoins_calmes_et_recompense_recente"
+    }
+  }
+}

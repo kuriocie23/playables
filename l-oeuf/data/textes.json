@@ -1,0 +1,90 @@
+{
+  "fr": {
+    "titre_jeu": "L'Œuf",
+    "salles": {
+      "coin_feu": "Coin Feu",
+      "reserve": "Réserve",
+      "grenier": "Grenier",
+      "escalier": "Escalier"
+    },
+    "emotions": {
+      "joie": "Joie",
+      "faim": "Faim",
+      "peur": "Peur",
+      "curiosite": "Curiosité",
+      "fatigue": "Fatigue"
+    },
+    "besoins": {
+      "faim": "Faim",
+      "chaleur": "Chaleur",
+      "curiosite": "Curiosité",
+      "fatigue": "Fatigue"
+    },
+    "genes": {
+      "thermotropisme": "Thermotropisme",
+      "explorateur": "Explorateur",
+      "metabolisme": "Métabolisme",
+      "plasticite": "Plasticité"
+    },
+    "boutons": {
+      "caresser": "Caresser",
+      "nourrir": "Nourrir",
+      "gronder": "Gronder",
+      "jouer": "Jouet",
+      "poser_objet": "Poser un objet",
+      "oeuf_adn": "Œuf & ADN",
+      "fiche": "Fiche bestiole",
+      "fermer": "Fermer"
+    },
+    "fiche": {
+      "titre": "Fiche de bestiole",
+      "section_besoins": "Pulsions & Besoins",
+      "section_genes": "Gènes de la lignée",
+      "section_souvenirs": "Souvenirs & Liens"
+    }
+  },
+  "en": {
+    "titre_jeu": "The Egg",
+    "salles": {
+      "coin_feu": "Hearth Room",
+      "reserve": "Pantry",
+      "grenier": "Attic",
+      "escalier": "Staircase"
+    },
+    "emotions": {
+      "joie": "Joy",
+      "faim": "Hunger",
+      "peur": "Fear",
+      "curiosite": "Curiosity",
+      "fatigue": "Fatigue"
+    },
+    "besoins": {
+      "faim": "Hunger",
+      "chaleur": "Warmth",
+      "curiosite": "Curiosity",
+      "fatigue": "Fatigue"
+    },
+    "genes": {
+      "thermotropisme": "Thermotropism",
+      "explorateur": "Explorer",
+      "metabolisme": "Metabolism",
+      "plasticite": "Plasticity"
+    },
+    "boutons": {
+      "caresser": "Pet",
+      "nourrir": "Feed",
+      "gronder": "Scold",
+      "jouer": "Toy",
+      "poser_objet": "Place item",
+      "oeuf_adn": "Egg & DNA",
+      "fiche": "Creature sheet",
+      "fermer": "Close"
+    },
+    "fiche": {
+      "titre": "Creature Sheet",
+      "section_besoins": "Drives & Needs",
+      "section_genes": "Lineage Genes",
+      "section_souvenirs": "Memories & Bonds"
+    }
+  }
+}
