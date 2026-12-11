@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Œuf IA v0.3 — Démonstrateur Autonome & Mode Scientifique</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0f141c; color: #e8e4da;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      display: flex; flex-direction: column; height: 100vh; overflow: hidden;
+    }
+    header {
+      background: #171e29; border-bottom: 1px solid #2b3648;
+      padding: 8px 14px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+    header h1 { font-size: 15px; color: #f6d365; margin-right: 10px; }
+    button, select, input {
+      background: #232d3d; color: #f1ede4; border: 1px solid #3c4c63;
+      border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer;
+    }
+    button:hover { background: #2f3d52; }
+    button.accent { background: #2d6a4f; border-color: #40916c; }
+    button.warn { background: #8d3b2f; border-color: #c45746; }
+    button.active { outline: 2px solid #f6d365; }
+    main { display: flex; flex: 1; min-height: 0; }
+    #stage-wrap {
+      flex: 1; position: relative; overflow: hidden; background: #121923;
+    }
+    canvas#simCanvas { width: 100%; height: 100%; display: block; cursor: grab; }
+    #overlay-info {
+      position: absolute; top: 10px; left: 10px;
+      background: rgba(15,20,28,0.85); border: 1px solid #324054;
+      border-radius: 8px; padding: 8px 10px; font-size: 11px; line-height: 1.5;
+      pointer-events: none;
+    }
+    #inspector {
+      width: 370px; max-width: 42vw; background: #141b25;
+      border-left: 1px solid #2b3648; padding: 12px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 10px; font-size: 12px;
+    }
+    .panel {
+      background: #1b2432; border: 1px solid #2d3a4f; border-radius: 8px; padding: 9px;
+    }
+    .panel h3 {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em;
+      color: #a8b7cc; margin-bottom: 6px;
+    }
+    .bar-row { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; font-size: 11px; }
+    .bar-lbl { width: 92px; color: #cbd5e1; }
+    .bar-track { flex: 1; height: 7px; background: #0f141c; border-radius: 4px; overflow: hidden; }
+    .bar-fill { height: 100%; background: #38bdf8; }
+    pre.log {
+      background: #0d1219; padding: 8px; border-radius: 6px; font-size: 10.5px;
+      max-height: 180px; overflow-y: auto; white-space: pre-wrap; color: #cbd5e1;
+    }
+    .row { display: flex; flex-wrap: wrap; gap: 5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>L'Œuf — Simulateur IA v0.3</h1>
+    <button id="btn-play" class="accent">Pause</button>
+    <select id="sel-speed">
+      <option value="1">Vitesse 1×</option>
+      <option value="5" selected>Vitesse 5×</option>
+      <option value="20">Vitesse 20×</option>
+    </select>
+    <button id="btn-freeze">Mode : Apprentissage ACTIF</button>
+    <button id="btn-move-food">Déplacer nourriture</button>
+    <button id="btn-save">Sauvegarder JSON</button>
+    <button id="btn-load">Recharger JSON</button>
+    <button id="btn-run-tests" class="accent">Lancer les 18 Crash-Tests</button>
+  </header>
+
+  <main>
+    <div id="stage-wrap">
+      <canvas id="simCanvas"></canvas>
+      <div id="overlay-info">
+        Monde 15 360 × 3 240 px (vue latérale stricte, 14 secteurs)<br/>
+        Glisser : déplacer caméra • Molette : zoom • Cliquer sur une créature : inspecter
+      </div>
+    </div>
+
+    <aside id="inspector">
+      <div class="panel">
+        <h3>Créature inspectée &amp; Actions joueur</h3>
+        <div class="row" style="margin-bottom:6px;">
+          <select id="sel-creature" style="flex:1;"></select>
+          <button id="btn-pet">Caresser (+)</button>
+          <button id="btn-feed">Nourrir (+)</button>
+          <button id="btn-scold" class="warn">Gronder (-)</button>
+        </div>
+        <div class="row">
+          <input id="inp-word" type="text" placeholder="Mot (ex: pomme, ballon, ami)" style="flex:1;" />
+          <button id="btn-teach">Enseigner</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Décision, Émotion &amp; Langage</h3>
+        <div id="diag-summary"></div>
+      </div>
+
+      <div class="panel">
+        <h3>Biologie &amp; Neuromodulateurs</h3>
+        <div id="diag-bio"></div>
+      </div>
+
+      <div class="panel">
+        <h3>Mémoire, Préférences &amp; Relations</h3>
+        <div id="diag-mem" style="font-size:11px; line-height:1.45;"></div>
+      </div>
+
+      <div class="panel">
+        <h3>Activité Neuronale (32→32+16→24) &amp; Tests</h3>
+        <pre class="log" id="diag-log">Prêt. Cliquez sur « Lancer les 18 Crash-Tests » pour valider en direct dans ce navigateur.</pre>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Chargement direct hors ligne sans serveur -->
+  <script src="./genetics.js"></script>
+  <script src="./biology.js"></script>
+  <script src="./brain.js"></script>
+  <script src="./learning.js"></script>
+  <script src="./memory.js"></script>
+  <script src="./navigation.js"></script>
+  <script src="./social.js"></script>
+  <script src="./language.js"></script>
+  <script src="./creature_ai.js"></script>
+  <script src="./simulation.js"></script>
+  <script src="./save_state.js"></script>
+  <script src="./test_ai.js"></script>
+
+  <script>
+    (function () {
+      const IA = window.LOeufIA;
+      let sim = new IA.Simulation.WorldSimulation({ seed: 2026 });
+      sim.addCreature({ id: 'gromo', name: 'Gromo', x: 1500, y: 780, stage: 'adulte', seed: 101 });
+      sim.addCreature({ id: 'mina',  name: 'Mina',  x: 2550, y: 1860, stage: 'adulte', seed: 202 });
+      sim.addCreature({ id: 'piko',  name: 'Piko',  x: 6350, y: 1860, stage: 'jeune',  seed: 303 });
+      sim.addCreature({ id: 'nori',  name: 'Nori',  x: 2100, y: 2940, stage: 'bebe',   seed: 404 });
+
+      let running = true;
+      let speed = 5;
+      let frozenMode = false;
+      let selectedId = 'gromo';
+      let savedSnapshot = null;
+
+      // Caméra panoramique
+      const cam = { x: 4200, y: 1860, zoom: 0.16 };
+      const canvas = document.getElementById('simCanvas');
+      const ctx = canvas.getContext('2d');
+      const wrap = document.getElementById('stage-wrap');
+
+      function resize() {
+        canvas.width = wrap.clientWidth;
+        canvas.height = wrap.clientHeight;
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      let dragging = false, lastX = 0, lastY = 0;
+      canvas.addEventListener('mousedown', (e) => { dragging = true; lastX = e.clientX; lastY = e.clientY; });
+      window.addEventListener('mousemove', (e) => {
+        if (!dragging) return;
+        cam.x -= (e.clientX - lastX) / cam.zoom;
+        cam.y -= (e.clientY - lastY) / cam.zoom;
+        lastX = e.clientX; lastY = e.clientY;
+      });
+      window.addEventListener('mouseup', () => { dragging = false; });
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        cam.zoom = Math.max(0.06, Math.min(0.8, cam.zoom * (e.deltaY < 0 ? 1.12 : 0.89)));
+      }, { passive: false });
+
+      const selCreature = document.getElementById('sel-creature');
+      function refreshCreatureList() {
+        selCreature.innerHTML = sim.creatures.map((c) =>
+          `<option value="${c.id}" ${c.id === selectedId ? 'selected' : ''}>${c.name} (${c.biology.stage})</option>`
+        ).join('');
+      }
+      refreshCreatureList();
+      selCreature.onchange = () => { selectedId = selCreature.value; };
+
+      document.getElementById('btn-play').onclick = (e) => {
+        running = !running;
+        e.target.textContent = running ? 'Pause' : 'Reprendre';
+      };
+      document.getElementById('sel-speed').onchange = (e) => { speed = Number(e.target.value); };
+      document.getElementById('btn-freeze').onclick = (e) => {
+        frozenMode = !frozenMode;
+        sim.creatures.forEach((c) => c.setFrozen(frozenMode));
+        e.target.textContent = frozenMode ? 'Mode : Cerveau GELÉ (témoin)' : 'Mode : Apprentissage ACTIF';
+      };
+      document.getElementById('btn-move-food').onclick = () => {
+        const cur = sim.getObject('pommier_jardin');
+        const nextX = cur && cur.x < 5000 ? 8800 : 2600;
+        sim.moveObject('pommier_jardin', nextX, 1860);
+        document.getElementById('diag-log').textContent = `Source pommier_jardin déplacée à x=${nextX}, y=1860.`;
+      };
+      document.getElementById('btn-save').onclick = () => {
+        savedSnapshot = IA.SaveState.serializeWorld(sim);
+        const sz = IA.SaveState.measurePayloadBytes(savedSnapshot);
+        document.getElementById('diag-log').textContent =
+          `Sauvegarde OK (${sz.utf8ApproxBytes} o UTF-8 / ${sz.utf16Bytes} o UTF-16).`;
+      };
+      document.getElementById('btn-load').onclick = () => {
+        if (!savedSnapshot) return;
+        sim = IA.SaveState.deserializeWorld(savedSnapshot);
+        refreshCreatureList();
+        document.getElementById('diag-log').textContent = `État restauré au tick ${sim.tickCount}.`;
+      };
+      document.getElementById('btn-pet').onclick = () => {
+        const c = sim.getCreature(selectedId);
+        if (c) c.receivePlayerAction('pet', { perception: sim.buildPerception(c) }, sim.tickCount);
+      };
+      document.getElementById('btn-feed').onclick = () => {
+        const c = sim.getCreature(selectedId);
+        if (c) c.receivePlayerAction('feed', { perception: sim.buildPerception(c) }, sim.tickCount);
+      };
+      document.getElementById('btn-scold').onclick = () => {
+        const c = sim.getCreature(selectedId);
+        if (c) c.receivePlayerAction('scold', { perception: sim.buildPerception(c) }, sim.tickCount);
+      };
+      document.getElementById('btn-teach').onclick = () => {
+        const c = sim.getCreature(selectedId);
+        const word = document.getElementById('inp-word').value.trim();
+        if (!c || !word) return;
+        const sec = sim.getSectorAt(c.x, c.y);
+        const concepts = [sec.concept];
+        if (c.biology.state.hunger > 0.5) concepts.push('hungry', 'food');
+        if (c.biology.state.playDrive > 0.5) concepts.push('play', 'ball');
+        c.receivePlayerAction('teachWord', { word, concepts }, sim.tickCount);
+        document.getElementById('inp-word').value = '';
+      };
+      document.getElementById('btn-run-tests').onclick = () => {
+        const logEl = document.getElementById('diag-log');
+        logEl.textContent = 'Exécution des 18 crash-tests en cours...';
+        setTimeout(() => {
+          const rep = IA.Tests.runAllTests();
+          logEl.textContent = IA.Tests.formatReportText(rep);
+        }, 20);
+      };
+
+      function renderWorld() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.save();
+        ctx.translate(canvas.width * 0.5 - cam.x * cam.zoom, canvas.height * 0.5 - cam.y * cam.zoom);
+        ctx.scale(cam.zoom, cam.zoom);
+
+        // Secteurs
+        for (const s of sim.sectors) {
+          ctx.fillStyle = s.isRefuge ? 'rgba(64,145,108,0.16)' : 'rgba(56,189,248,0.08)';
+          ctx.fillRect(s.x, s.y - 420, s.w, 420);
+          ctx.strokeStyle = 'rgba(255,255,255,0.12)';
+          ctx.lineWidth = 6;
+          ctx.strokeRect(s.x, s.y - 420, s.w, 420);
+          ctx.fillStyle = '#94a3b8';
+          ctx.font = 'bold 56px sans-serif';
+          ctx.fillText(s.name, s.x + 40, s.y - 340);
+        }
+
+        // Sols stricts
+        ctx.strokeStyle = '#d4a373';
+        ctx.lineWidth = 18;
+        for (const sol of sim.nav.sols) {
+          ctx.beginPath();
+          ctx.moveTo(sol.x1, sol.y1);
+          ctx.lineTo(sol.x2, sol.y2);
+          ctx.stroke();
+        }
+
+        // Ascenseurs & transports
+        ctx.strokeStyle = '#fbbf24';
+        ctx.lineWidth = 14;
+        for (const a of sim.nav.ascenseurs) {
+          ctx.beginPath(); ctx.moveTo(a.x, a.y_haut); ctx.lineTo(a.x, a.y_bas); ctx.stroke();
+        }
+        ctx.strokeStyle = '#38bdf8';
+        for (const tr of sim.nav.transports) {
+          ctx.beginPath(); ctx.moveTo(tr.x1, tr.y1); ctx.lineTo(tr.x2, tr.y2); ctx.stroke();
+        }
+
+        // Objets
+        for (const o of sim.objects) {
+          const colors = { food: '#4ade80', water: '#38bdf8', toy: '#fb923c', danger: '#ef4444', machine: '#c084fc', button: '#facc15', refuge: '#a3e635', nature: '#2dd4bf' };
+          ctx.fillStyle = colors[o.kind] || '#cbd5e1';
+          ctx.beginPath();
+          ctx.arc(o.x, o.y - 45, 38, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Créatures (135 px)
+        for (const c of sim.creatures) {
+          const hue = Math.round(c.genome.get('colorHue') * 360);
+          ctx.fillStyle = `hsl(${hue}, 65%, 58%)`;
+          ctx.beginPath();
+          ctx.arc(c.x, c.y - 68, 66, 0, Math.PI * 2);
+          ctx.fill();
+          if (c.id === selectedId) {
+            ctx.strokeStyle = '#f6d365';
+            ctx.lineWidth = 12;
+            ctx.stroke();
+          }
+          ctx.fillStyle = '#ffffff';
+          ctx.font = 'bold 48px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(`${c.name} [${c.biology.lastEmotion}]`, c.x, c.y - 160);
+          if (c.lastUtterance) {
+            ctx.fillStyle = '#fde68a';
+            ctx.fillText(`"${c.lastUtterance}"`, c.x, c.y - 220);
+          }
+          ctx.textAlign = 'left';
+        }
+        ctx.restore();
+      }
+
+      function renderInspector() {
+        const c = sim.getCreature(selectedId) || sim.creatures[0];
+        if (!c) return;
+        const d = c.getDiagnostics();
+        document.getElementById('diag-summary').innerHTML =
+          `<b>${d.name}</b> (${d.stage}, Gén.${d.genome.generation}) • Zone : <b>${d.position.zoneId}</b> (${d.position.x}, ${d.position.y})<br/>` +
+          `Décision : <b>${d.selectedDecision.code}</b> • Émotion : <b>${d.emotion}</b><br/>` +
+          `V(s) Critic : ${d.brain.estimatedValue} • Mises à jour RL : ${d.learning.totalUpdates}<br/>` +
+          `Expression : <i>${d.lastUtterance || '—'}</i>`;
+
+        const b = d.biology.state;
+        const n = d.biology.neuro;
+        const rows = [
+          ['Faim', b.hunger, '#fb923c'], ['Soif', b.thirst, '#38bdf8'],
+          ['Fatigue', b.fatigue, '#a78bfa'], ['Énergie', b.energy, '#4ade80'],
+          ['Stress', b.stress, '#f87171'], ['Curiosité', b.curiosity, '#facc15'],
+          ['Jeu', b.playDrive, '#f472b6'], ['Santé', b.health, '#22c55e'],
+          ['Dopamine', n.dopamine, '#fbbf24'], ['Cortisol', n.cortisol, '#ef4444'],
+          ['Ocytocine', n.oxytocin, '#ec4899'], ['Mélatonine', n.melatonin, '#818cf8']
+        ];
+        document.getElementById('diag-bio').innerHTML = rows.map(([lbl, val, col]) =>
+          `<div class="bar-row"><span class="bar-lbl">${lbl}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.round(val*100)}%;background:${col}"></div></div><span>${Math.round(val*100)}%</span></div>`
+        ).join('');
+
+        const prefs = d.preferences.map((p) => `${p.key}(${p.score})`).join(', ') || 'aucune';
+        const res = d.knownResources.map((r) => `${r.kind}@${r.zoneId}`).slice(0, 5).join(', ') || 'aucune';
+        const voc = d.vocabulary.map((v) => `${v.word}→${v.concept}`).slice(0, 6).join(', ') || 'aucun';
+        document.getElementById('diag-mem').innerHTML =
+          `<b>Préférences :</b> ${prefs}<br/>` +
+          `<b>Ressources connues :</b> ${res}<br/>` +
+          `<b>Dangers mémorisés :</b> ${d.knownDangers.length} • <b>Liens sociaux :</b> ${d.socialBonds.length}<br/>` +
+          `<b>Confiance joueur :</b> ${Math.round(d.playerRelation.trust * 100)}%<br/>` +
+          `<b>Vocabulaire :</b> ${voc}`;
+      }
+
+      let frame = 0;
+      function loop() {
+        if (running) {
+          for (let i = 0; i < speed; i++) sim.step(0.5);
+        }
+        renderWorld();
+        if (frame++ % 8 === 0) {
+          if (selCreature.options.length !== sim.creatures.length) refreshCreatureList();
+          renderInspector();
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>

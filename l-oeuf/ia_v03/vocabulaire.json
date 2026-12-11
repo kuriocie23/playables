@@ -1,0 +1,494 @@
+{
+  "version": "0.3.0",
+  "concepts": [
+    {
+      "id": "self",
+      "type": "pronoun",
+      "fr": [
+        "moi",
+        "je"
+      ],
+      "en": [
+        "me",
+        "i"
+      ]
+    },
+    {
+      "id": "want",
+      "type": "verb",
+      "fr": [
+        "veux",
+        "vouloir"
+      ],
+      "en": [
+        "want",
+        "need"
+      ]
+    },
+    {
+      "id": "eat",
+      "type": "action",
+      "fr": [
+        "manger",
+        "miam"
+      ],
+      "en": [
+        "eat",
+        "yum"
+      ]
+    },
+    {
+      "id": "drink",
+      "type": "action",
+      "fr": [
+        "boire"
+      ],
+      "en": [
+        "drink"
+      ]
+    },
+    {
+      "id": "sleep",
+      "type": "action",
+      "fr": [
+        "dormir",
+        "dodo"
+      ],
+      "en": [
+        "sleep",
+        "nap"
+      ]
+    },
+    {
+      "id": "play",
+      "type": "action",
+      "fr": [
+        "jouer"
+      ],
+      "en": [
+        "play"
+      ]
+    },
+    {
+      "id": "come",
+      "type": "action",
+      "fr": [
+        "venir",
+        "viens"
+      ],
+      "en": [
+        "come",
+        "here"
+      ]
+    },
+    {
+      "id": "go",
+      "type": "action",
+      "fr": [
+        "partir",
+        "aller"
+      ],
+      "en": [
+        "go",
+        "leave"
+      ]
+    },
+    {
+      "id": "yes",
+      "type": "social",
+      "fr": [
+        "oui",
+        "bravo",
+        "bien"
+      ],
+      "en": [
+        "yes",
+        "good"
+      ]
+    },
+    {
+      "id": "no",
+      "type": "social",
+      "fr": [
+        "non",
+        "stop"
+      ],
+      "en": [
+        "no",
+        "stop"
+      ]
+    },
+    {
+      "id": "friend",
+      "type": "social",
+      "fr": [
+        "ami",
+        "copain"
+      ],
+      "en": [
+        "friend",
+        "buddy"
+      ]
+    },
+    {
+      "id": "baby",
+      "type": "social",
+      "fr": [
+        "bebe",
+        "petit"
+      ],
+      "en": [
+        "baby",
+        "young"
+      ]
+    },
+    {
+      "id": "player",
+      "type": "social",
+      "fr": [
+        "toi",
+        "humain"
+      ],
+      "en": [
+        "you",
+        "human"
+      ]
+    },
+    {
+      "id": "food",
+      "type": "object",
+      "fr": [
+        "nourriture",
+        "pomme",
+        "baie"
+      ],
+      "en": [
+        "food",
+        "apple",
+        "berry"
+      ]
+    },
+    {
+      "id": "water",
+      "type": "object",
+      "fr": [
+        "eau"
+      ],
+      "en": [
+        "water"
+      ]
+    },
+    {
+      "id": "ball",
+      "type": "object",
+      "fr": [
+        "ballon",
+        "balle"
+      ],
+      "en": [
+        "ball",
+        "basketball"
+      ]
+    },
+    {
+      "id": "honey",
+      "type": "object",
+      "fr": [
+        "miel"
+      ],
+      "en": [
+        "honey"
+      ]
+    },
+    {
+      "id": "fish",
+      "type": "object",
+      "fr": [
+        "poisson",
+        "poissons"
+      ],
+      "en": [
+        "fish"
+      ]
+    },
+    {
+      "id": "crystal",
+      "type": "object",
+      "fr": [
+        "cristal",
+        "pierre"
+      ],
+      "en": [
+        "crystal",
+        "gem"
+      ]
+    },
+    {
+      "id": "mushroom",
+      "type": "object",
+      "fr": [
+        "champignon"
+      ],
+      "en": [
+        "mushroom"
+      ]
+    },
+    {
+      "id": "plant",
+      "type": "object",
+      "fr": [
+        "plante",
+        "fleur"
+      ],
+      "en": [
+        "plant",
+        "flower"
+      ]
+    },
+    {
+      "id": "elevator",
+      "type": "object",
+      "fr": [
+        "ascenseur"
+      ],
+      "en": [
+        "elevator",
+        "lift"
+      ]
+    },
+    {
+      "id": "cablecar",
+      "type": "object",
+      "fr": [
+        "telepherique"
+      ],
+      "en": [
+        "cablecar"
+      ]
+    },
+    {
+      "id": "minecart",
+      "type": "object",
+      "fr": [
+        "wagonnet"
+      ],
+      "en": [
+        "minecart"
+      ]
+    },
+    {
+      "id": "machine",
+      "type": "object",
+      "fr": [
+        "machine",
+        "bouton",
+        "levier"
+      ],
+      "en": [
+        "machine",
+        "button",
+        "lever"
+      ]
+    },
+    {
+      "id": "danger",
+      "type": "object",
+      "fr": [
+        "danger",
+        "abeille",
+        "mal"
+      ],
+      "en": [
+        "danger",
+        "bee",
+        "hurt"
+      ]
+    },
+    {
+      "id": "garden",
+      "type": "place",
+      "fr": [
+        "jardin",
+        "serre"
+      ],
+      "en": [
+        "garden",
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "nest",
+      "type": "place",
+      "fr": [
+        "nid",
+        "yggdrasil",
+        "refuge"
+      ],
+      "en": [
+        "nest",
+        "yggdrasil",
+        "shelter"
+      ]
+    },
+    {
+      "id": "mine",
+      "type": "place",
+      "fr": [
+        "mine"
+      ],
+      "en": [
+        "mine"
+      ]
+    },
+    {
+      "id": "aquarium",
+      "type": "place",
+      "fr": [
+        "aquarium"
+      ],
+      "en": [
+        "aquarium"
+      ]
+    },
+    {
+      "id": "lab",
+      "type": "place",
+      "fr": [
+        "labo",
+        "laboratoire"
+      ],
+      "en": [
+        "lab",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "type": "place",
+      "fr": [
+        "phare"
+      ],
+      "en": [
+        "lighthouse"
+      ]
+    },
+    {
+      "id": "cave",
+      "type": "place",
+      "fr": [
+        "grotte"
+      ],
+      "en": [
+        "cave"
+      ]
+    },
+    {
+      "id": "ruins",
+      "type": "place",
+      "fr": [
+        "ruines"
+      ],
+      "en": [
+        "ruins"
+      ]
+    },
+    {
+      "id": "shore",
+      "type": "place",
+      "fr": [
+        "rivage",
+        "mer"
+      ],
+      "en": [
+        "shore",
+        "sea"
+      ]
+    },
+    {
+      "id": "hungry",
+      "type": "state",
+      "fr": [
+        "faim"
+      ],
+      "en": [
+        "hungry"
+      ]
+    },
+    {
+      "id": "thirsty",
+      "type": "state",
+      "fr": [
+        "soif"
+      ],
+      "en": [
+        "thirsty"
+      ]
+    },
+    {
+      "id": "tired",
+      "type": "state",
+      "fr": [
+        "fatigue",
+        "sommeil"
+      ],
+      "en": [
+        "tired",
+        "sleepy"
+      ]
+    },
+    {
+      "id": "scared",
+      "type": "state",
+      "fr": [
+        "peur"
+      ],
+      "en": [
+        "scared",
+        "afraid"
+      ]
+    },
+    {
+      "id": "happy",
+      "type": "state",
+      "fr": [
+        "content",
+        "joie"
+      ],
+      "en": [
+        "happy",
+        "joy"
+      ]
+    },
+    {
+      "id": "cold",
+      "type": "state",
+      "fr": [
+        "froid"
+      ],
+      "en": [
+        "cold"
+      ]
+    },
+    {
+      "id": "hot",
+      "type": "state",
+      "fr": [
+        "chaud"
+      ],
+      "en": [
+        "hot",
+        "warm"
+      ]
+    },
+    {
+      "id": "lonely",
+      "type": "state",
+      "fr": [
+        "seul"
+      ],
+      "en": [
+        "lonely"
+      ]
+    }
+  ]
+}

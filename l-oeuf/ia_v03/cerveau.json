@@ -1,0 +1,72 @@
+{
+  "version": "0.3.0",
+  "description": "Architecture neuronale récurrente Actor-Critic légère pour L'Œuf v0.3",
+  "dimensions": {
+    "inputs": 32,
+    "hidden": 32,
+    "recurrent": 16,
+    "outputs": 24
+  },
+  "inputNames": [
+    "hunger",
+    "thirst",
+    "fatigue",
+    "energy",
+    "tempError",
+    "stress",
+    "safety",
+    "pain",
+    "curiosity",
+    "boredom",
+    "loneliness",
+    "attachment",
+    "pleasure",
+    "playDrive",
+    "reproductiveDrive",
+    "health",
+    "dopamine",
+    "cortisol",
+    "oxytocin",
+    "melatonin",
+    "foodVisible",
+    "waterVisible",
+    "toyVisible",
+    "machineVisible",
+    "transportVisible",
+    "dangerVisible",
+    "peerVisible",
+    "peerTrust",
+    "playerPresent",
+    "playerTrust",
+    "zoneFamiliarity",
+    "zoneValence"
+  ],
+  "activation": {
+    "hidden": "tanh",
+    "recurrentGate": "sigmoid",
+    "outputPolicy": "softmax",
+    "valueHead": "linear"
+  },
+  "policy": {
+    "baseTemperature": 0.85,
+    "minTemperature": 0.25,
+    "maxTemperature": 1.8,
+    "epsilonFloor": 0.04
+  },
+  "learning": {
+    "baseLearningRate": 0.035,
+    "criticLearningRate": 0.05,
+    "gamma": 0.92,
+    "lambda": 0.72,
+    "weightClip": 3.0,
+    "l2Decay": 0.0002,
+    "maxGradNorm": 1.5
+  },
+  "frequenciesHz": {
+    "perception": 4.0,
+    "decisionActive": 2.0,
+    "decisionOffscreen": 0.5,
+    "biology": 1.0,
+    "consolidationIntervalSec": 20.0
+  }
+}

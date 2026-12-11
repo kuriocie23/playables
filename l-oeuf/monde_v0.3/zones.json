@@ -1,0 +1,173 @@
+{
+  "version": "0.3.0",
+  "zones": [
+    {
+      "id": "yggdrasil",
+      "nom": "Arbre Yggdrasil & Nid",
+      "x": 400,
+      "y": 200,
+      "w": 2200,
+      "h": 900,
+      "fonction": "Éclosion & repos",
+      "objets": [
+        "nid_oeuf",
+        "incubateur"
+      ]
+    },
+    {
+      "id": "telepherique",
+      "nom": "Téléphérique",
+      "x": 2600,
+      "y": 600,
+      "w": 3600,
+      "h": 1300,
+      "fonction": "Transport aérien",
+      "objets": [
+        "nacelle_telepherique"
+      ]
+    },
+    {
+      "id": "jardin",
+      "nom": "Jardin & Serre",
+      "x": 2000,
+      "y": 1300,
+      "w": 2400,
+      "h": 600,
+      "fonction": "Nourriture & repousse",
+      "objets": [
+        "pommier",
+        "carottes",
+        "serre_experimentale"
+      ]
+    },
+    {
+      "id": "ruches",
+      "nom": "Ruches",
+      "x": 4400,
+      "y": 1300,
+      "w": 1200,
+      "h": 600,
+      "fonction": "Production de miel",
+      "objets": [
+        "ruche_1",
+        "pot_miel"
+      ]
+    },
+    {
+      "id": "basket",
+      "nom": "Terrain de Basket",
+      "x": 5600,
+      "y": 1300,
+      "w": 1800,
+      "h": 600,
+      "fonction": "Jeu & exercice",
+      "objets": [
+        "panier_basket",
+        "ballon_basket"
+      ]
+    },
+    {
+      "id": "aquarium",
+      "nom": "Aquarium Géant",
+      "x": 7400,
+      "y": 1400,
+      "w": 2200,
+      "h": 1600,
+      "fonction": "Observation & curiosité",
+      "objets": [
+        "galerie_verre",
+        "poissons"
+      ]
+    },
+    {
+      "id": "rivage",
+      "nom": "Rivage & Marées",
+      "x": 9600,
+      "y": 1400,
+      "w": 1600,
+      "h": 550,
+      "fonction": "Ressources & coquillages",
+      "objets": [
+        "maree",
+        "coquillage"
+      ]
+    },
+    {
+      "id": "laboratoire",
+      "nom": "Laboratoire Génétique",
+      "x": 10200,
+      "y": 1300,
+      "w": 1500,
+      "h": 600,
+      "fonction": "Analyse ADN",
+      "objets": [
+        "console_adn",
+        "incubateur_labo"
+      ]
+    },
+    {
+      "id": "refuges",
+      "nom": "Refuges",
+      "x": 11800,
+      "y": 1400,
+      "w": 1200,
+      "h": 500,
+      "fonction": "Sommeil",
+      "objets": [
+        "hamac",
+        "coussins"
+      ]
+    },
+    {
+      "id": "phare",
+      "nom": "Phare & Observatoire",
+      "x": 13200,
+      "y": 200,
+      "w": 1700,
+      "h": 1700,
+      "fonction": "Découverte & vue",
+      "objets": [
+        "lunette_phare",
+        "asc_phare"
+      ]
+    },
+    {
+      "id": "mine",
+      "nom": "Mine Souterraine",
+      "x": 300,
+      "y": 2400,
+      "w": 4300,
+      "h": 600,
+      "fonction": "Cristaux & wagonnet",
+      "objets": [
+        "wagonnet",
+        "cristaux"
+      ]
+    },
+    {
+      "id": "grotte",
+      "nom": "Grotte à Champignons",
+      "x": 4600,
+      "y": 2400,
+      "w": 2600,
+      "h": 600,
+      "fonction": "Champignons lumineux",
+      "objets": [
+        "champignon_geant"
+      ]
+    },
+    {
+      "id": "ruines_machines",
+      "nom": "Ruines & Salle des Machines",
+      "x": 9800,
+      "y": 2400,
+      "w": 5000,
+      "h": 600,
+      "fonction": "Leviers & passages secrets",
+      "objets": [
+        "levier_ancien",
+        "engrenages"
+      ]
+    }
+  ]
+}

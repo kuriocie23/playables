@@ -1,0 +1,173 @@
+{
+  "version": "0.3.0",
+  "actions": [
+    {
+      "id": 0,
+      "code": "IDLE_OBSERVE",
+      "category": "rest",
+      "energyCost": 0.002,
+      "animation": "idle"
+    },
+    {
+      "id": 1,
+      "code": "WANDER_LOCAL",
+      "category": "move",
+      "energyCost": 0.008,
+      "animation": "marche"
+    },
+    {
+      "id": 2,
+      "code": "EXPLORE_UNKNOWN",
+      "category": "explore",
+      "energyCost": 0.012,
+      "animation": "marche"
+    },
+    {
+      "id": 3,
+      "code": "SEEK_FOOD",
+      "category": "survival",
+      "energyCost": 0.01,
+      "animation": "marche"
+    },
+    {
+      "id": 4,
+      "code": "EAT",
+      "category": "survival",
+      "energyCost": 0.004,
+      "animation": "mange"
+    },
+    {
+      "id": 5,
+      "code": "SEEK_WATER",
+      "category": "survival",
+      "energyCost": 0.01,
+      "animation": "marche"
+    },
+    {
+      "id": 6,
+      "code": "DRINK",
+      "category": "survival",
+      "energyCost": 0.003,
+      "animation": "mange"
+    },
+    {
+      "id": 7,
+      "code": "SEEK_REFUGE",
+      "category": "survival",
+      "energyCost": 0.009,
+      "animation": "marche"
+    },
+    {
+      "id": 8,
+      "code": "SLEEP",
+      "category": "rest",
+      "energyCost": -0.045,
+      "animation": "dort"
+    },
+    {
+      "id": 9,
+      "code": "PLAY_BALL_TOY",
+      "category": "play",
+      "energyCost": 0.016,
+      "animation": "joue"
+    },
+    {
+      "id": 10,
+      "code": "USE_ELEVATOR",
+      "category": "transport",
+      "energyCost": 0.006,
+      "animation": "marche"
+    },
+    {
+      "id": 11,
+      "code": "USE_CABLECAR",
+      "category": "transport",
+      "energyCost": 0.006,
+      "animation": "marche"
+    },
+    {
+      "id": 12,
+      "code": "USE_MINECART",
+      "category": "transport",
+      "energyCost": 0.007,
+      "animation": "marche"
+    },
+    {
+      "id": 13,
+      "code": "USE_DOOR_PASSAGE",
+      "category": "transport",
+      "energyCost": 0.006,
+      "animation": "marche"
+    },
+    {
+      "id": 14,
+      "code": "OPERATE_BUTTON_LEVER",
+      "category": "interact",
+      "energyCost": 0.008,
+      "animation": "joue"
+    },
+    {
+      "id": 15,
+      "code": "INTERACT_MACHINE_LAB",
+      "category": "interact",
+      "energyCost": 0.008,
+      "animation": "joue"
+    },
+    {
+      "id": 16,
+      "code": "INSPECT_NATURE_AQUARIUM",
+      "category": "explore",
+      "energyCost": 0.005,
+      "animation": "idle"
+    },
+    {
+      "id": 17,
+      "code": "APPROACH_PEER",
+      "category": "social",
+      "energyCost": 0.008,
+      "animation": "marche"
+    },
+    {
+      "id": 18,
+      "code": "PLAY_WITH_PEER",
+      "category": "social",
+      "energyCost": 0.015,
+      "animation": "danse"
+    },
+    {
+      "id": 19,
+      "code": "CARE_OFFSPRING",
+      "category": "social",
+      "energyCost": 0.01,
+      "animation": "affection"
+    },
+    {
+      "id": 20,
+      "code": "DEFEND_RESOURCE",
+      "category": "social",
+      "energyCost": 0.018,
+      "animation": "bagarre"
+    },
+    {
+      "id": 21,
+      "code": "FLEE_DANGER",
+      "category": "survival",
+      "energyCost": 0.02,
+      "animation": "peur"
+    },
+    {
+      "id": 22,
+      "code": "APPROACH_PLAYER",
+      "category": "social",
+      "energyCost": 0.007,
+      "animation": "affection"
+    },
+    {
+      "id": 23,
+      "code": "VOCALIZE",
+      "category": "language",
+      "energyCost": 0.003,
+      "animation": "rire"
+    }
+  ]
+}

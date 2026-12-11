@@ -1,0 +1,48 @@
+{
+  "version": "0.3.0",
+  "homeostaticWeights": {
+    "hungerReduction": 2.4,
+    "thirstReduction": 2.1,
+    "fatigueReduction": 1.6,
+    "energyGain": 1.2,
+    "painIncreasePenalty": -3.2,
+    "stressIncreasePenalty": -1.4,
+    "safetyGain": 1.1,
+    "boredomReduction": 1.3,
+    "lonelinessReduction": 1.2,
+    "pleasureGain": 0.9
+  },
+  "events": {
+    "eatSuccess": 0.95,
+    "eatWhenNotHungry": -0.25,
+    "drinkSuccess": 0.85,
+    "drinkWhenNotThirsty": -0.2,
+    "sleepRestored": 0.65,
+    "playBasketScore": 0.9,
+    "playToyFun": 0.55,
+    "discoverNewZone": 0.7,
+    "discoverNewResource": 0.65,
+    "transportNewFloor": 0.45,
+    "unlockSecretPassage": 0.95,
+    "machineInterestingEffect": 0.45,
+    "dangerHit": -1.8,
+    "dangerAvoided": 0.55,
+    "socialPositive": 0.5,
+    "socialConflictHurt": -0.85,
+    "careOffspringSuccess": 0.6,
+    "playerPet": 0.55,
+    "playerFeed": 0.7,
+    "playerScold": -0.75,
+    "playerPlay": 0.5,
+    "languageUnderstood": 0.35
+  },
+  "antiExploit": {
+    "repeatWindowTicks": 25,
+    "diminishingRate": 0.65,
+    "maxRewardPerStep": 2.0,
+    "minRewardPerStep": -2.5,
+    "loopPenaltyThreshold": 4,
+    "loopPenaltyValue": -0.2,
+    "noveltyDecayFactor": 0.55
+  }
+}
