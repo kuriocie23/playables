@@ -1,0 +1,946 @@
+{
+  "version": "0.5",
+  "count": 82,
+  "source": "four-GPT asset generation batches",
+  "animations": [
+    {
+      "state": "idle_breath",
+      "file": "locomotion_emotions/idle_breath.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "immobile sans interaction",
+      "visibleEffect": "respiration visible, pieds stables"
+    },
+    {
+      "state": "look_up",
+      "file": "locomotion_emotions/look_up.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "objet ou créature au-dessus",
+      "visibleEffect": "regard levé puis retour neutre"
+    },
+    {
+      "state": "blink",
+      "file": "locomotion_emotions/blink.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "clignement périodique au repos",
+      "visibleEffect": "yeux ferment puis se rouvrent"
+    },
+    {
+      "state": "look_lr",
+      "file": "locomotion_emotions/look_lr.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "bruit ou mouvement proche",
+      "visibleEffect": "regard gauche-centre-droite"
+    },
+    {
+      "state": "walk_start",
+      "file": "locomotion_emotions/walk_start.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "décision de rejoindre une cible",
+      "visibleEffect": "transfert de poids et premier pas"
+    },
+    {
+      "state": "run",
+      "file": "locomotion_emotions/run.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "poursuite ou urgence légère",
+      "visibleEffect": "pas rapides et amples"
+    },
+    {
+      "state": "walk",
+      "file": "locomotion_emotions/walk.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "destination proche choisie",
+      "visibleEffect": "pas alternés et déplacement"
+    },
+    {
+      "state": "look_down",
+      "file": "locomotion_emotions/look_down.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "objet au sol à examiner",
+      "visibleEffect": "examine le sol puis se redresse"
+    },
+    {
+      "state": "turn",
+      "file": "locomotion_emotions/turn.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "appel ou événement derrière",
+      "visibleEffect": "pivote sur place sans dérive"
+    },
+    {
+      "state": "walk_stop",
+      "file": "locomotion_emotions/walk_stop.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "arrivée ou obstacle",
+      "visibleEffect": "décélère puis se stabilise"
+    },
+    {
+      "state": "stretch",
+      "file": "locomotion_emotions/stretch.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "après repos prolongé ou réveil",
+      "visibleEffect": "étire les bras et relâche"
+    },
+    {
+      "state": "yawn",
+      "file": "locomotion_emotions/yawn.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "fatigue élevée",
+      "visibleEffect": "bâille puis cligne"
+    },
+    {
+      "state": "laugh",
+      "file": "locomotion_emotions/laugh.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "jeu amusant, caresse appréciée ou plaisanterie",
+      "visibleEffect": "épaules rebondissent, sourire lisible"
+    },
+    {
+      "state": "cry",
+      "file": "locomotion_emotions/cry.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "peur, solitude ou déception",
+      "visibleEffect": "yeux humides, tête baissée, essuie une larme"
+    },
+    {
+      "state": "joy_dance",
+      "file": "locomotion_emotions/joy_dance.png",
+      "character": "gromo",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "panier réussi ou retrouvailles",
+      "visibleEffect": "pas alternés, petit saut et réception"
+    },
+    {
+      "state": "startle_fear",
+      "file": "locomotion_emotions/startle_fear.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "bruit soudain ou danger aperçu",
+      "visibleEffect": "sursaut puis posture prudente"
+    },
+    {
+      "state": "search_food",
+      "file": "needs_care/search_food.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Hunger high and food nearby",
+      "visibleEffect": "Sniffs, scans the floor and notices food"
+    },
+    {
+      "state": "offer_food",
+      "file": "needs_care/offer_food.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Food is placed within reach",
+      "visibleEffect": "Notices and smells the fruit"
+    },
+    {
+      "state": "accept_food",
+      "file": "needs_care/accept_food.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Creature is hungry and accepts",
+      "visibleEffect": "Reaches, takes and holds the food"
+    },
+    {
+      "state": "refuse_food",
+      "file": "needs_care/refuse_food.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Not hungry or dislikes the food",
+      "visibleEffect": "Turns away and steps back calmly"
+    },
+    {
+      "state": "eat",
+      "file": "needs_care/eat.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Chooses to eat held food",
+      "visibleEffect": "Takes a bite, chews, swallows; food disappears"
+    },
+    {
+      "state": "chew_swallow",
+      "file": "needs_care/chew_swallow.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "After a bite",
+      "visibleEffect": "Visible chewing then swallowing and satisfaction"
+    },
+    {
+      "state": "drink",
+      "file": "needs_care/drink.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Thirst is high and water is accessible",
+      "visibleEffect": "Bends to bowl, sips, raises head"
+    },
+    {
+      "state": "very_hungry",
+      "file": "needs_care/very_hungry.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Hunger is very high",
+      "visibleEffect": "Hand on belly, searches and spots food"
+    },
+    {
+      "state": "comforted",
+      "file": "needs_care/comforted.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Player or friend reassures",
+      "visibleEffect": "Tension releases; calm smile"
+    },
+    {
+      "state": "petted",
+      "file": "needs_care/petted_alpha.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Player gently strokes head",
+      "visibleEffect": "Follows hand, closes eyes, smiles"
+    },
+    {
+      "state": "hug_plush",
+      "file": "needs_care/hug_plush.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Grabs a plush for comfort",
+      "visibleEffect": "Hugs plush; worry becomes calm"
+    },
+    {
+      "state": "fall_asleep",
+      "file": "needs_care/fall_asleep.png",
+      "character": "gromo",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Tired and resting place available",
+      "visibleEffect": "Yawns, stretches, settles and closes eyes"
+    },
+    {
+      "state": "sleep_loop",
+      "file": "needs_care/sleep_loop.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Resting",
+      "visibleEffect": "Slow breathing, peaceful still pose"
+    },
+    {
+      "state": "wake_up",
+      "file": "needs_care/wake_up.png",
+      "character": "gromo",
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Rested or hears nearby sound",
+      "visibleEffect": "Opens eyes, yawns, stretches, stands alert"
+    },
+    {
+      "state": "groom",
+      "file": "needs_care/groom.png",
+      "character": "gromo",
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Quiet moment or after activity",
+      "visibleEffect": "Smooths fur, adjusts ear, inspects paw"
+    },
+    {
+      "state": "scratch",
+      "file": "needs_care/scratch.png",
+      "character": "gromo",
+      "frames": 4,
+      "columns": 2,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Short itch",
+      "visibleEffect": "Scratches behind ear and returns to neutral"
+    },
+    {
+      "state": "approach_object",
+      "file": "objects_basket/approach_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Créature remarque un objet qui l’intéresse",
+      "visibleEffect": "Approche puis s’arrête à portée"
+    },
+    {
+      "state": "reach_object",
+      "file": "objects_basket/reach_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Objet à portée et créature intéressée",
+      "visibleEffect": "Tend la main vers l’objet"
+    },
+    {
+      "state": "pickup_object",
+      "file": "objects_basket/pickup_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Main au contact et décision de ramasser",
+      "visibleEffect": "Soulève l’objet du sol et le tient"
+    },
+    {
+      "state": "carry_object",
+      "file": "objects_basket/carry_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Créature tient un objet et se déplace",
+      "visibleEffect": "Marche en gardant l’objet en main"
+    },
+    {
+      "state": "drop_object",
+      "file": "objects_basket/drop_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Objet relâché près d’un emplacement",
+      "visibleEffect": "Pose l’objet au sol et se redresse"
+    },
+    {
+      "state": "push_object",
+      "file": "objects_basket/push_object.png",
+      "character": [
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Chemin bloqué par un objet lourd",
+      "visibleEffect": "Pousse l’objet vers l’avant"
+    },
+    {
+      "state": "pull_object",
+      "file": "objects_basket/pull_object.png",
+      "character": [
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Créature saisit une corde ou poignée",
+      "visibleEffect": "Tire l’objet vers elle"
+    },
+    {
+      "state": "throw_object",
+      "file": "objects_basket/throw_object.png",
+      "character": [
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Geste de lancer du joueur ou décision IA",
+      "visibleEffect": "Relâche le ballon vers la cible"
+    },
+    {
+      "state": "catch_ball",
+      "file": "objects_basket/catch_ball.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Balle arrive à portée",
+      "visibleEffect": "Suit la balle et la bloque dans ses mains"
+    },
+    {
+      "state": "dribble_ball",
+      "file": "objects_basket/dribble_ball.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Créature choisit de jouer au basket",
+      "visibleEffect": "Fait rebondir la balle et la reprend"
+    },
+    {
+      "state": "basket_shot",
+      "file": "objects_basket/basket_shot.png",
+      "character": [
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Tir choisi avec panier dans le champ",
+      "visibleEffect": "Vise, lance et termine en suivi de geste"
+    },
+    {
+      "state": "score_celebration",
+      "file": "objects_basket/score_celebration.png",
+      "character": [
+        "Gromo",
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Ballon traverse le panier",
+      "visibleEffect": "Les deux créatures célèbrent et se font un high-five"
+    },
+    {
+      "state": "miss_shot",
+      "file": "objects_basket/miss_shot.png",
+      "character": [
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Ballon rate le panier",
+      "visibleEffect": "Déception brève puis retour au jeu"
+    },
+    {
+      "state": "open_door",
+      "file": "objects_basket/open_door.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Créature saisit la poignée ou pousse",
+      "visibleEffect": "Ouvre la porte et regarde le passage"
+    },
+    {
+      "state": "pull_lever",
+      "file": "objects_basket/pull_lever.png",
+      "character": [
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Levier accessible et appareil utilisable",
+      "visibleEffect": "Bascule le levier puis le relâche"
+    },
+    {
+      "state": "elevator_board",
+      "file": "objects_basket/elevator_board.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Cabine à l’étage, portes ouvertes",
+      "visibleEffect": "Entre et se place au centre"
+    },
+    {
+      "state": "elevator_travel_exit",
+      "file": "objects_basket/elevator_travel_exit.png",
+      "character": [
+        "Gromo"
+      ],
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Créature à bord et ascenseur démarre",
+      "visibleEffect": "Voyage, arrêt, ouverture et sortie"
+    },
+    {
+      "state": "telescope_observe",
+      "file": "objects_basket/telescope_observe.png",
+      "character": [
+        "Mina"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "Créature ou joueur ajuste la lunette",
+      "visibleEffect": "Observe puis réagit à une cible distante"
+    },
+    {
+      "state": "call_friend",
+      "file": "social_world/call_friend.png",
+      "character": null,
+      "frames": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 8,
+      "trigger": "une créature veut attirer l’attention d’une autre.",
+      "visibleEffect": null
+    },
+    {
+      "state": "wait_for_reply",
+      "file": "social_world/wait_for_reply.png",
+      "character": null,
+      "frames": 4,
+      "columns": 4,
+      "rows": 1,
+      "fps": 8,
+      "trigger": "après un appel ou une invitation.",
+      "visibleEffect": null
+    },
+    {
+      "state": "invite_play",
+      "file": "social_world/invite_play.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une créature est disponible et veut jouer.",
+      "visibleEffect": null
+    },
+    {
+      "state": "follow_friend",
+      "file": "social_world/follow_friend.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une créature accepte de suivre l’autre.",
+      "visibleEffect": null
+    },
+    {
+      "state": "imitate_friend",
+      "file": "social_world/imitate_friend.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une créature observe une action simple et tente de la reproduire.",
+      "visibleEffect": null
+    },
+    {
+      "state": "hand_object_over",
+      "file": "social_world/hand_object_over.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une créature donne un objet à une autre qui accepte.",
+      "visibleEffect": null
+    },
+    {
+      "state": "shared_toy_play",
+      "file": "social_world/shared_toy_play.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "deux créatures s’accordent pour jouer avec le même jouet.",
+      "visibleEffect": null
+    },
+    {
+      "state": "offer_toy",
+      "file": "social_world/offer_toy.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une créature propose un jouet sans forcer l’autre à l’accepter.",
+      "visibleEffect": null
+    },
+    {
+      "state": "praise_friend",
+      "file": "social_world/praise_friend.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une créature réussit une action ou marque un panier.",
+      "visibleEffect": null
+    },
+    {
+      "state": "high_five",
+      "file": "social_world/high_five.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "après une réussite partagée ou une passe réussie.",
+      "visibleEffect": null
+    },
+    {
+      "state": "team_celebrate",
+      "file": "social_world/team_celebrate.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "panier réussi ou objectif coopératif accompli.",
+      "visibleEffect": null
+    },
+    {
+      "state": "comfort_friend",
+      "file": "social_world/comfort_friend.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une créature pleure ou montre de la tristesse et l’autre choisit de la réconforter.",
+      "visibleEffect": null
+    },
+    {
+      "state": "apologize",
+      "file": "social_world/apologize.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "après avoir interrompu le jeu ou pris un objet sans permission.",
+      "visibleEffect": null
+    },
+    {
+      "state": "mild_disagreement",
+      "file": "social_world/mild_disagreement.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "deux créatures veulent le même objet.",
+      "visibleEffect": null
+    },
+    {
+      "state": "ball_game",
+      "file": "social_world/ball_game.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "deux créatures choisissent spontanément le ballon comme jeu.",
+      "visibleEffect": null
+    },
+    {
+      "state": "join_basketball",
+      "file": "social_world/join_basketball.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une troisième créature accepte de rejoindre une partie en cours.",
+      "visibleEffect": null
+    },
+    {
+      "state": "bee_foraging",
+      "file": "social_world/bee_foraging.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une fleur proche est ouverte.  ",
+      "visibleEffect": "l’abeille se pose, butine, puis repart."
+    },
+    {
+      "state": "bee_hive_return",
+      "file": "social_world/bee_hive_return.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le butinage est terminé.  ",
+      "visibleEffect": "l’abeille rentre à la ruche; le stock de miel augmente."
+    },
+    {
+      "state": "butterfly_flower_loop",
+      "file": "social_world/butterfly_flower_loop.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "deux fleurs sont présentes dans la zone.  ",
+      "visibleEffect": "le papillon vole de l’une à l’autre et se pose brièvement."
+    },
+    {
+      "state": "firefly_glow",
+      "file": "social_world/firefly_glow.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "la nuit commence.  ",
+      "visibleEffect": "la luciole émet une lueur rythmée en restant dans son habitat."
+    },
+    {
+      "state": "fish_swim_turn",
+      "file": "social_world/fish_swim_turn.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le poisson nage dans l’aquarium ou le rivage.  ",
+      "visibleEffect": "nage régulière, virage, puis nage dans l’autre sens."
+    },
+    {
+      "state": "bird_land_peck_fly",
+      "file": "social_world/bird_land_peck_fly.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "l’oiseau repère une baie ou une graine.  ",
+      "visibleEffect": "il atterrit, picore, puis s’envole."
+    },
+    {
+      "state": "seed_growth",
+      "file": "social_world/seed_growth.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "une graine plantée reçoit de l’eau et du temps.  ",
+      "visibleEffect": "graine, germe, pousse, plante adulte et fleur."
+    },
+    {
+      "state": "watering_can_pour",
+      "file": "social_world/watering_can_pour.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le joueur incline l’arrosoir au-dessus d’une pousse.  ",
+      "visibleEffect": "l’eau tombe sur la plante et déclenche sa croissance."
+    },
+    {
+      "state": "gear_turn",
+      "file": "social_world/gear_turn.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "un engrenage correctement placé reçoit une impulsion ou une énergie.  ",
+      "visibleEffect": "la roue tourne et entraîne l’engrenage voisin."
+    },
+    {
+      "state": "elevator_travel",
+      "file": "social_world/elevator_travel.png",
+      "character": null,
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le levier ou le bouton est actionné et les portes sont fermées.  ",
+      "visibleEffect": "la cabine monte ou descend entre deux niveaux, s’arrête puis ouvre ses portes."
+    },
+    {
+      "state": "elevator_board_exit",
+      "file": "social_world/elevator_board_exit.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "la cabine est arrêtée, à l’étage de la créature, portes ouvertes.  ",
+      "visibleEffect": "la créature entre, voyage avec la cabine, puis sort à l’arrivée."
+    },
+    {
+      "state": "telescope_observe",
+      "file": "social_world/telescope_observe.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le joueur ou une créature ajuste puis utilise la lunette.  ",
+      "visibleEffect": "la lunette pivote; le cadre d’observation révèle une cible distante."
+    },
+    {
+      "state": "basketball_bounce",
+      "file": "social_world/basketball_bounce.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le ballon est lâché ou touche le sol.  ",
+      "visibleEffect": "il rebondit avec une hauteur décroissante jusqu’à s’immobiliser."
+    },
+    {
+      "state": "hoop_score_reaction",
+      "file": "social_world/hoop_score_reaction.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le ballon traverse le panier.  ",
+      "visibleEffect": "le filet se balance; le score peut s’incrémenter dans l’interface."
+    },
+    {
+      "state": "bell_ring",
+      "file": "social_world/bell_ring.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "le joueur ou une créature frappe la cloche.  ",
+      "visibleEffect": "le battant bouge et les créatures proches tournent la tête vers le son."
+    },
+    {
+      "state": "lamp_attract_insects",
+      "file": "social_world/lamp_attract_insects.png",
+      "character": null,
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "fps": 8,
+      "trigger": "la lampe s’allume la nuit.  ",
+      "visibleEffect": "la lumière éclaire localement et les lucioles s’en approchent."
+    }
+  ]
+}
