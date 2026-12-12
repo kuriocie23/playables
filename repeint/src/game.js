@@ -586,10 +586,14 @@
       ctx.fillStyle = WORLDS[i].paint1; ctx.beginPath(); ctx.arc(lx, ly, lr, 0, Math.PI * 2); ctx.fill();
       if (i === levelIdx) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.stroke(); }
     }
-    const barW = Math.min(130, W * 0.24), barX = (W - barW) / 2 + 24, barY = (hudH - 12) / 2;
+    const barW = Math.min(110, W * 0.2), barX = (W - barW) / 2 + 26, barY = (hudH - 12) / 2;
     roundRect(barX, barY, barW, 12, 6); ctx.fillStyle = 'rgba(255,255,255,0.16)'; ctx.fill();
     const pct = totalPaintable > 0 ? paintedCount / totalPaintable : 0;
     if (pct > 0) { roundRect(barX, barY, Math.max(12, barW * pct), 12, 6); ctx.fillStyle = world.accent; ctx.fill(); }
+    // Score & Combo badge
+    ctx.fillStyle = '#fff'; ctx.font = 'bold 14px sans-serif'; ctx.textAlign = 'left';
+    const mult = Math.min(5, 1 + Math.floor(combo / 5));
+    ctx.fillText(mult > 1 ? `${score} x${mult}` : String(score), barX + barW + 10, hudH * 0.5 + 5);
 
     const bScale = 1 + btnBounce * 0.8;
     btnMute = { x: W - 62, y: hudH / 2, r: 17 }; btnRestart = { x: W - 24, y: hudH / 2, r: 17 };
