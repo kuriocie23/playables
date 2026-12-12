@@ -287,8 +287,8 @@
             if (bn.type === 'speed') hero.speedTimer = 6.0;
             else if (bn.type === 'shot') hero.shotAmmo += 5;
             else if (bn.type === 'shield') hero.shield = true;
-            else if (bn.type === 'freeze') freezeTimer = 4.5;
-            else if (bn.type === 'bomb') for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) paintTile(hero.col + dc, hero.row + dr, true);
+            else if (bn.type === 'freeze') { freezeTimer = 4.5; ripples.push({ x: bn.x + 0.5, y: bn.y + 0.5, r: 0.3, maxR: 6, life: 0.5, color: '#38bdf8' }); }
+            else if (bn.type === 'bomb') { shakeTime = 0.22; shakeMag = 5; ripples.push({ x: bn.x + 0.5, y: bn.y + 0.5, r: 0.3, maxR: 3.5, life: 0.45, color: '#facc15' }); for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) paintTile(hero.col + dc, hero.row + dr, true); }
           }
         }
         if (grid[hero.row][hero.col] === 9 && teleports.length === 2) {
