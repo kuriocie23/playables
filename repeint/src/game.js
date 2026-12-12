@@ -151,23 +151,35 @@
     levelIdx = idx % LEVELS.length;
     const L = LEVELS[levelIdx];
     COLS = L.cols; ROWS = L.rows;
-    grid = L.map.map(r => r.slice());
-    painted = L.map.map(r => r.map(() => false));
-    revertTimers = L.map.map(r => r.map(() => 0));
-    tileAnim = L.map.map(r => r.map(() => 0));
-    tileFlash = L.map.map(r => r.map(() => 0));
+    // In 16:9 landscape, transpose the grid so it fills >= 70% width and >= 90% height!
+    const landscape = W > H;
+    if (landscape) {
+      COLS = L.rows; ROWS = L.cols;
+      grid = Array.from({ length: ROWS }, (_, r) => Array.from({ length: COLS }, (_, c) => L.map[c][r]));
+    } else {
+      grid = L.map.map(r => r.slice());
+    }
+    painted = grid.map(r => r.map(() => false));
+    revertTimers = grid.map(r => r.map(() => 0));
+    tileAnim = grid.map(r => r.map(() => 0));
+    tileFlash = grid.map(r => r.map(() => 0));
     teleports = []; totalPaintable = 0; paintedCount = 0;
     for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
       if (grid[r][c] !== 2) totalPaintable++;
       if (grid[r][c] === 9) teleports.push({ c, r });
     }
-    hero.col = L.heroStart[0]; hero.row = L.heroStart[1];
+    hero.col = landscape ? L.heroStart[1] : L.heroStart[0];
+    hero.row = landscape ? L.heroStart[0] : L.heroStart[1];
     hero.x = hero.col; hero.y = hero.row; hero.fromX = hero.col; hero.fromY = hero.row; hero.toX = hero.col; hero.toY = hero.row;
     hero.moveT = 1; hero.dirX = 0; hero.dirY = -1; hero.nextDirX = 0; hero.nextDirY = 0;
     hero.squash = 0; hero.invuln = 0; hero.smileTimer = 0; hero.speedTimer = 0; hero.shield = false; hero.shotAmmo = 0; hero.shotTimer = 0;
     freezeTimer = 0;
-    enemies = L.enemies.map(e => ({ ...e, fromX: e.x, fromY: e.y, toX: e.x, toY: e.y, moveT: 1, phase: Math.random() * 6, stun: 0 }));
-    bonuses = L.bonuses.map(b => ({ ...b, taken: false, bob: Math.random() * 6 }));
+    enemies = L.enemies.map(e => {
+      const ex = landscape ? e.y : e.x, ey = landscape ? e.x : e.y;
+      const edx = landscape ? e.dy : e.dx, edy = landscape ? e.dx : e.dy;
+      return { ...e, x: ex, y: ey, dx: edx, dy: edy, fromX: ex, fromY: ey, toX: ex, toY: ey, moveT: 1, phase: Math.random() * 6, stun: 0 };
+    });
+    bonuses = L.bonuses.map(b => ({ ...b, x: landscape ? b.y : b.x, y: landscape ? b.x : b.y, taken: false, bob: Math.random() * 6 }));
     bullets = []; particles = []; lives = 3; combo = 0; levelTime = 0; state = 'play'; shakeTime = 0;
     showGhost = levelIdx === 0;
     paintTile(hero.col, hero.row, false);
@@ -469,33 +481,23 @@
     ctx.save();
     if (shakeTime > 0) ctx.translate((Math.random() - 0.5) * 2 * shakeMag, (Math.random() - 0.5) * 2 * shakeMag);
 
-    roundRect(boardX - 10, boardY - 10, boardW + 20, boardH + 20, 20);
-    ctx.fillStyle = 'rgba(15, 20, 40, 0.55)'; ctx.fill();
+    roundRect(boardX - 10, boardY - 10, boardW + 20, boardH + 20, 18);
+    ctx.fillStyle = 'rgba(18, 22, 42, 0.96)'; ctx.fill();
     ctx.strokeStyle = world.accent; ctx.lineWidth = 4; ctx.stroke();
-    roundRect(boardX - 6, boardY - 6, boardW + 12, boardH + 12, 16);
-    ctx.strokeStyle = 'rgba(255,255,255,0.45)'; ctx.lineWidth = 2; ctx.stroke();
 
-    const pad = Math.max(2, cell * 0.06), rad = Math.max(5, cell * 0.18), depth = Math.max(3, cell * 0.09);
+    const pad = 1, rad = Math.max(4, cell * 0.14), depth = Math.max(3, cell * 0.08);
     for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
       const tx = boardX + c * cell + pad, ty = boardY + r * cell + pad, ts = cell - pad * 2;
       const type = grid[r][c], isP = painted[r][c];
       if (type === 2) {
-        if (world.name === 'candy' && drawImg('case_mur', tx, ty, ts, ts)) continue;
-        roundRect(tx, ty + depth, ts, ts, rad); ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fill();
+        roundRect(tx, ty + depth, ts, ts, rad); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
         roundRect(tx, ty, ts, ts, rad);
         const wg = ctx.createLinearGradient(tx, ty, tx, ty + ts); wg.addColorStop(0, world.wall1); wg.addColorStop(1, world.wall2);
         ctx.fillStyle = wg; ctx.fill(); ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 2; ctx.stroke();
       } else {
         const a = tileAnim[r][c] || 1, sc = isP && a < 1 ? 0.76 + 0.24 * Math.sin(a * Math.PI * 0.65) : 1;
         ctx.save(); ctx.translate(tx + ts / 2, ty + ts / 2); ctx.scale(sc, sc);
-        if (world.name === 'candy' && drawImg(isP ? 'case_peinte' : 'case_vide', -ts / 2, -ts / 2, ts, ts)) {
-          if (!isP && totalPaintable - paintedCount <= 10 && Math.floor(globalTime * 8) % 2 === 0) {
-            ctx.fillStyle = 'rgba(255,255,255,0.45)'; roundRect(-ts / 2, -ts / 2, ts, ts, rad); ctx.fill();
-          }
-          if (tileFlash[r][c] > 0) { ctx.fillStyle = `rgba(255,255,255,${(tileFlash[r][c] / 0.3) * 0.65})`; roundRect(-ts / 2, -ts / 2, ts, ts, rad); ctx.fill(); }
-          ctx.restore(); continue;
-        }
-        // 3D side/bottom bevel
+        // 3D side/bottom bevel (square top-down tiles, no isometric gaps)
         roundRect(-ts / 2, -ts / 2 + depth, ts, ts, rad); ctx.fillStyle = isP ? world.paint1 : world.tileSide; ctx.fill();
         roundRect(-ts / 2, -ts / 2, ts, ts, rad);
         if (isP) {
@@ -583,7 +585,7 @@
 
     // Enemies with thick dark outline & drop shadow & distinct shapes
     for (const en of enemies) {
-      const ex = boardX + (en.x + 0.5) * cell, ey = boardY + (en.y + 0.5) * cell, er = cell * 0.42;
+      const ex = boardX + (en.x + 0.5) * cell, ey = boardY + (en.y + 0.5) * cell, er = cell * 0.45;
       ctx.save(); ctx.translate(ex, ey);
       if (en.stun > 0 || freezeTimer > 0) ctx.globalAlpha = 0.6;
       const frame = Math.floor(globalTime * 4) % 2 === 0 ? '1' : '2';
