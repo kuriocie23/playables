@@ -136,7 +136,7 @@
 
   let levelIdx = 0, COLS = 8, ROWS = 10, grid = [], painted = [], revertTimers = [], tileAnim = [], tileFlash = [];
   let totalPaintable = 0, paintedCount = 0, lives = 3, score = 0, combo = 0, levelTime = 0, starsEarned = 3;
-  let state = 'play', shakeTime = 0, shakeMag = 0, showGhost = true, globalTime = 0, teleports = [], freezeTimer = 0;
+  let state = 'play', shakeTime = 0, shakeMag = 0, showGhost = true, globalTime = 0, teleports = [], freezeTimer = 0, bonusSpawnTimer = 18, midSpawned = false;
 
   const hero = {
     col: 3, row: 8, x: 3, y: 8, fromX: 3, fromY: 8, toX: 3, toY: 8,
@@ -292,6 +292,19 @@
     }
     if (state !== 'play') return;
     levelTime += dt;
+    // Dynamic bonus spawning every 18s for long-level variety
+    bonusSpawnTimer -= dt;
+    if (bonusSpawnTimer <= 0) {
+      bonusSpawnTimer = 18;
+      const types = ['bomb', 'speed', 'freeze', 'shot', 'shield'];
+      const rc = Math.floor(Math.random() * COLS), rr = Math.floor(Math.random() * ROWS);
+      if (canWalk(rc, rr)) bonuses.push({ type: types[Math.floor(Math.random() * types.length)], x: rc, y: rr, taken: false, bob: Math.random() * 6 });
+    }
+    // Mid-level enemy reinforcement at 50%
+    if (!midSpawned && paintedCount >= totalPaintable * 0.5) {
+      midSpawned = true;
+      enemies.push({ type: 'bounce', x: 1, y: 1, fromX: 1, fromY: 1, toX: 1, toY: 1, moveT: 1, dx: 1, dy: 1, speed: 3.1, hue: 35, phase: 0, stun: 0 });
+    }
     hero.blinkTimer -= dt;
     if (hero.blinkTimer <= 0) { hero.isBlinking = !hero.isBlinking; hero.blinkTimer = hero.isBlinking ? 0.12 : 2.0 + Math.random() * 2.0; }
     if (hero.invuln > 0) hero.invuln = Math.max(0, hero.invuln - dt);
