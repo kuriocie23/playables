@@ -122,7 +122,7 @@
     squash: 0, blinkTimer: 2, isBlinking: false, invuln: 0, smileTimer: 0,
     speedTimer: 0, shield: false, shotAmmo: 0, shotTimer: 0
   };
-  let enemies = [], bonuses = [], bullets = [], particles = [], trail = [];
+  let enemies = [], bonuses = [], bullets = [], particles = [], trail = [], ripples = [];
   let scenery = Array.from({ length: 18 }, (_, i) => ({ x: Math.random(), y: Math.random(), s: 0.5 + Math.random() * 0.9, v: 0.04 + Math.random() * 0.08, p: i * 1.3 }));
 
   function loadLevel(idx) {
@@ -158,7 +158,7 @@
       paintedCount++; combo++; score += 10 * Math.min(5, 1 + Math.floor(combo / 5));
       hero.smileTimer = 0.6;
       if (grid[r][c] === 8) revertTimers[r][c] = 7.5;
-      if (withFx) { sfxPaint(combo); spawnParticles(c + 0.5, r + 0.5, 12, WORLDS[levelIdx].paint1, '#ffd166'); }
+      if (withFx) { sfxPaint(combo); spawnParticles(c + 0.5, r + 0.5, 12, WORLDS[levelIdx].paint1, '#ffd166'); ripples.push({ x: c + 0.5, y: r + 0.5, r: 0.2, maxR: 1.6, life: 0.35, color: WORLDS[levelIdx].paint2 }); }
       if (paintedCount >= totalPaintable && state === 'play') {
         state = 'win';
         const par = LEVELS[levelIdx].parTime;
@@ -247,6 +247,7 @@
       }
     }
     for (let i = trail.length - 1; i >= 0; i--) { trail[i].life -= dt; if (trail[i].life <= 0) trail.splice(i, 1); }
+    for (let i = ripples.length - 1; i >= 0; i--) { ripples[i].life -= dt; ripples[i].r += dt * 4.2; if (ripples[i].life <= 0) ripples.splice(i, 1); }
     for (let i = particles.length - 1; i >= 0; i--) {
       const p = particles[i]; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 0.92; p.vy *= 0.92; p.life -= p.decay * dt;
       if (p.life <= 0) particles.splice(i, 1);
@@ -487,6 +488,12 @@
 
     ctx.fillStyle = '#38bdf8';
     for (const b of bullets) { ctx.beginPath(); ctx.arc(boardX + b.x * cell, boardY + b.y * cell, cell * 0.16, 0, Math.PI * 2); ctx.fill(); }
+    for (const rp of ripples) {
+      ctx.save(); ctx.globalAlpha = Math.max(0, rp.life / 0.35) * 0.7;
+      ctx.strokeStyle = rp.color; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.arc(boardX + rp.x * cell, boardY + rp.y * cell, rp.r * cell, 0, Math.PI * 2); ctx.stroke();
+      ctx.restore();
+    }
     for (const p of particles) { ctx.globalAlpha = Math.max(0, p.life); ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(boardX + p.x * cell, boardY + p.y * cell, p.size * cell, 0, Math.PI * 2); ctx.fill(); }
     ctx.globalAlpha = 1;
 
