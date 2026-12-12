@@ -57,11 +57,11 @@
 
   // 5 World Themes
   const WORLDS = [
-    { name: 'candy', bg1: '#ff9a9e', bg2: '#fecfef', tileTop: '#f3d5b5', tileSide: '#c89f78', paint1: '#ff4d6d', paint2: '#ff85a1', wall1: '#8b5a2b', wall2: '#5c3a1b', accent: '#ff4d6d' },
-    { name: 'jungle', bg1: '#134e5e', bg2: '#71b280', tileTop: '#7c9070', tileSide: '#4f6246', paint1: '#f59e0b', paint2: '#fbbf24', wall1: '#3f6212', wall2: '#1a2e05', accent: '#22c55e' },
-    { name: 'ice', bg1: '#1e3c72', bg2: '#a1c4fd', tileTop: '#bae6fd', tileSide: '#0284c7', paint1: '#06b6d4', paint2: '#67e8f9', wall1: '#38bdf8', wall2: '#0369a1', accent: '#38bdf8' },
-    { name: 'lava', bg1: '#2b0909', bg2: '#8a1c1c', tileTop: '#57534e', tileSide: '#292524', paint1: '#f97316', paint2: '#facc15', wall1: '#44403c', wall2: '#1c1917', accent: '#f97316' },
-    { name: 'space', bg1: '#0f0c29', bg2: '#302b63', tileTop: '#94a3b8', tileSide: '#475569', paint1: '#c026d3', paint2: '#e879f9', wall1: '#334155', wall2: '#0f172a', accent: '#d946ef' }
+    { name: 'candy', bg1: '#ff7eb3', bg2: '#ffd3e0', hudBg: '#ff4d88', tileTop: '#f3d5b5', tileSide: '#c89f78', paint1: '#ff2e63', paint2: '#ff7597', wall1: '#8b5a2b', wall2: '#5c3a1b', accent: '#ffe600' },
+    { name: 'jungle', bg1: '#134e5e', bg2: '#71b280', hudBg: '#14532d', tileTop: '#7c9070', tileSide: '#4f6246', paint1: '#f59e0b', paint2: '#fbbf24', wall1: '#3f6212', wall2: '#1a2e05', accent: '#4ade80' },
+    { name: 'ice', bg1: '#1e3c72', bg2: '#a1c4fd', hudBg: '#0369a1', tileTop: '#bae6fd', tileSide: '#0284c7', paint1: '#06b6d4', paint2: '#67e8f9', wall1: '#38bdf8', wall2: '#0369a1', accent: '#e0f2fe' },
+    { name: 'lava', bg1: '#2b0909', bg2: '#8a1c1c', hudBg: '#7f1d1d', tileTop: '#57534e', tileSide: '#292524', paint1: '#f97316', paint2: '#facc15', wall1: '#44403c', wall2: '#1c1917', accent: '#facc15' },
+    { name: 'space', bg1: '#0f0c29', bg2: '#302b63', hudBg: '#312e81', tileTop: '#94a3b8', tileSide: '#475569', paint1: '#c026d3', paint2: '#e879f9', wall1: '#334155', wall2: '#0f172a', accent: '#f0abfc' }
   ];
 
   const LEVELS = [
@@ -524,8 +524,9 @@
     }
     ctx.restore();
 
-    // HUD
-    ctx.fillStyle = 'rgba(10, 14, 30, 0.82)'; ctx.fillRect(0, 0, W, hudH);
+    // HUD (world-themed, no black bar)
+    ctx.fillStyle = world.hudBg; ctx.fillRect(0, 0, W, hudH);
+    ctx.fillStyle = 'rgba(255,255,255,0.22)'; ctx.fillRect(0, hudH - 3, W, 3);
     for (let i = 0; i < 3; i++) drawHeart(24 + i * 26, hudH * 0.5, 20, i < lives);
     const barW = Math.min(160, W * 0.3), barX = (W - barW) / 2, barY = (hudH - 12) / 2;
     roundRect(barX, barY, barW, 12, 6); ctx.fillStyle = 'rgba(255,255,255,0.16)'; ctx.fill();
