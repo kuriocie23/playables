@@ -1,0 +1,388 @@
+{
+  "version": "0.5",
+  "category": "objects_basket",
+  "asset_count": 18,
+  "assets": [
+    {
+      "state": "approach_object",
+      "file": "approach_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "pomme"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Créature remarque un objet qui l’intéresse",
+      "visible_result": "Approche puis s’arrête à portée"
+    },
+    {
+      "state": "reach_object",
+      "file": "reach_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "pomme"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Objet à portée et créature intéressée",
+      "visible_result": "Tend la main vers l’objet"
+    },
+    {
+      "state": "pickup_object",
+      "file": "pickup_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "pomme"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Main au contact et décision de ramasser",
+      "visible_result": "Soulève l’objet du sol et le tient"
+    },
+    {
+      "state": "carry_object",
+      "file": "carry_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "pomme"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Créature tient un objet et se déplace",
+      "visible_result": "Marche en gardant l’objet en main"
+    },
+    {
+      "state": "drop_object",
+      "file": "drop_object.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "pomme"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Objet relâché près d’un emplacement",
+      "visible_result": "Pose l’objet au sol et se redresse"
+    },
+    {
+      "state": "push_object",
+      "file": "push_object.png",
+      "character": [
+        "Mina"
+      ],
+      "objects": [
+        "citrouille"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Chemin bloqué par un objet lourd",
+      "visible_result": "Pousse l’objet vers l’avant"
+    },
+    {
+      "state": "pull_object",
+      "file": "pull_object.png",
+      "character": [
+        "Mina"
+      ],
+      "objects": [
+        "corde"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Créature saisit une corde ou poignée",
+      "visible_result": "Tire l’objet vers elle"
+    },
+    {
+      "state": "throw_object",
+      "file": "throw_object.png",
+      "character": [
+        "Mina"
+      ],
+      "objects": [
+        "ballon"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Geste de lancer du joueur ou décision IA",
+      "visible_result": "Relâche le ballon vers la cible"
+    },
+    {
+      "state": "catch_ball",
+      "file": "catch_ball.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "ballon"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Balle arrive à portée",
+      "visible_result": "Suit la balle et la bloque dans ses mains"
+    },
+    {
+      "state": "dribble_ball",
+      "file": "dribble_ball.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "ballon"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Créature choisit de jouer au basket",
+      "visible_result": "Fait rebondir la balle et la reprend"
+    },
+    {
+      "state": "basket_shot",
+      "file": "basket_shot.png",
+      "character": [
+        "Mina"
+      ],
+      "objects": [
+        "ballon",
+        "panier"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Tir choisi avec panier dans le champ",
+      "visible_result": "Vise, lance et termine en suivi de geste"
+    },
+    {
+      "state": "score_celebration",
+      "file": "score_celebration.png",
+      "character": [
+        "Gromo",
+        "Mina"
+      ],
+      "objects": [
+        "ballon",
+        "panier"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Ballon traverse le panier",
+      "visible_result": "Les deux créatures célèbrent et se font un high-five"
+    },
+    {
+      "state": "miss_shot",
+      "file": "miss_shot.png",
+      "character": [
+        "Mina"
+      ],
+      "objects": [
+        "ballon"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Ballon rate le panier",
+      "visible_result": "Déception brève puis retour au jeu"
+    },
+    {
+      "state": "open_door",
+      "file": "open_door.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "porte"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Créature saisit la poignée ou pousse",
+      "visible_result": "Ouvre la porte et regarde le passage"
+    },
+    {
+      "state": "pull_lever",
+      "file": "pull_lever.png",
+      "character": [
+        "Mina"
+      ],
+      "objects": [
+        "levier"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Levier accessible et appareil utilisable",
+      "visible_result": "Bascule le levier puis le relâche"
+    },
+    {
+      "state": "elevator_board",
+      "file": "elevator_board.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "cabine_ascenseur"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Cabine à l’étage, portes ouvertes",
+      "visible_result": "Entre et se place au centre"
+    },
+    {
+      "state": "elevator_travel_exit",
+      "file": "elevator_travel_exit.png",
+      "character": [
+        "Gromo"
+      ],
+      "objects": [
+        "cabine_ascenseur"
+      ],
+      "frames": 8,
+      "columns": 4,
+      "rows": 2,
+      "frame_width": 443.5,
+      "frame_height": 443.5,
+      "fps": 8,
+      "loop": false,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Créature à bord et ascenseur démarre",
+      "visible_result": "Voyage, arrêt, ouverture et sortie"
+    },
+    {
+      "state": "telescope_observe",
+      "file": "telescope_observe.png",
+      "character": [
+        "Mina"
+      ],
+      "objects": [
+        "lunette"
+      ],
+      "frames": 6,
+      "columns": 3,
+      "rows": 2,
+      "frame_width": 512,
+      "frame_height": 512,
+      "fps": 8,
+      "loop": true,
+      "frame_order": "row-major",
+      "transparent_background": true,
+      "trigger": "Créature ou joueur ajuste la lunette",
+      "visible_result": "Observe puis réagit à une cible distante"
+    }
+  ]
+}
