@@ -166,6 +166,7 @@
         score += starsEarned * 500 + lives * 250;
         sfxWin(); spawnParticles(hero.x + 0.5, hero.y + 0.5, 45, '#06d6a0', '#ffd166');
         if (yt && yt.engagement) yt.engagement.sendScore({ value: score }).catch(() => {});
+        try { const sv = JSON.parse(localStorage.getItem('rp_stars') || '{}'); sv[levelIdx] = Math.max(sv[levelIdx] || 0, starsEarned); localStorage.setItem('rp_stars', JSON.stringify(sv)); if (yt && yt.game && yt.game.saveData) yt.game.saveData(JSON.stringify(sv)).catch(() => {}); } catch (_) {}
       }
     } else if (grid[r][c] === 8) revertTimers[r][c] = 7.5;
   }
