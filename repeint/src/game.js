@@ -252,6 +252,11 @@
       const p = particles[i]; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 0.92; p.vy *= 0.92; p.life -= p.decay * dt;
       if (p.life <= 0) particles.splice(i, 1);
     }
+    if (state === 'win') {
+      if (Math.random() < 0.14) {
+        spawnParticles(Math.random() * COLS, Math.random() * ROWS * 0.7, 14, WORLDS[levelIdx].paint2, '#fde047');
+      }
+    }
     if (state !== 'play') return;
     levelTime += dt;
     hero.blinkTimer -= dt;
@@ -591,7 +596,14 @@
     if (state !== 'play') {
       ctx.fillStyle = 'rgba(10, 12, 24, 0.72)'; ctx.fillRect(0, 0, W, H);
       const cx = W / 2, cy = H / 2;
-      if (state === 'win') for (let i = 0; i < 3; i++) drawStar(cx + (i - 1) * 44, cy - 44, 18, i < starsEarned);
+      if (state === 'win') {
+        for (let i = 0; i < 3; i++) {
+          const drop = Math.sin(globalTime * 4 + i) * 4;
+          drawStar(cx + (i - 1) * 48, cy - 46 + drop, 20, i < starsEarned);
+        }
+        ctx.fillStyle = '#fff'; ctx.font = 'bold 26px sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText(String(score), cx, cy + 2);
+      }
       btnNext = { x: cx - 70, y: cy + 20, w: 140, h: 54 };
       roundRect(btnNext.x, btnNext.y, btnNext.w, btnNext.h, 27); ctx.fillStyle = state === 'win' ? '#06d6a0' : '#ffd166'; ctx.fill();
       ctx.fillStyle = '#141829'; ctx.beginPath();
