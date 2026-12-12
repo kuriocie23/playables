@@ -360,11 +360,30 @@
   }
 
   function drawScenery(world) {
+    if (world.name === 'candy') {
+      // Distant pastel hills
+      ctx.save(); ctx.fillStyle = 'rgba(255,255,255,0.18)';
+      ctx.beginPath(); ctx.moveTo(0, H);
+      for (let x = 0; x <= W; x += 20) ctx.lineTo(x, H * 0.78 + Math.sin(x * 0.01 + globalTime * 0.5) * 18);
+      ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
+      ctx.restore();
+    }
     for (const s of scenery) {
       const sx = s.x * W, sy = s.y * H, sz = 16 * s.s;
-      ctx.save(); ctx.translate(sx, sy); ctx.globalAlpha = 0.28;
+      ctx.save(); ctx.translate(sx, sy); ctx.globalAlpha = 0.45;
       if (world.name === 'candy') {
-        ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(0, 0, sz, 0, Math.PI * 2); ctx.arc(sz * 0.8, 0, sz * 0.7, 0, Math.PI * 2); ctx.fill();
+        if (Math.floor(s.p) % 3 === 0) {
+          // Swirl lollipop
+          ctx.fillStyle = '#fff'; ctx.fillRect(-2, 0, 4, sz * 1.4);
+          ctx.fillStyle = '#ff2e63'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.75, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = '#fff'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(0, 0, sz * 0.42, 0, Math.PI * 1.5); ctx.stroke();
+        } else if (Math.floor(s.p) % 3 === 1) {
+          // Falling wrapped candy
+          ctx.rotate(globalTime + s.p); ctx.fillStyle = '#fde047';
+          ctx.beginPath(); ctx.ellipse(0, 0, sz * 0.65, sz * 0.4, 0, 0, Math.PI * 2); ctx.fill();
+        } else {
+          ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(0, 0, sz, 0, Math.PI * 2); ctx.arc(sz * 0.8, 0, sz * 0.7, 0, Math.PI * 2); ctx.fill();
+        }
       } else if (world.name === 'jungle') {
         ctx.rotate(Math.sin(globalTime * 2 + s.p) * 0.4); ctx.fillStyle = '#a3e635';
         ctx.beginPath(); ctx.ellipse(0, 0, sz * 0.9, sz * 0.4, 0, 0, Math.PI * 2); ctx.fill();
