@@ -387,13 +387,21 @@
         }
       } else if (world.name === 'jungle') {
         ctx.rotate(Math.sin(globalTime * 2 + s.p) * 0.4); ctx.fillStyle = '#a3e635';
-        ctx.beginPath(); ctx.ellipse(0, 0, sz * 0.9, sz * 0.4, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(0, 0, sz * 1.1, sz * 0.45, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#15803d'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(-sz, 0); ctx.lineTo(sz, 0); ctx.stroke();
       } else if (world.name === 'ice') {
-        ctx.fillStyle = '#e0f2fe'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.35, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#e0f2fe'; ctx.lineWidth = 2;
+        for (let k = 0; k < 3; k++) { ctx.rotate(Math.PI / 3); ctx.beginPath(); ctx.moveTo(-sz * 0.5, 0); ctx.lineTo(sz * 0.5, 0); ctx.stroke(); }
       } else if (world.name === 'lava') {
-        ctx.fillStyle = '#fb923c'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.3, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#fb923c'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.35, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#fde047'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.16, 0, Math.PI * 2); ctx.fill();
       } else {
-        ctx.fillStyle = '#fde047'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.22, 0, Math.PI * 2); ctx.fill();
+        if (Math.floor(s.p) % 4 === 0) {
+          ctx.fillStyle = '#a855f7'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.6, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = '#f0abfc'; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(0, 0, sz * 1.1, sz * 0.3, -0.3, 0, Math.PI * 2); ctx.stroke();
+        } else {
+          ctx.fillStyle = '#fde047'; ctx.beginPath(); ctx.arc(0, 0, sz * 0.24, 0, Math.PI * 2); ctx.fill();
+        }
       }
       ctx.restore();
     }
