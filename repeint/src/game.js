@@ -194,10 +194,15 @@
       if (grid[r][c] === 8) revertTimers[r][c] = 7.5;
       if (withFx) {
         sfxPaint(combo);
+        if (paintedCount % 15 === 0) hero.shotAmmo = Math.min(8, hero.shotAmmo + 1);
         spawnParticles(c + 0.5, r + 0.5, 12, WORLDS[levelIdx].paint1, '#ffd166');
         ripples.push({ x: c + 0.5, y: r + 0.5, r: 0.2, maxR: 1.6, life: 0.35, color: WORLDS[levelIdx].paint2 });
         const mult = Math.min(5, 1 + Math.floor(combo / 5));
         if (mult > 1 && combo % 5 === 0) floatTexts.push({ x: c + 0.5, y: r + 0.2, text: `x${mult}`, life: 0.7 });
+        if (paintedCount === Math.floor(totalPaintable * 0.9)) {
+          floatTexts.push({ x: COLS / 2, y: ROWS / 2, text: '90% RUSH!', life: 1.2 });
+          sfxBonus();
+        }
       }
       if (paintedCount >= totalPaintable && state === 'play') {
         state = 'win';
@@ -304,18 +309,21 @@
     }
     if (state !== 'play') return;
     levelTime += dt;
-    // Dynamic bonus spawning every 18s for long-level variety
+    // Dynamic bonus spawning every 15s (cross, rain, freeze, speed, shield, life)
     bonusSpawnTimer -= dt;
     if (bonusSpawnTimer <= 0) {
-      bonusSpawnTimer = 18;
-      const types = ['bomb', 'speed', 'freeze', 'shot', 'shield'];
+      bonusSpawnTimer = 15;
+      const types = ['cross', 'rain', 'freeze', 'speed', 'shield', 'life'];
       const rc = Math.floor(Math.random() * COLS), rr = Math.floor(Math.random() * ROWS);
-      if (canWalk(rc, rr)) bonuses.push({ type: types[Math.floor(Math.random() * types.length)], x: rc, y: rr, taken: false, bob: Math.random() * 6 });
+      if (canWalk(rc, rr)) bonuses.push({ type: types[Math.floor(Math.random() * types.length)], x: rc, y: rr, taken: false, bob: Math.random() * 6, ttl: 12 });
     }
-    // Mid-level enemy reinforcement at 50%
+    for (let i = bonuses.length - 1; i >= 0; i--) {
+      if (bonuses[i].ttl !== undefined) { bonuses[i].ttl -= dt; if (bonuses[i].ttl <= 0) bonuses.splice(i, 1); }
+    }
+    // Mid-level enemy reinforcement at 50% (unpainter!)
     if (!midSpawned && paintedCount >= totalPaintable * 0.5) {
       midSpawned = true;
-      enemies.push({ type: 'bounce', x: 1, y: 1, fromX: 1, fromY: 1, toX: 1, toY: 1, moveT: 1, dx: 1, dy: 1, speed: 3.1, hue: 35, phase: 0, stun: 0 });
+      enemies.push({ type: 'unpainter', x: 1, y: 1, fromX: 1, fromY: 1, toX: 1, toY: 1, moveT: 1, dx: 1, dy: 0, speed: 2.8, hue: 195, phase: 0, stun: 0 });
     }
     hero.blinkTimer -= dt;
     if (hero.blinkTimer <= 0) { hero.isBlinking = !hero.isBlinking; hero.blinkTimer = hero.isBlinking ? 0.12 : 2.0 + Math.random() * 2.0; }
@@ -350,6 +358,17 @@
             if (bn.type === 'speed') hero.speedTimer = 6.0;
             else if (bn.type === 'shot') hero.shotAmmo += 5;
             else if (bn.type === 'shield') hero.shield = true;
+            else if (bn.type === 'life') lives = Math.min(3, lives + 1);
+            else if (bn.type === 'cross') {
+              for (let cc = 0; cc < COLS; cc++) paintTile(cc, hero.row, true);
+              for (let rr = 0; rr < ROWS; rr++) paintTile(hero.col, rr, true);
+            } else if (bn.type === 'rain') {
+              let left = 10;
+              for (let k = 0; k < 60 && left > 0; k++) {
+                const rc = Math.floor(Math.random() * COLS), rr = Math.floor(Math.random() * ROWS);
+                if (canWalk(rc, rr) && !painted[rr][rc]) { paintTile(rc, rr, true); left--; }
+              }
+            }
             else if (bn.type === 'freeze') { freezeTimer = 4.5; ripples.push({ x: bn.x + 0.5, y: bn.y + 0.5, r: 0.3, maxR: 6, life: 0.5, color: '#38bdf8' }); }
             else if (bn.type === 'bomb') { shakeTime = 0.22; shakeMag = 5; ripples.push({ x: bn.x + 0.5, y: bn.y + 0.5, r: 0.3, maxR: 3.5, life: 0.45, color: '#facc15' }); for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) paintTile(hero.col + dc, hero.row + dr, true); }
           }
@@ -395,6 +414,12 @@
         if (canWalk(en.fromX + en.dx, en.fromY + en.dy)) { en.toX = en.fromX + en.dx; en.toY = en.fromY + en.dy; }
       }
       en.x = en.fromX + (en.toX - en.fromX) * en.moveT; en.y = en.fromY + (en.toY - en.fromY) * en.moveT;
+      if (en.type === 'unpainter') {
+        const ec = Math.round(en.x), er = Math.round(en.y);
+        if (ec >= 0 && ec < COLS && er >= 0 && er < ROWS && painted[er][ec]) {
+          painted[er][ec] = false; paintedCount--;
+        }
+      }
       if (hero.invuln <= 0 && Math.hypot(en.x - hero.x, en.y - hero.y) < 0.62) {
         if (hero.shield) { hero.shield = false; hero.invuln = 1.2; sfxBonus(); spawnParticles(hero.x + 0.5, hero.y + 0.5, 18, '#38bdf8', '#ffffff'); }
         else { lives--; hero.invuln = 1.6; shakeTime = 0.35; shakeMag = 9; combo = 0; sfxHit(); spawnParticles(hero.x + 0.5, hero.y + 0.5, 22, '#ff0055', '#ffffff'); if (lives <= 0) { state = 'lose'; sfxLose(); } }
