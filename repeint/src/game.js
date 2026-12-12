@@ -435,8 +435,8 @@
     ctx.save(); ctx.translate(cx, cy); ctx.beginPath();
     ctx.moveTo(0, size * 0.35); ctx.bezierCurveTo(-size * 0.6, -size * 0.25, -size * 0.5, -size * 0.75, 0, -size * 0.35);
     ctx.bezierCurveTo(size * 0.5, -size * 0.75, size * 0.6, -size * 0.25, 0, size * 0.35); ctx.closePath();
-    ctx.fillStyle = filled ? '#ff4d6d' : 'rgba(255,255,255,0.22)'; ctx.fill();
-    ctx.strokeStyle = '#1e1b4b'; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
+    ctx.fillStyle = filled ? '#fde047' : 'rgba(15,23,42,0.45)'; ctx.fill();
+    ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 2.5; ctx.stroke(); ctx.restore();
   }
   function drawStar(cx, cy, r, filled) {
     ctx.save(); ctx.translate(cx, cy); ctx.beginPath();
@@ -720,7 +720,8 @@
     // Score & Combo badge
     ctx.fillStyle = '#fff'; ctx.font = 'bold 14px sans-serif'; ctx.textAlign = 'left';
     const mult = Math.min(5, 1 + Math.floor(combo / 5));
-    ctx.fillText(`${score}${mult > 1 ? ' x' + mult : ''}  ${levelTime.toFixed(0)}s`, barX + barW + 10, hudH * 0.5 + 5);
+    const rem = Math.max(0, Math.ceil(LEVELS[levelIdx].parTime - levelTime));
+    ctx.fillText(`${score}${mult > 1 ? ' x' + mult : ''}  ⏱${rem}s`, barX + barW + 10, hudH * 0.5 + 5);
 
     const bScale = 1 + btnBounce * 0.8;
     btnMute = { x: W - 62, y: hudH / 2, r: 17 }; btnRestart = { x: W - 24, y: hudH / 2, r: 17 };
