@@ -122,7 +122,7 @@
     squash: 0, blinkTimer: 2, isBlinking: false, invuln: 0, smileTimer: 0,
     speedTimer: 0, shield: false, shotAmmo: 0, shotTimer: 0
   };
-  let enemies = [], bonuses = [], bullets = [], particles = [];
+  let enemies = [], bonuses = [], bullets = [], particles = [], trail = [];
   let scenery = Array.from({ length: 18 }, (_, i) => ({ x: Math.random(), y: Math.random(), s: 0.5 + Math.random() * 0.9, v: 0.04 + Math.random() * 0.08, p: i * 1.3 }));
 
   function loadLevel(idx) {
@@ -246,6 +246,7 @@
         if (revertTimers[r][c] <= 0) { painted[r][c] = false; paintedCount--; spawnParticles(c + 0.5, r + 0.5, 6, '#9ca3af', '#6b7280'); }
       }
     }
+    for (let i = trail.length - 1; i >= 0; i--) { trail[i].life -= dt; if (trail[i].life <= 0) trail.splice(i, 1); }
     for (let i = particles.length - 1; i >= 0; i--) {
       const p = particles[i]; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 0.92; p.vy *= 0.92; p.life -= p.decay * dt;
       if (p.life <= 0) particles.splice(i, 1);
@@ -276,6 +277,7 @@
     if (hero.moveT < 1) {
       hero.moveT = Math.min(1, hero.moveT + dt * spd);
       hero.x = hero.fromX + (hero.toX - hero.fromX) * hero.moveT; hero.y = hero.fromY + (hero.toY - hero.fromY) * hero.moveT;
+      trail.push({ x: hero.x + 0.5, y: hero.y + 0.5, life: 0.45, color: WORLDS[levelIdx].paint1 });
       if (hero.moveT >= 1) {
         hero.col = hero.toX; hero.row = hero.toY; paintTile(hero.col, hero.row, true);
         for (const bn of bonuses) {
@@ -487,10 +489,16 @@
       ctx.restore();
     }
 
+    for (const t of trail) {
+      ctx.globalAlpha = (t.life / 0.45) * 0.5;
+      ctx.fillStyle = t.color;
+      ctx.beginPath(); ctx.arc(boardX + t.x * cell, boardY + t.y * cell, cell * 0.25 * (t.life / 0.45), 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
     // Hero with thick outline, shadow, breathing, smile/fear
     if (hero.invuln <= 0 || Math.floor(hero.invuln * 12) % 2 === 0) {
       const danceY = state === 'win' ? Math.abs(Math.sin(globalTime * 10)) * -cell * 0.3 : 0;
-      const hx = boardX + (hero.x + 0.5) * cell, hy = boardY + (hero.y + 0.5) * cell + danceY, hr = cell * 0.42;
+      const hx = boardX + (hero.x + 0.5) * cell, hy = boardY + (hero.y + 0.5) * cell + danceY, hr = cell * 0.45;
       const breath = 1 + Math.sin(globalTime * 5) * 0.04, sq = Math.sin(hero.squash * Math.PI) * 0.22;
       const nearEnemy = enemies.some(e => Math.hypot(e.x - hero.x, e.y - hero.y) < 2.2);
       ctx.save(); ctx.translate(hx, hy);
