@@ -47,6 +47,28 @@
   const canvas = document.getElementById('c');
   const ctx = canvas.getContext('2d');
   let W = 0, H = 0, DPR = 1;
+
+  // --- Preload Candy World WebP Assets ---
+  const ASSETS = {};
+  const ASSET_NAMES = [
+    'bonus_bombe','bonus_bouclier','bonus_canon','bonus_eclair','bonus_flocon',
+    'case_fleche','case_fragile','case_glace','case_mur','case_peinte','case_teleporteur','case_vide',
+    'decor_devant_paysage','decor_devant_portrait','decor_fond_paysage','decor_fond_portrait','decor_milieu_paysage','decor_milieu_portrait',
+    'effet_confettis','effet_eclaboussure','effet_etincelles',
+    'ennemi_piquant_1','ennemi_piquant_2','ennemi_rebond_1','ennemi_rebond_2','ennemi_reglisse_1','ennemi_reglisse_2',
+    'heros_cligne','heros_ecrase','heros_glisse_droite','heros_glisse_haut','heros_joie','heros_peur','heros_repos','heros_victoire',
+    'ui_barre_progression','ui_bouton_rejouer','ui_bouton_son','ui_cadre_grille','ui_coeur_plein','ui_coeur_vide','ui_etoile_pleine','ui_etoile_vide'
+  ];
+  for (const name of ASSET_NAMES) {
+    const img = new Image();
+    img.src = `assets/bonbons/${name}.webp`;
+    ASSETS[name] = img;
+  }
+  function drawImg(name, x, y, w, h) {
+    const img = ASSETS[name];
+    if (img && img.complete && img.naturalWidth > 0) { ctx.drawImage(img, x, y, w, h); return true; }
+    return false;
+  }
   function resize() {
     DPR = Math.min(window.devicePixelRatio || 1, 2);
     W = window.innerWidth; H = window.innerHeight;
@@ -371,12 +393,12 @@
 
   function drawScenery(world) {
     if (world.name === 'candy') {
-      // Distant pastel hills
-      ctx.save(); ctx.fillStyle = 'rgba(255,255,255,0.18)';
-      ctx.beginPath(); ctx.moveTo(0, H);
-      for (let x = 0; x <= W; x += 20) ctx.lineTo(x, H * 0.78 + Math.sin(x * 0.01 + globalTime * 0.5) * 18);
-      ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
-      ctx.restore();
+      const suf = W > H ? 'paysage' : 'portrait';
+      const p1 = (globalTime * 12) % W, p2 = (globalTime * 26) % W, p3 = (globalTime * 44) % W;
+      if (drawImg(`decor_fond_${suf}`, -p1, 0, W, H)) drawImg(`decor_fond_${suf}`, W - p1, 0, W, H);
+      if (drawImg(`decor_milieu_${suf}`, -p2, 0, W, H)) drawImg(`decor_milieu_${suf}`, W - p2, 0, W, H);
+      if (drawImg(`decor_devant_${suf}`, -p3, 0, W, H)) drawImg(`decor_devant_${suf}`, W - p3, 0, W, H);
+      return;
     }
     for (const s of scenery) {
       const sx = s.x * W, sy = s.y * H, sz = 16 * s.s;
@@ -438,6 +460,7 @@
       const tx = boardX + c * cell + pad, ty = boardY + r * cell + pad, ts = cell - pad * 2;
       const type = grid[r][c], isP = painted[r][c];
       if (type === 2) {
+        if (world.name === 'candy' && drawImg('case_mur', tx, ty, ts, ts)) continue;
         roundRect(tx, ty + depth, ts, ts, rad); ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fill();
         roundRect(tx, ty, ts, ts, rad);
         const wg = ctx.createLinearGradient(tx, ty, tx, ty + ts); wg.addColorStop(0, world.wall1); wg.addColorStop(1, world.wall2);
@@ -445,6 +468,10 @@
       } else {
         const a = tileAnim[r][c] || 1, sc = isP && a < 1 ? 0.76 + 0.24 * Math.sin(a * Math.PI * 0.65) : 1;
         ctx.save(); ctx.translate(tx + ts / 2, ty + ts / 2); ctx.scale(sc, sc);
+        if (world.name === 'candy' && drawImg(isP ? 'case_peinte' : 'case_vide', -ts / 2, -ts / 2, ts, ts)) {
+          if (tileFlash[r][c] > 0) { ctx.fillStyle = `rgba(255,255,255,${(tileFlash[r][c] / 0.3) * 0.65})`; roundRect(-ts / 2, -ts / 2, ts, ts, rad); ctx.fill(); }
+          ctx.restore(); continue;
+        }
         // 3D side/bottom bevel
         roundRect(-ts / 2, -ts / 2 + depth, ts, ts, rad); ctx.fillStyle = isP ? world.paint1 : world.tileSide; ctx.fill();
         roundRect(-ts / 2, -ts / 2, ts, ts, rad);
@@ -485,6 +512,8 @@
       if (bn.taken) continue;
       const bx = boardX + (bn.x + 0.5) * cell, by = boardY + (bn.y + 0.5) * cell + Math.sin(globalTime * 5 + bn.bob) * 3, br = cell * 0.34;
       ctx.save(); ctx.translate(bx, by);
+      const bMap = { bomb: 'bonus_bombe', speed: 'bonus_eclair', freeze: 'bonus_flocon', shot: 'bonus_canon', shield: 'bonus_bouclier' };
+      if (world.name === 'candy' && drawImg(bMap[bn.type], -br * 1.15, -br * 1.15, br * 2.3, br * 2.3)) { ctx.restore(); continue; }
       ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.beginPath(); ctx.ellipse(0, br * 0.85, br * 0.7, br * 0.25, 0, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = bn.type === 'bomb' ? '#1e293b' : bn.type === 'speed' ? '#f59e0b' : bn.type === 'freeze' ? '#38bdf8' : bn.type === 'shot' ? '#0ea5e9' : '#10b981';
       ctx.beginPath(); ctx.arc(0, 0, br, 0, Math.PI * 2); ctx.fill();
@@ -526,6 +555,9 @@
       const ex = boardX + (en.x + 0.5) * cell, ey = boardY + (en.y + 0.5) * cell, er = cell * 0.42;
       ctx.save(); ctx.translate(ex, ey);
       if (en.stun > 0 || freezeTimer > 0) ctx.globalAlpha = 0.6;
+      const frame = Math.floor(globalTime * 4) % 2 === 0 ? '1' : '2';
+      const eSprite = en.type === 'patrol' ? `ennemi_piquant_${frame}` : en.type === 'bounce' ? `ennemi_rebond_${frame}` : `ennemi_reglisse_${frame}`;
+      if (world.name === 'candy' && drawImg(eSprite, -er * 1.1, -er * 1.1, er * 2.2, er * 2.2)) { ctx.restore(); continue; }
       ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, er * 0.8, er * 0.75, er * 0.25, 0, 0, Math.PI * 2); ctx.fill();
       if (en.type === 'bounce') {
         // Winged diamond bouncer
@@ -577,6 +609,11 @@
       ctx.save(); ctx.translate(hx, hy);
       ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, hr * 0.82, hr * 0.8, hr * 0.26, 0, 0, Math.PI * 2); ctx.fill();
       ctx.scale((hero.dirX !== 0 ? 1 + sq : 1 - sq) * breath, (hero.dirY !== 0 ? 1 + sq : 1 - sq) * breath);
+      if (world.name === 'candy') {
+        const hSprite = state === 'win' ? 'heros_victoire' : nearEnemy ? 'heros_peur' : hero.isBlinking ? 'heros_cligne' : hero.squash > 0.3 ? 'heros_ecrase' : hero.smileTimer > 0 ? 'heros_joie' : 'heros_repos';
+        if (drawImg(hSprite, -hr * 1.15, -hr * 1.15, hr * 2.3, hr * 2.3)) { ctx.restore(); }
+      }
+      if (world.name !== 'candy' || !ASSETS['heros_repos']?.complete) {
       if (hero.shield) { ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, hr * 1.2, 0, Math.PI * 2); ctx.stroke(); }
       const hg = ctx.createRadialGradient(-hr * 0.3, -hr * 0.3, hr * 0.1, 0, 0, hr);
       hg.addColorStop(0, '#34d399'); hg.addColorStop(1, '#059669');
@@ -597,6 +634,7 @@
         ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.arc(0, hr * 0.18, hr * 0.22, 0.2, Math.PI - 0.2); ctx.stroke();
       }
       ctx.restore();
+      }
     }
 
     if (showGhost && state === 'play') {
