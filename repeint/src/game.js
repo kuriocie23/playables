@@ -497,7 +497,12 @@
       } else if (bn.type === 'shield') {
         ctx.beginPath(); ctx.moveTo(-br * 0.35, -br * 0.35); ctx.lineTo(br * 0.35, -br * 0.35); ctx.lineTo(0, br * 0.45); ctx.closePath(); ctx.stroke();
       } else {
-        ctx.beginPath(); ctx.moveTo(-br * 0.4, 0); ctx.lineTo(br * 0.4, 0); ctx.moveTo(0, -br * 0.4); ctx.lineTo(0, br * 0.4); ctx.stroke();
+        // 6-branch snowflake
+        for (let k = 0; k < 3; k++) {
+          ctx.save(); ctx.rotate(k * Math.PI / 3);
+          ctx.beginPath(); ctx.moveTo(-br * 0.48, 0); ctx.lineTo(br * 0.48, 0); ctx.stroke();
+          ctx.restore();
+        }
       }
       ctx.restore();
     }
