@@ -513,21 +513,44 @@
     for (const p of particles) { ctx.globalAlpha = Math.max(0, p.life); ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(boardX + p.x * cell, boardY + p.y * cell, p.size * cell, 0, Math.PI * 2); ctx.fill(); }
     ctx.globalAlpha = 1;
 
-    // Enemies with thick dark outline & drop shadow
+    // Enemies with thick dark outline & drop shadow & distinct shapes
     for (const en of enemies) {
       const ex = boardX + (en.x + 0.5) * cell, ey = boardY + (en.y + 0.5) * cell, er = cell * 0.42;
       ctx.save(); ctx.translate(ex, ey);
-      if (en.stun > 0 || freezeTimer > 0) ctx.globalAlpha = 0.55;
+      if (en.stun > 0 || freezeTimer > 0) ctx.globalAlpha = 0.6;
       ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, er * 0.8, er * 0.75, er * 0.25, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.save(); ctx.rotate(en.phase * 0.6);
-      ctx.fillStyle = `hsl(${en.hue}, 85%, 42%)`;
-      const spikes = en.type === 'patrol' ? 8 : en.type === 'bounce' ? 6 : 10;
-      for (let i = 0; i < spikes; i++) { ctx.rotate((Math.PI * 2) / spikes); ctx.beginPath(); ctx.moveTo(er * 0.72, -er * 0.18); ctx.lineTo(er * 1.08, 0); ctx.lineTo(er * 0.72, er * 0.18); ctx.closePath(); ctx.fill(); }
-      ctx.restore();
-      ctx.fillStyle = `hsl(${en.hue}, 92%, 56%)`; ctx.beginPath(); ctx.arc(0, 0, er * 0.85, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 3; ctx.stroke();
+      if (en.type === 'bounce') {
+        // Winged diamond bouncer
+        const flap = Math.sin(en.phase * 2) * 0.25;
+        ctx.fillStyle = '#fbbf24';
+        ctx.beginPath(); ctx.ellipse(-er * 0.9, flap * er, er * 0.4, er * 0.22, -0.3, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(er * 0.9, flap * er, er * 0.4, er * 0.22, 0.3, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = `hsl(${en.hue}, 92%, 56%)`;
+        ctx.beginPath(); ctx.moveTo(0, -er * 0.95); ctx.lineTo(er * 0.85, 0); ctx.lineTo(0, er * 0.95); ctx.lineTo(-er * 0.85, 0); ctx.closePath(); ctx.fill();
+        ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 3; ctx.stroke();
+      } else if (en.type === 'hunter') {
+        // Horned crimson predator
+        ctx.fillStyle = '#991b1b';
+        ctx.beginPath(); ctx.moveTo(-er * 0.6, -er * 0.5); ctx.lineTo(-er * 0.9, -er * 1.1); ctx.lineTo(-er * 0.2, -er * 0.75); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(er * 0.6, -er * 0.5); ctx.lineTo(er * 0.9, -er * 1.1); ctx.lineTo(er * 0.2, -er * 0.75); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = `hsl(${en.hue}, 92%, 52%)`; ctx.beginPath(); ctx.arc(0, 0, er * 0.88, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 3; ctx.stroke();
+      } else {
+        ctx.save(); ctx.rotate(en.phase * 0.6);
+        ctx.fillStyle = `hsl(${en.hue}, 85%, 42%)`;
+        for (let i = 0; i < 8; i++) { ctx.rotate(Math.PI / 4); ctx.beginPath(); ctx.moveTo(er * 0.72, -er * 0.18); ctx.lineTo(er * 1.08, 0); ctx.lineTo(er * 0.72, er * 0.18); ctx.closePath(); ctx.fill(); }
+        ctx.restore();
+        ctx.fillStyle = `hsl(${en.hue}, 92%, 56%)`; ctx.beginPath(); ctx.arc(0, 0, er * 0.85, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 3; ctx.stroke();
+      }
       ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(-er * 0.28, -er * 0.08, er * 0.22, 0, Math.PI * 2); ctx.arc(er * 0.28, -er * 0.08, er * 0.22, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = '#0f172a'; ctx.beginPath(); ctx.arc(-er * 0.26, -er * 0.06, er * 0.11, 0, Math.PI * 2); ctx.arc(er * 0.26, -er * 0.06, er * 0.11, 0, Math.PI * 2); ctx.fill();
+      if (en.stun > 0) {
+        for (let s = 0; s < 3; s++) {
+          const sa = globalTime * 6 + s * (Math.PI * 2 / 3);
+          ctx.fillStyle = '#fde047'; ctx.beginPath(); ctx.arc(Math.cos(sa) * er * 0.6, -er * 1.05 + Math.sin(sa) * 3, 3.5, 0, Math.PI * 2); ctx.fill();
+        }
+      }
       ctx.restore();
     }
 
