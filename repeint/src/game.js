@@ -225,7 +225,7 @@
 
   function getLayout() {
     const hudH = Math.max(48, Math.min(64, H * 0.075));
-    const padX = Math.max(6, W * 0.015), padY = Math.max(6, H * 0.01);
+    const padX = Math.max(10, W * 0.02), padY = Math.max(10, H * 0.02);
     const availW = W - padX * 2, availH = H - hudH - padY * 2;
     const cell = Math.floor(Math.min(availW / COLS, availH / ROWS));
     const boardW = cell * COLS, boardH = cell * ROWS;
@@ -614,8 +614,8 @@
       ctx.save(); ctx.translate(ex, ey);
       if (en.stun > 0 || freezeTimer > 0) ctx.globalAlpha = 0.6;
       const frame = Math.floor(globalTime * 4) % 2 === 0 ? '1' : '2';
-      const eSprite = en.type === 'patrol' ? `ennemi_piquant_${frame}` : en.type === 'bounce' ? `ennemi_rebond_${frame}` : `ennemi_reglisse_${frame}`;
-      if (world.name === 'candy' && drawImg(eSprite, -cell * 0.68, -cell * 0.68, cell * 1.36, cell * 1.36)) { ctx.restore(); continue; }
+      const eSprite = en.type === 'patrol' ? `ennemi_piquant_${frame}` : en.type === 'hunter' ? `ennemi_reglisse_${frame}` : null;
+      if (world.name === 'candy' && eSprite && drawImg(eSprite, -cell * 0.68, -cell * 0.68, cell * 1.36, cell * 1.36)) { ctx.restore(); continue; }
       ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, er * 0.8, er * 0.75, er * 0.25, 0, 0, Math.PI * 2); ctx.fill();
       if (en.type === 'bounce') {
         // Winged diamond bouncer
