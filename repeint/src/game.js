@@ -140,11 +140,11 @@
 
   const hero = {
     col: 3, row: 8, x: 3, y: 8, fromX: 3, fromY: 8, toX: 3, toY: 8,
-    moveT: 1, baseSpeed: 7.5, dirX: 0, dirY: -1, nextDirX: 0, nextDirY: 0,
+    moveT: 1, baseSpeed: 12, dirX: 0, dirY: -1, nextDirX: 0, nextDirY: 0,
     squash: 0, blinkTimer: 2, isBlinking: false, invuln: 0, smileTimer: 0,
     speedTimer: 0, shield: false, shotAmmo: 0, shotTimer: 0
   };
-  let enemies = [], bonuses = [], bullets = [], particles = [], trail = [], ripples = [];
+  let enemies = [], bonuses = [], bullets = [], particles = [], trail = [], ripples = [], floatTexts = [];
   let scenery = Array.from({ length: 18 }, (_, i) => ({ x: Math.random(), y: Math.random(), s: 0.5 + Math.random() * 0.9, v: 0.04 + Math.random() * 0.08, p: i * 1.3 }));
 
   function loadLevel(idx) {
@@ -180,7 +180,13 @@
       paintedCount++; combo++; score += 10 * Math.min(5, 1 + Math.floor(combo / 5));
       hero.smileTimer = 0.6;
       if (grid[r][c] === 8) revertTimers[r][c] = 7.5;
-      if (withFx) { sfxPaint(combo); spawnParticles(c + 0.5, r + 0.5, 12, WORLDS[levelIdx].paint1, '#ffd166'); ripples.push({ x: c + 0.5, y: r + 0.5, r: 0.2, maxR: 1.6, life: 0.35, color: WORLDS[levelIdx].paint2 }); }
+      if (withFx) {
+        sfxPaint(combo);
+        spawnParticles(c + 0.5, r + 0.5, 12, WORLDS[levelIdx].paint1, '#ffd166');
+        ripples.push({ x: c + 0.5, y: r + 0.5, r: 0.2, maxR: 1.6, life: 0.35, color: WORLDS[levelIdx].paint2 });
+        const mult = Math.min(5, 1 + Math.floor(combo / 5));
+        if (mult > 1 && combo % 5 === 0) floatTexts.push({ x: c + 0.5, y: r + 0.2, text: `x${mult}`, life: 0.7 });
+      }
       if (paintedCount >= totalPaintable && state === 'play') {
         state = 'win';
         const par = LEVELS[levelIdx].parTime;
@@ -201,12 +207,12 @@
   }
 
   function getLayout() {
-    const hudH = Math.max(54, Math.min(74, H * 0.09));
-    const padX = Math.max(10, W * 0.03), padY = Math.max(10, H * 0.02);
+    const hudH = Math.max(48, Math.min(64, H * 0.075));
+    const padX = Math.max(6, W * 0.015), padY = Math.max(6, H * 0.01);
     const availW = W - padX * 2, availH = H - hudH - padY * 2;
     const cell = Math.floor(Math.min(availW / COLS, availH / ROWS));
     const boardW = cell * COLS, boardH = cell * ROWS;
-    const boardX = Math.floor((W - boardW) / 2), boardY = Math.floor(hudH + (availH - boardH) / 2 + padY * 0.4);
+    const boardX = Math.floor((W - boardW) / 2), boardY = Math.floor(hudH + (availH - boardH) / 2);
     return { hudH, cell, boardW, boardH, boardX, boardY };
   }
 
@@ -274,6 +280,7 @@
     }
     for (let i = trail.length - 1; i >= 0; i--) { trail[i].life -= dt; if (trail[i].life <= 0) trail.splice(i, 1); }
     for (let i = ripples.length - 1; i >= 0; i--) { ripples[i].life -= dt; ripples[i].r += dt * 4.2; if (ripples[i].life <= 0) ripples.splice(i, 1); }
+    for (let i = floatTexts.length - 1; i >= 0; i--) { floatTexts[i].life -= dt; floatTexts[i].y -= dt * 1.4; if (floatTexts[i].life <= 0) floatTexts.splice(i, 1); }
     for (let i = particles.length - 1; i >= 0; i--) {
       const p = particles[i]; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 0.92; p.vy *= 0.92; p.life -= p.decay * dt;
       if (p.life <= 0) particles.splice(i, 1);
@@ -344,7 +351,7 @@
       en.phase += dt * 5;
       if (en.stun > 0) { en.stun = Math.max(0, en.stun - dt); continue; }
       if (freezeTimer > 0) continue;
-      en.moveT += dt * en.speed;
+      en.moveT += dt * en.speed * (1 + 0.35 * (paintedCount / Math.max(1, totalPaintable)));
       if (en.moveT >= 1) {
         en.moveT = 0; en.fromX = en.toX; en.fromY = en.toY;
         if (en.type === 'hunter') {
@@ -469,6 +476,9 @@
         const a = tileAnim[r][c] || 1, sc = isP && a < 1 ? 0.76 + 0.24 * Math.sin(a * Math.PI * 0.65) : 1;
         ctx.save(); ctx.translate(tx + ts / 2, ty + ts / 2); ctx.scale(sc, sc);
         if (world.name === 'candy' && drawImg(isP ? 'case_peinte' : 'case_vide', -ts / 2, -ts / 2, ts, ts)) {
+          if (!isP && totalPaintable - paintedCount <= 10 && Math.floor(globalTime * 8) % 2 === 0) {
+            ctx.fillStyle = 'rgba(255,255,255,0.45)'; roundRect(-ts / 2, -ts / 2, ts, ts, rad); ctx.fill();
+          }
           if (tileFlash[r][c] > 0) { ctx.fillStyle = `rgba(255,255,255,${(tileFlash[r][c] / 0.3) * 0.65})`; roundRect(-ts / 2, -ts / 2, ts, ts, rad); ctx.fill(); }
           ctx.restore(); continue;
         }
@@ -549,6 +559,14 @@
     }
     for (const p of particles) { ctx.globalAlpha = Math.max(0, p.life); ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(boardX + p.x * cell, boardY + p.y * cell, p.size * cell, 0, Math.PI * 2); ctx.fill(); }
     ctx.globalAlpha = 1;
+    for (const ft of floatTexts) {
+      ctx.save(); ctx.globalAlpha = Math.min(1, ft.life * 2);
+      ctx.fillStyle = '#fde047'; ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 3;
+      ctx.font = `bold ${Math.max(16, Math.floor(cell * 0.5))}px sans-serif`; ctx.textAlign = 'center';
+      ctx.strokeText(ft.text, boardX + ft.x * cell, boardY + ft.y * cell);
+      ctx.fillText(ft.text, boardX + ft.x * cell, boardY + ft.y * cell);
+      ctx.restore();
+    }
 
     // Enemies with thick dark outline & drop shadow & distinct shapes
     for (const en of enemies) {
@@ -662,7 +680,7 @@
     // Score & Combo badge
     ctx.fillStyle = '#fff'; ctx.font = 'bold 14px sans-serif'; ctx.textAlign = 'left';
     const mult = Math.min(5, 1 + Math.floor(combo / 5));
-    ctx.fillText(mult > 1 ? `${score} x${mult}` : String(score), barX + barW + 10, hudH * 0.5 + 5);
+    ctx.fillText(`${score}${mult > 1 ? ' x' + mult : ''}  ${levelTime.toFixed(0)}s`, barX + barW + 10, hudH * 0.5 + 5);
 
     const bScale = 1 + btnBounce * 0.8;
     btnMute = { x: W - 62, y: hudH / 2, r: 17 }; btnRestart = { x: W - 24, y: hudH / 2, r: 17 };
