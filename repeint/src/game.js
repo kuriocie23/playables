@@ -426,9 +426,11 @@
     ctx.save();
     if (shakeTime > 0) ctx.translate((Math.random() - 0.5) * 2 * shakeMag, (Math.random() - 0.5) * 2 * shakeMag);
 
-    roundRect(boardX - 8, boardY - 8, boardW + 16, boardH + 16, 18);
+    roundRect(boardX - 10, boardY - 10, boardW + 20, boardH + 20, 20);
     ctx.fillStyle = 'rgba(15, 20, 40, 0.55)'; ctx.fill();
-    ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 3; ctx.stroke();
+    ctx.strokeStyle = world.accent; ctx.lineWidth = 4; ctx.stroke();
+    roundRect(boardX - 6, boardY - 6, boardW + 12, boardH + 12, 16);
+    ctx.strokeStyle = 'rgba(255,255,255,0.45)'; ctx.lineWidth = 2; ctx.stroke();
 
     const pad = Math.max(2, cell * 0.06), rad = Math.max(5, cell * 0.18), depth = Math.max(3, cell * 0.09);
     for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
