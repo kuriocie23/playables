@@ -57,11 +57,11 @@
 
   // 5 World Themes
   const WORLDS = [
-    { name: 'candy', bg1: '#ff7eb3', bg2: '#ffd3e0', hudBg: '#ff4d88', tileTop: '#f3d5b5', tileSide: '#c89f78', paint1: '#ff2e63', paint2: '#ff7597', wall1: '#8b5a2b', wall2: '#5c3a1b', accent: '#ffe600' },
-    { name: 'jungle', bg1: '#134e5e', bg2: '#71b280', hudBg: '#14532d', tileTop: '#7c9070', tileSide: '#4f6246', paint1: '#f59e0b', paint2: '#fbbf24', wall1: '#3f6212', wall2: '#1a2e05', accent: '#4ade80' },
-    { name: 'ice', bg1: '#1e3c72', bg2: '#a1c4fd', hudBg: '#0369a1', tileTop: '#bae6fd', tileSide: '#0284c7', paint1: '#06b6d4', paint2: '#67e8f9', wall1: '#38bdf8', wall2: '#0369a1', accent: '#e0f2fe' },
-    { name: 'lava', bg1: '#2b0909', bg2: '#8a1c1c', hudBg: '#7f1d1d', tileTop: '#57534e', tileSide: '#292524', paint1: '#f97316', paint2: '#facc15', wall1: '#44403c', wall2: '#1c1917', accent: '#facc15' },
-    { name: 'space', bg1: '#0f0c29', bg2: '#302b63', hudBg: '#312e81', tileTop: '#94a3b8', tileSide: '#475569', paint1: '#c026d3', paint2: '#e879f9', wall1: '#334155', wall2: '#0f172a', accent: '#f0abfc' }
+    { name: 'candy', bg1: '#ff6b9d', bg2: '#ffc3d8', hudBg: '#e11d48', tileTop: '#f5e6d3', tileSide: '#d4b499', paint1: '#ff1e56', paint2: '#ff7eb3', wall1: '#78350f', wall2: '#451a03', accent: '#fde047' },
+    { name: 'jungle', bg1: '#0f766e', bg2: '#6ee7b7', hudBg: '#14532d', tileTop: '#cbd5c0', tileSide: '#849b76', paint1: '#f59e0b', paint2: '#fde047', wall1: '#3f6212', wall2: '#1a2e05', accent: '#4ade80' },
+    { name: 'ice', bg1: '#1d4ed8', bg2: '#93c5fd', hudBg: '#0369a1', tileTop: '#e0f2fe', tileSide: '#7dd3fc', paint1: '#06b6d4', paint2: '#67e8f9', wall1: '#0284c7', wall2: '#075985', accent: '#e0f2fe' },
+    { name: 'lava', bg1: '#450a0a', bg2: '#b91c1c', hudBg: '#7f1d1d', tileTop: '#78716c', tileSide: '#44403c', paint1: '#f97316', paint2: '#fde047', wall1: '#292524', wall2: '#0c0a09', accent: '#facc15' },
+    { name: 'space', bg1: '#1e1b4b', bg2: '#4c1d95', hudBg: '#312e81', tileTop: '#cbd5e1', tileSide: '#64748b', paint1: '#d946ef', paint2: '#f5d0fe', wall1: '#334155', wall2: '#0f172a', accent: '#f0abfc' }
   ];
 
   const LEVELS = [
