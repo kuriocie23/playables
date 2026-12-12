@@ -187,7 +187,7 @@
     return { hudH, cell, boardW, boardH, boardX, boardY };
   }
 
-  let btnMute = { x: 0, y: 0, r: 18 }, btnRestart = { x: 0, y: 0, r: 18 }, btnNext = { x: 0, y: 0, w: 140, h: 54 };
+  let btnMute = { x: 0, y: 0, r: 18 }, btnRestart = { x: 0, y: 0, r: 18 }, btnNext = { x: 0, y: 0, w: 140, h: 54 }, levelPills = [];
   let btnBounce = 0;
 
   function queueDir(dx, dy) { if (state !== 'play') return; ensureAudio(); showGhost = false; hero.nextDirX = dx; hero.nextDirY = dy; }
@@ -205,6 +205,9 @@
     ensureAudio(); const p = getPos(e);
     if (Math.hypot(p.x - btnMute.x, p.y - btnMute.y) <= btnMute.r + 6) { muted = !muted; btnBounce = 0.2; return; }
     if (Math.hypot(p.x - btnRestart.x, p.y - btnRestart.y) <= btnRestart.r + 6) { btnBounce = 0.2; loadLevel(levelIdx); return; }
+    for (const lp of levelPills) {
+      if (Math.hypot(p.x - lp.x, p.y - lp.y) <= lp.r + 4) { loadLevel(lp.i); return; }
+    }
     if (state !== 'play') {
       if (p.x >= btnNext.x && p.x <= btnNext.x + btnNext.w && p.y >= btnNext.y && p.y <= btnNext.y + btnNext.h) {
         if (state === 'win') loadLevel((levelIdx + 1) % LEVELS.length); else loadLevel(levelIdx);
@@ -575,7 +578,15 @@
     ctx.fillStyle = world.hudBg; ctx.fillRect(0, 0, W, hudH);
     ctx.fillStyle = 'rgba(255,255,255,0.22)'; ctx.fillRect(0, hudH - 3, W, 3);
     for (let i = 0; i < 3; i++) drawHeart(24 + i * 26, hudH * 0.5, 20, i < lives);
-    const barW = Math.min(160, W * 0.3), barX = (W - barW) / 2, barY = (hudH - 12) / 2;
+    // 5 Level selector pills
+    levelPills = [];
+    for (let i = 0; i < 5; i++) {
+      const lx = 104 + i * 22, ly = hudH * 0.5, lr = i === levelIdx ? 9 : 6;
+      levelPills.push({ x: lx, y: ly, r: 10, i });
+      ctx.fillStyle = WORLDS[i].paint1; ctx.beginPath(); ctx.arc(lx, ly, lr, 0, Math.PI * 2); ctx.fill();
+      if (i === levelIdx) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.stroke(); }
+    }
+    const barW = Math.min(130, W * 0.24), barX = (W - barW) / 2 + 24, barY = (hudH - 12) / 2;
     roundRect(barX, barY, barW, 12, 6); ctx.fillStyle = 'rgba(255,255,255,0.16)'; ctx.fill();
     const pct = totalPaintable > 0 ? paintedCount / totalPaintable : 0;
     if (pct > 0) { roundRect(barX, barY, Math.max(12, barW * pct), 12, 6); ctx.fillStyle = world.accent; ctx.fill(); }
