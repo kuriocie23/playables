@@ -615,7 +615,7 @@
       if (en.stun > 0 || freezeTimer > 0) ctx.globalAlpha = 0.6;
       const frame = Math.floor(globalTime * 4) % 2 === 0 ? '1' : '2';
       const eSprite = en.type === 'patrol' ? `ennemi_piquant_${frame}` : en.type === 'bounce' ? `ennemi_rebond_${frame}` : `ennemi_reglisse_${frame}`;
-      if (world.name === 'candy' && drawImg(eSprite, -er * 1.1, -er * 1.1, er * 2.2, er * 2.2)) { ctx.restore(); continue; }
+      if (world.name === 'candy' && drawImg(eSprite, -cell * 0.68, -cell * 0.68, cell * 1.36, cell * 1.36)) { ctx.restore(); continue; }
       ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, er * 0.8, er * 0.75, er * 0.25, 0, 0, Math.PI * 2); ctx.fill();
       if (en.type === 'bounce') {
         // Winged diamond bouncer
@@ -669,7 +669,7 @@
       ctx.scale((hero.dirX !== 0 ? 1 + sq : 1 - sq) * breath, (hero.dirY !== 0 ? 1 + sq : 1 - sq) * breath);
       if (world.name === 'candy') {
         const hSprite = state === 'win' ? 'heros_victoire' : nearEnemy ? 'heros_peur' : hero.isBlinking ? 'heros_cligne' : hero.squash > 0.3 ? 'heros_ecrase' : hero.smileTimer > 0 ? 'heros_joie' : 'heros_repos';
-        if (drawImg(hSprite, -hr * 1.15, -hr * 1.15, hr * 2.3, hr * 2.3)) { ctx.restore(); }
+        if (drawImg(hSprite, -cell * 0.62, -cell * 0.62, cell * 1.24, cell * 1.24)) { ctx.restore(); }
       }
       if (world.name !== 'candy' || !ASSETS['heros_repos']?.complete) {
       if (hero.shield) { ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, hr * 1.2, 0, Math.PI * 2); ctx.stroke(); }
